@@ -604,8 +604,11 @@
     </div>
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
-        <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="lichi_1122x" id="opt-lichi_1122x" selected>🎯 李奇 11/22 考後｜二段複習錯題＋生字 (0/20 已封印)</option>
+        <optgroup label="📌 本週最新考試進度（預設）">
+          <option value="lichi_1204" id="opt-lichi_1204" selected>🔥 李奇 12/04 小考｜9000單B+片語L9+時事AB+寫作U1 (0/135 已封印)</option>
+        </optgroup>
+        <optgroup label="🎯 考後錯題攻堅專區">
+          <option value="lichi_1122x" id="opt-lichi_1122x">🎯 李奇 11/22 考後｜二段複習錯題＋生字 (0/20 已封印)</option>
           <option value="lichi_1115x" id="opt-lichi_1115x">🎯 李奇 11/15 考後｜錯題＋不會單字 (0/34 已封印)</option>
           <option value="lichi_1108x" id="opt-lichi_1108x">🎯 李奇 11/08 考後｜錯題＋圈字 (0/14 已封印)</option>
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
@@ -626,7 +629,7 @@
           <option value="midterm1" id="opt-midterm1">🏫 台中一中 一段｜核心語塊與詞性 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/589 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/724 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -710,6 +713,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1204:        { name: "🔥 李奇 12/04 小考｜9000單B+片語L9+時事AB+寫作U1 (135張)", shortName: "李奇 12/04" },
   lichi_1122x:       { name: "🎯 李奇 11/22 考後｜二段複習錯題＋不會單字 (20張)", shortName: "11/22 考後" },
   midterm2_textbook: { name: "🏫 二段｜龍騰課本 L4–L6 核心單字片語 (94張)", shortName: "二段課本" },
   midterm2_mag1:     { name: "📰 二段｜Live 雜誌 (上) p.12–37 (83張)", shortName: "二段雜誌上" },
@@ -727,11 +731,1905 @@
 
     const CARDS_DB = [
   // ==========================================================================
-  // 🎯 11/22 月考複習考後錯題＋不會單字 (共 20 張)
+  // 🔥 本週最新考試進度：李奇 12/04 小考 (單字 87 + 片語 31 + 文法 17 = 共 135 張)
+  // ==========================================================================
+  {
+    id: "v_1204_01",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "blood",
+    syllable: "blood [blʌd]",
+    shortAns: "n. 血、血液；血統",
+    meaning: "n. 血、血液；血統（donate blood 捐血；run in the blood 來自血統）",
+    hack: "<b>113學測真題</b>：donate blood（捐血）；發音注意 oo 唸短音 [ʌ]，與 flood 同韻！",
+    example: "As blood supplies have fallen to a critically low level, many hospitals are making an appeal for the public to donate blood. (p.41 / 113學測)"
+  },
+  {
+    id: "v_1204_02",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "bloody",
+    syllable: "blood · y [ˈblʌdɪ]",
+    shortAns: "adj. 血腥的、流血的",
+    meaning: "adj. 血腥的、流血慘重的（bloody civil war 血腥內戰）",
+    hack: "<b>105學測真題</b>：a bloody civil war has displaced at least nine million people（血腥內戰導致流離失所）。",
+    example: "The report pays particularly close attention to Syria, where a bloody civil war has displaced at least nine million people since 2011. (p.41 / 105學測)"
+  },
+  {
+    id: "v_1204_03",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "blouse",
+    syllable: "blouse [blaʊz]",
+    shortAns: "n. 女裝襯衫、罩衫",
+    meaning: "n. 女裝襯衫、寬鬆罩衫（男裝襯衫用 shirt）",
+    hack: "搭配詞：a blouse made of breathable fabric（透氣布料製成的女裝襯衫）。",
+    example: "In the heat of summer, a blouse made of breathable fabric is the best option. (p.41)"
+  },
+  {
+    id: "v_1204_04",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "board",
+    syllable: "board [bord]",
+    shortAns: "v. 上(船/火車/飛機)；寄宿；n. 木板；董事會",
+    meaning: "v. 登上(交通工具)；寄宿；n. 木板；牌子；佈告欄；董事會 (board of directors)",
+    hack: "<b>111學測＋一字多義王</b>：① 動詞及物直接接船/機：<b>board a boat/plane</b> ② 寄宿：board with a family ③ <b>board of directors</b>（董事會）！",
+    example: "From Turkey, she boarded a small boat that held 20 people and set sail into the deep waters of the Aegean Sea. (p.41 / 111學測)"
+  },
+  {
+    id: "v_1204_05",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "boil",
+    syllable: "boil [bɔɪl]",
+    shortAns: "v. 沸騰、煮沸；翻滾；暴怒；n. 沸騰狀態",
+    meaning: "v. 沸騰；煮沸；翻滾起泡；暴怒；n. 沸騰狀態 (bring sth. to a boil)",
+    hack: "熟詞生義：不只煮開水，還可指情緒<b>暴怒</b>（boiling with rage）或名詞<b>沸點狀態</b>（bring the soup to a boil）。",
+    example: "She placed the pot on the stove and brought the soup to a boil before adding the vegetables. (p.42)"
+  },
+  {
+    id: "v_1204_06",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "bold",
+    syllable: "bold [bold]",
+    shortAns: "adj. 大膽的；放肆的；醒目的；粗體的",
+    meaning: "adj. 大膽勇敢的(bold move)；放肆無禮的；色彩醒目的；字體粗體的",
+    hack: "四重詞義一次記：① <b>bold decision / bold move</b>（大膽決定/舉動）② 無禮放肆 ③ 鮮明醒目 ④ <b>bold words</b>（粗體字）！",
+    example: "Launching the new product during the recession was a bold move by the company. (p.42)"
+  },
+  {
+    id: "v_1204_07",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "bomb",
+    syllable: "bomb [bɑm]",
+    shortAns: "n. 炸彈；v. 轟炸、炸毀；疾行飛馳",
+    meaning: "n. 炸彈 (atomic/nuclear bomb; bug bomb 殺蟲炸彈)；v. 轟炸；疾行飛馳 (bomb along)",
+    hack: "<b>108學測</b>：bug bombs（殺蟲煙霧劑）；尾字母 b 不發音！熟詞生義：<b>bomb along</b>（騎車/開車飛馳而過）。",
+    example: "First of all, the gases used in bug bombs are highly flammable and thus pose a serious risk of fire. (p.42 / 108學測)"
+  },
+  {
+    id: "v_1204_08",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "bone",
+    syllable: "bone [bon]",
+    shortAns: "n. 骨頭；v. 剔去…的骨頭",
+    meaning: "n. 骨頭 (broken bone 骨折)；v. 剔去(魚/肉)的骨頭或刺",
+    hack: "<b>113學測</b>：a broken bone or a ripped muscle（骨折或肌肉撕裂）；作動詞表示「<b>去骨／剔魚刺</b>」（boning the salmon）！",
+    example: "He spent hours boning the salmon, taking care to remove any sharp pieces. (p.43)"
+  },
+  {
+    id: "v_1204_09",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "bookcase",
+    syllable: "book · case [ˈbʊkˌkes]",
+    shortAns: "n. 書櫃、書架",
+    meaning: "n. 書櫃（book 書 + case 櫃子/箱子）",
+    hack: "搭配：on the top shelf of the bookcase（在書櫃最上層）。",
+    example: "She placed her favorite novels on the top shelf of the bookcase, where she could reach them easily. (p.43)"
+  },
+  {
+    id: "v_1204_10",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "bookstore",
+    syllable: "book · store [ˈbʊkˌstor]",
+    shortAns: "n. 書店",
+    meaning: "n. 書店（英式亦作 bookshop）",
+    hack: "搭配：discover new authors and genres at the bookstore（在書店發掘新作家與類型）。",
+    example: "He enjoys spending weekends at the bookstore, where he discovers new authors and genres to explore. (p.43)"
+  },
+  {
+    id: "v_1204_11",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "boot",
+    syllable: "boot [but]",
+    shortAns: "n. 靴子；(英)汽車後車箱；v. 踢；電腦開機",
+    meaning: "n. 靴子 (combat boots 戰靴)；(英式)汽車後車箱 (= trunk)；v. 踢；(電腦)開機 (boot up)",
+    hack: "<b>高頻熟詞生義</b>：① 英式英文 <b>the boot of the car</b>＝後車箱 ② 動詞 <b>boot up my laptop</b>＝把筆電開機！",
+    example: "I stored the luggage in the boot of the car before we left for the airport. (p.43)"
+  },
+  {
+    id: "v_1204_12",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "border",
+    syllable: "bor · der [ˈbɔrdɚ]",
+    shortAns: "n. 國境、邊界、邊境；v. 鑲邊；與…接壤",
+    meaning: "n. 國境、邊界；v. 給…鑲邊；與(某國/地區)接壤",
+    hack: "<b>105學測</b>：within their own borders（在自己國境內）；作動詞表「接壤」直接加受詞：<b>France borders Germany</b>！",
+    example: "Without international trade, nations would be limited to the goods and services produced within their own borders. (p.44 / 105學測)"
+  },
+  {
+    id: "v_1204_13",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "bore",
+    syllable: "bore [bor]",
+    shortAns: "v. 使厭煩、使討厭；鑽、挖、鑿(洞)",
+    meaning: "v. 使人感到無聊厭煩；用機械鑽孔、開鑿隧道 (bore through)",
+    hack: "<b>超冷門必考熟詞生義</b>：除了「使厭煩」，在工程/新聞中表示「<b>鑽透、開鑿</b>」（bore through the rock 鑽透岩石）！",
+    example: "The workers used heavy machinery to bore through the rock and build the tunnel. (p.44)"
+  },
+  {
+    id: "v_1204_14",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "bother",
+    syllable: "both · er [ˈbɑðɚ]",
+    shortAns: "v. 煩擾、打擾；使擔心焦急；費心盡力",
+    meaning: "v. 費心、努力；使擔心焦急；打擾、麻煩別人",
+    hack: "高頻口語與考點：① <b>doesn't bother me</b>（不讓我困擾/擔心）② <b>not bother to V</b>（懶得做…）！",
+    example: "I didn't want to bother her with work matters on her day off. (p.44)"
+  },
+  {
+    id: "v_1204_15",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "bowling",
+    syllable: "bowl · ing [ˈbolɪŋ]",
+    shortAns: "n. 保齡球運動",
+    meaning: "n. 保齡球運動（把球滾向球瓶 pins 擊倒）",
+    hack: "搭配：go bowling（去打保齡球）；knock down pins（擊倒球瓶）。",
+    example: "Bowling is a sport where players roll a ball towards pins, aiming to knock them down. (p.44)"
+  },
+  {
+    id: "v_1204_16",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "brain",
+    syllable: "brain [bren]",
+    shortAns: "n. 大腦、頭腦；智囊(常用複數)",
+    meaning: "n. 大腦、頭腦；(常用複數 the brains of) 團體的智囊核心",
+    hack: "<b>114學測最新真題</b>：signals your brain receives from your eyes, ears, and body（大腦接收的訊號）。",
+    example: "Motion sickness occurs when the signals your brain receives from your eyes, ears, and body do not match. (p.45 / 114學測)"
+  },
+  {
+    id: "v_1204_17",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "brake",
+    syllable: "brake [brek]",
+    shortAns: "v. 剎車；n. 剎車、煞車器",
+    meaning: "v. 剎車減速；n. 剎車（注意拼法與 break 打破區分！）",
+    hack: "<b>103學測＋易混淆字</b>：<b>brake</b>（剎車）vs. <b>break</b>（打破/休息）！片語 <b>hit the brakes</b>（踩剎車/喊停）。",
+    example: "More and more new cars can maintain a safe distance in steady traffic, and brake automatically to avoid crashes. (p.45 / 103學測)"
+  },
+  {
+    id: "v_1204_18",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "branch",
+    syllable: "branch [bræntʃ]",
+    shortAns: "n. 樹枝；支流、分支；分部、分公司；v. 分岔",
+    meaning: "n. 樹枝；學科/語系分支；銀行分行/分公司；v. 分岔 (branch into)",
+    hack: "<b>113學測</b>：tree branches and vines（樹枝與藤蔓）；商業/銀行常考：<b>multiple branches</b>（多家分行）！",
+    example: "The bank has multiple branches in the city, each offering a full range of financial services. (p.45)"
+  },
+  {
+    id: "v_1204_19",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "awake",
+    syllable: "a · wake [əˈwek]",
+    shortAns: "v. 醒來、喚醒；adj. 醒著的",
+    meaning: "v. 醒來、喚醒（三態 awake-awoke/awaked-awoken/awaked）；adj. 清醒的",
+    hack: "<b>L9 三組醒來動詞對比</b>：<br>• <b>wake</b> - woke - woken<br>• <b>awake</b> - awoke - awoken<br>• <b>awaken</b> - awakened - awakened（喚醒/覺醒，規則變化）！",
+    example: "I awoke early before the alarm rang, feeling completely refreshed. (片語 L9 p.124 筆記)"
+  },
+  {
+    id: "v_1204_20",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "charge",
+    syllable: "charge [tʃɑrdʒ]",
+    shortAns: "v./n. 負責；控告；充電；收費",
+    meaning: "v./n. 掌管負責；控告 (be charged with)；充電 (fully charged)；索價收費",
+    hack: "<b>L9 老師必考四義</b>：① 負責 (in charge of) ② <b>be charged with</b>（被控告闖紅燈）③ <b>fully charged</b>（充滿電）④ 收費多少錢！",
+    example: "The driver was charged with running through the red light. (片語 L9 p.125 筆記)"
+  },
+  {
+    id: "v_1204_21",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "responsible",
+    syllable: "re · spon · si · ble [rɪˈspɑnsəbḷ]",
+    shortAns: "adj. 負責任的；對…負責的",
+    meaning: "adj. 負責任的（be responsible for = be in charge of）；名詞 responsibility 責任",
+    hack: "詞族必背：<b>responsible</b> (adj.) → <b>responsibility</b> (n. 責任)；搭配介系詞 <b>for</b>！",
+    example: "Who is responsible for that project while Mr. Stein is away? (片語 L9 p.125, 133)"
+  },
+  {
+    id: "v_1204_22",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "communicate",
+    syllable: "com · mu · ni · cate [kəˈmjunɪˌket]",
+    shortAns: "v. 與…聯絡、溝通",
+    meaning: "v. 聯絡、溝通、傳達（communicate with = get in touch with）",
+    hack: "搭配：<b>communicate with sb</b>（與某人溝通聯絡）；have a hard time communicating with others。",
+    example: "I will communicate with you as soon as I have any news. (片語 L9 p.126, 133)"
+  },
+  {
+    id: "v_1204_23",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "occasionally",
+    syllable: "oc · ca · sion · al · ly [əˈkeʒənḷɪ]",
+    shortAns: "adv. 偶爾、有時",
+    meaning: "adv. 偶爾地、間或（= once in a while = from time to time = on occasion）",
+    hack: "拼字陷阱：雙 c 單 s！<b>o-c-c-a-s-i-o-n-a-l-l-y</b>（絕不要寫成 double s）！",
+    example: "He visits his grandparents in the countryside occasionally, usually on holidays. (片語 L9 p.129)"
+  },
+  {
+    id: "v_1204_24",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "accustomed",
+    syllable: "ac · cus · tomed [əˈkʌstəmd]",
+    shortAns: "adj. 習慣的、慣常的",
+    meaning: "adj. 習慣於…的（be accustomed to + N / V-ing = be used to）",
+    hack: "字根拆解：ac-(朝向) + custom(習慣) + -ed → <b>be accustomed to + V-ing</b>（to 是介系詞）！",
+    example: "He is accustomed to this climate, so sudden changes in temperature do not affect him. (片語 L9 p.131)"
+  },
+  {
+    id: "v_1204_25",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "pretend",
+    syllable: "pre · tend [prɪˈtɛnd]",
+    shortAns: "v. 假裝、佯稱",
+    meaning: "v. 假裝（= make believe；後接 that 子句或 to V）",
+    hack: "句型：<b>pretend to + V</b> / <b>pretend that + S + V</b>；與片語 <b>make believe</b> 完美同義替換！",
+    example: "He pretended that he could not walk without a cane. (片語 L9 p.132-133)"
+  },
+  {
+    id: "v_1204_26",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "mass",
+    syllable: "mass [mæs]",
+    shortAns: "n. 質量；大量、團塊",
+    meaning: "n. 質量；一大塊、大量（a mass of glacier ice and rock）",
+    hack: "時事搭配：a two-square-kilometer <b>mass of glacier ice</b>（兩平方公里大的冰川冰塊）。",
+    example: "A two-square-kilometer mass of glacier ice and rock collapsed from the mountain to the valley floor. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_27",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "glacier",
+    syllable: "gla · cier [ˈgleʃɚ]",
+    shortAns: "n. 冰川、冰河",
+    meaning: "n. 冰川、冰河（glacier retreat 冰川消退）",
+    hack: "氣候變遷核心詞：<b>glacier ice</b>（冰川冰）、<b>glacier retreat</b>（冰川後退/消融）。",
+    example: "Atmospheric warming caused supporting glacier ice to thin and retreat rapidly. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_28",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "collapse",
+    syllable: "col · lapse [kəˈlæps]",
+    shortAns: "v. 崩塌、倒塌；暈倒（無被動！）",
+    meaning: "v. 崩塌、垮掉、瓦解（不及物動詞，不可用被動語態）",
+    hack: "<b>文法提醒</b>：collapse 是不及物動詞（無被動！），直接寫 rock <b>collapsed</b> from the mountain。",
+    example: "A huge mass of ice and rock collapsed from Langtang Lirung mountain into the valley. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_29",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "debris",
+    syllable: "de · bris [dəˈbri]",
+    shortAns: "n. 殘骸、碎屑（debris flow 土石流）",
+    meaning: "n. [不可數] 殘骸、瓦礫、碎屑（字尾 s 不發音！）",
+    hack: "<b>發音＋筆記對比</b>：s 不發音唸 [dəˈbri]！老師筆記：<b>debris flow</b>（碎屑流）vs. <b>mudslide</b>（泥流）vs. <b>landslide</b>（土石流）。",
+    example: "The collapse generated a massive debris flow that killed over 1,300 people. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_30",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "slope",
+    syllable: "slope [slop]",
+    shortAns: "n. 斜坡、山坡、坡度",
+    meaning: "n. 斜坡、山坡（geologically vulnerable slope 地質脆弱的斜坡）",
+    hack: "時事搭配：<b>conditioning the slope for failure</b>（讓斜坡處於隨時會崩塌的條件）。",
+    example: "Researchers concluded that the mountain slope was already geologically vulnerable. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_31",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "analyze",
+    syllable: "an · a · lyze [ˈænḷˌaɪz]",
+    shortAns: "v. 分析、仔細審查",
+    meaning: "v. 分析 (= examine sth very closely)；名詞 analysis (複數 analyses)",
+    hack: "<b>老師手寫必考複數</b>：<b>analyze</b> (v.) → <b>analysis</b> (單數 n.) → <b>analyses</b> (複數 n.，is 改 es！)。",
+    example: "An international group of researchers rapidly analyzed the disaster for World Weather Attribution. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_32",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "attribution",
+    syllable: "at · tri · bu · tion [ˌætrəˈbjuʃən]",
+    shortAns: "n. 歸因、屬性認定",
+    meaning: "n. 歸因（衍生自動詞 attribute A to B：把 A 歸因於 B）",
+    hack: "搭配：<b>attribution studies</b>（氣候歸因研究）；動詞用法：<b>attribute + 結果 + to + 原因</b>！",
+    example: "For small nations like Nepal, these attribution studies are key evidence to argue for climate funds. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_33",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "initiative",
+    syllable: "in · i · tia · tive [ɪˈnɪʃətɪv]",
+    shortAns: "n. 新倡議、計畫方案；主動權",
+    meaning: "n. 新倡議、行動計畫 (= program / project)；主動性 (take the initiative)",
+    hack: "老師筆記標註：在此指「<b>新倡議 / program / project</b>」；字根 init-＝開始（initial 最初的）。",
+    example: "World Weather Attribution is an initiative that studies the role climate change plays in extreme weather. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_34",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "atmospheric",
+    syllable: "at · mos · pher · ic [ˌætməsˈfɛrɪk]",
+    shortAns: "adj. 大氣的、大氣層的",
+    meaning: "adj. 大氣的（衍生自 atmosphere n. 大氣層；氣氛）",
+    hack: "詞性變化：<b>atmosphere</b> (n. 大氣) → <b>atmospheric warming</b>（大氣暖化）。",
+    example: "The attribution study found that atmospheric warming of 2°C thawed the permafrost. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_35",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "thaw",
+    syllable: "thaw [θɔ]",
+    shortAns: "v./n. 融化、解凍（= melt）",
+    meaning: "v./n. (冰雪/凍土)融化、解凍（= melt ↔ 反義 freeze 結冰）",
+    hack: "<b>老師打兩顆星 ★★</b>：<b>thaw = melt</b>（融化）↔ <b>freeze</b>（結凍）；permafrost thaw（永凍土解凍）。",
+    example: "Atmospheric warming of 2°C, well above the global average, thawed the permafrost holding rock walls together. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_36",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根拆解",
+    word: "permafrost",
+    syllable: "per · ma · frost [ˈpɝməˌfrɔst]",
+    shortAns: "n. 永凍土",
+    meaning: "n. 永凍土、永久凍土層（permanent 永久的 + frost 霜凍）",
+    hack: "<b>老師手寫字根反義</b>：<b>perma-</b> 來自 <b>permanent</b>（永久的）↔ <b>temporary</b>（暫時的）！",
+    example: "The slope was destabilized further by glacier retreat and permafrost thaw. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_37",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "cracked",
+    syllable: "cracked [krækt]",
+    shortAns: "adj. 裂的、有裂縫的",
+    meaning: "adj. 破裂的、出現裂痕的（cracked rock walls 裂開的岩壁）",
+    hack: "動詞 crack（裂開）加 -ed 作形容詞：<b>cracked rock walls</b>（有裂縫的岩壁）。",
+    example: "Permafrost had been holding the cracked rock walls together for centuries. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_38",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "thin",
+    syllable: "thin [θɪn]",
+    shortAns: "v. 變薄、變稀疏；adj. 薄的、瘦的",
+    meaning: "v. 變薄、變稀少（thinning hair 稀疏的頭髮；glacier ice to thin 冰川變薄）",
+    hack: "<b>熟詞生義當動詞！</b>老師手寫例：<b>a man with thinning hair</b>（頭髮稀疏的男人）！",
+    example: "Warming caused supporting glacier ice to thin and retreat, destabilizing the slope. (時事[A] p.2-3)"
+  },
+  {
+    id: "v_1204_39",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "retreat",
+    syllable: "re · treat [rɪˈtrit]",
+    shortAns: "v./n. 後退、撤退、消退",
+    meaning: "v./n. 後退、撤退（glacier retreat 冰川消退；retreating/receding hairline 後退的髮際線）",
+    hack: "<b>老師超實用筆記</b>：<b>a retreating / receding hairline</b>（後退的髮際線）！字根 re-(往後) + treat(拉)。",
+    example: "Warming caused supporting glacier ice to thin and retreat rapidly. (時事[A] p.2-3)"
+  },
+  {
+    id: "v_1204_40",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "elevation",
+    syllable: "el · e · va · tion [ˌɛləˈveʃən]",
+    shortAns: "n. 高地、海拔高度",
+    meaning: "n. 高地、海拔（地形高度；cf. high altitude 飛航/高空海拔高度）",
+    hack: "<b>老師比較 (cf.)</b>：<b>elevation</b>（地表高地、海拔；elevate 舉高/電梯 elevator）vs. <b>high altitude</b>（高海拔高度）！",
+    example: "Warming led rain to fall at elevations where it once only snowed. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_41",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "lubricate",
+    syllable: "lu · bri · cate [ˈlubrəˌket]",
+    shortAns: "v. 給…上潤滑油、使滑溜",
+    meaning: "v. 潤滑、上潤滑油（使表面變滑而減少摩擦力）",
+    hack: "新聞畫面記憶：雨水與融水滲入岩石裂縫「<b>lubricated fractures</b>（像上潤滑油一樣）」害整座山滑下來！",
+    example: "Water from rain and melting ice then lubricated fractures deep in the rock. (時事[A] p.2)"
+  },
+  {
+    id: "v_1204_42",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "fracture",
+    syllable: "frac · ture [ˈfræktʃɚ]",
+    shortAns: "n. 破裂、裂縫、骨折；v. 使斷裂",
+    meaning: "n. 岩石裂縫；骨折；v. 使斷裂 (fracture one's arm 摔斷手臂；fractured bones = broken bones)",
+    hack: "字根 <b>fract-＝斷裂</b>（fraction 分數）；老師筆記：<b>fractured bones = broken bones</b>（骨折）！",
+    example: "Water lubricated fractures deep in the rock, triggering a deadly collapse. (時事[A] p.2-3)"
+  },
+  {
+    id: "v_1204_43",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "vulnerable",
+    syllable: "vul · ner · a · ble [ˈvʌlnərəbḷ]",
+    shortAns: "adj. 脆弱的、易受傷害的",
+    meaning: "adj. 脆弱的、易受攻擊的（emotionally vulnerable 情感脆弱；名詞 vulnerability）",
+    hack: "<b>老師手寫詞族</b>：<b>vulnerable</b> (adj.) → <b>vulnerability</b> (n. 脆弱性)；搭配介系詞 <b>to</b>（be vulnerable to 易受…傷害）。",
+    example: "Researchers concluded that the slope was already geologically vulnerable. (時事[A] p.2-3)"
+  },
+  {
+    id: "v_1204_44",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根拆解",
+    word: "destabilize",
+    syllable: "de · sta · bi · lize [diˈstebḷˌaɪz]",
+    shortAns: "v. 使…不穩定、動搖",
+    meaning: "v. 使不穩定（de- 去除/反向 + stabilize 使穩定）",
+    hack: "<b>老師手寫詞族鏈</b>：<b>stable</b> (穩定的 = steady) → <b>stabilize</b> (v. 使穩定) → <b>destabilize</b> (v. 使不穩定)！",
+    example: "The slope was destabilized further by glacier retreat and permafrost thaw. (時事[A] p.2-3)"
+  },
+  {
+    id: "v_1204_45",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "compound",
+    syllable: "com · pound [ˈkɑmpaʊnd] / [kəmˈpaʊnd]",
+    shortAns: "adj. 複合的；n. 化合物；v. 使惡化、加重",
+    meaning: "adj. 複合的；n. 化合物；v. 使(問題/災難)惡化、雪上加霜",
+    hack: "<b>老師手寫三詞性必考</b>：① adj. 複合的 ② n. 化合物 ③ 動詞讀重音在後 [kəmˈpaʊnd]＝<b>使惡化</b>（= worsen）！",
+    example: "Excessive meltwater and exceptional warmth compounded the instability of the mountain slope. (時事[A] p.3 筆記)"
+  },
+  {
+    id: "v_1204_46",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "estimate",
+    syllable: "es · ti · mate [ˈɛstəˌmet]",
+    shortAns: "v. 估計、估算；n. 估價",
+    meaning: "v. 估計；衍生詞 underestimate (低估) ↔ overestimate (高估)",
+    hack: "<b>老師手寫前後綴</b>：<b>underestimate</b>（低估）↔ <b>overestimate</b>（高估）！",
+    example: "Nepal estimates recovery from the Rasuwa disaster to cost $4.8 billion, over 11% of its GDP. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_47",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "frame",
+    syllable: "frame [frem]",
+    shortAns: "v. 措辭表達；鑲框；誣陷；n. 框",
+    meaning: "v. ①鑲框 (the photo should be framed) ②誣陷 (frame sb for sth) ③措辭/界定表達；n. 框架",
+    hack: "<b>老師打兩顆星 ★★ 三重動詞義</b>：① 鑲框 ② <b>frame sb for sth</b>（嫁禍誣陷某人）③ 本文義：<b>措辭/界定表達</b>（framed the request）！",
+    example: "Nepal framed the request in terms of climate justice, saying it paid the ultimate price. (時事[A] p.2-3 筆記)"
+  },
+  {
+    id: "v_1204_48",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "request",
+    syllable: "re · quest [rɪˈkwɛst]",
+    shortAns: "n./v. 要求、請求",
+    meaning: "n./v. 請求、申請（cf. requirement n. 必要條件、規定要求）",
+    hack: "<b>老師筆記辨析</b>：<b>request</b>（禮貌請求、申請資金）vs. <b>requirement</b>（硬性條件、規定門檻）！",
+    example: "The country is requesting $20 million from the UN Loss and Damage Fund for immediate recovery. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_49",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "cascading",
+    syllable: "cas · cad · ing [kæsˈkedɪŋ]",
+    shortAns: "adj. 連鎖的、層層傾瀉的",
+    meaning: "adj. 連鎖反應的、接連引發的（cascade n. 小瀑布 / v. 傾瀉而下一連串壞事）",
+    hack: "<b>老師手寫畫圖義</b>：<b>cascade</b> 本指小瀑布傾瀉而下 → <b>cascading hazards</b>（連鎖災害；hazard = danger）！",
+    example: "Climate change is transforming high mountain environments and producing conditions for cascading hazards. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_50",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "firsthand",
+    syllable: "first · hand [ˈfɝstˈhænd]",
+    shortAns: "adv./adj. 第一手地、親身地",
+    meaning: "adv./adj. 親身經歷地、直接第一手的（experience ... firsthand 親身經歷）",
+    hack: "記憶法：first（第一）+ hand（手）＝親手親身體驗！反義 secondhand（二手的）。",
+    example: "Nepal contributes under 0.1% of global emissions yet is experiencing the impacts of climate change firsthand. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_51",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "volume",
+    syllable: "vol · ume [ˈvɑljəm]",
+    shortAns: "n. 量、體積（= amount）；音量；冊",
+    meaning: "n. 總量、體積 (= amount)；音量大小；書的卷/冊",
+    hack: "<b>老師筆記畫線</b>：別只記得「音量」！在新聞/科普中常指「<b>龐大的量／體積（= amount）</b>」！",
+    example: "The country's flood warning system was no match for the speed and volume of the debris flow. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_52",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "magnitude",
+    syllable: "mag · ni · tude [ˈmægnəˌtud]",
+    shortAns: "n. 重大、巨大、規模；震級",
+    meaning: "n. 巨大規模、重大程度（events of this magnitude 如此巨大規模的事件）",
+    hack: "字根 <b>magn-＝大</b>（magnificent 壯麗的、magnify 放大）→ <b>of this magnitude</b>（如此重大規模）！",
+    example: "This shows that events of this magnitude can exceed the limits of adaptation. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_53",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "exceed",
+    syllable: "ex · ceed [ɪkˈsid]",
+    shortAns: "v. 超過、超越（= go beyond）",
+    meaning: "v. 超越、超出(極限/預期)（= go beyond；形容詞 excessive 過度的）",
+    hack: "字根 ex-(出) + ceed(走)＝走出去超過界線！搭配：<b>exceed the limits</b>（超越極限）。",
+    example: "Events of this magnitude can exceed the limits of adaptation. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_54",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "adaptation",
+    syllable: "ad · ap · ta · tion [ˌædæpˈteʃən]",
+    shortAns: "n. 適應；改編作品",
+    meaning: "n. (對氣候/環境的)適應；(電影/小說)改編（動詞 adapt 適應）",
+    hack: "易混淆拼字：<b>adapt</b>（a → 適應）vs. <b>adopt</b>（o → 領養/採納）！",
+    example: "Extreme climate disasters can easily exceed the limits of local adaptation. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_55",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "unavoidable",
+    syllable: "un · a · void · a · ble [ˌʌnəˈvɔɪdəbḷ]",
+    shortAns: "adj. 不可避免的（= inevitable）",
+    meaning: "adj. 無法避免的、必然的（= inevitable；un- 不 + avoid 避免 + -able）",
+    hack: "<b>老師手寫超高頻同義詞</b>：<b>unavoidable = inevitable</b>（不可避免的），大考閱讀必考替換！",
+    example: "International recovery support has become an unavoidable part of the global climate response. (時事[A] p.3)"
+  },
+  {
+    id: "v_1204_56",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "puncture",
+    syllable: "punc · ture [ˈpʌŋktʃɚ]",
+    shortAns: "v. 刺穿、戳破；n. 刺孔",
+    meaning: "v. 刺穿(輪胎/肺/氣球)；戳破(幻想)；n. 小孔、爆胎",
+    hack: "<b>老師頁底星號補充</b>：與 <b>fracture</b>（斷裂）並列記，字根 punct-＝點/刺（acupuncture 針灸）！",
+    example: "A broken rib can dangerously puncture a lung if not treated immediately. (時事[A] p.3 筆記)"
+  },
+  {
+    id: "v_1204_57",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "individual",
+    syllable: "in · di · vid · u · al [ˌɪndəˈvɪdʒʊəl]",
+    shortAns: "adj. 個人的、個別的；n. 個人",
+    meaning: "adj. 個人的、單獨的 (individual skill / effort)；n. 個體、個人",
+    hack: "寫作萬用對比：<b>good teamwork</b>（良好團隊合作）vs. <b>individual skill / effort</b>（個人技巧/努力）！",
+    example: "Although scoring points is important, good teamwork is often more valuable than individual skill. (寫作 U1 p.16)"
+  },
+  {
+    id: "v_1204_58",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "well-timed",
+    syllable: "well · timed [ˈwɛlˈtaɪmd]",
+    shortAns: "adj. 適時的、時機掌握得宜的",
+    meaning: "adj. 掌握時機的、恰逢其時的（複合形容詞：well + p.p.）",
+    hack: "寫作高分複合形容詞：<b>a well-timed pass</b>（掌握時機的傳球）、<b>a well-timed suggestion</b>（適時的建議）！",
+    example: "A well-timed pass can create a better scoring opportunity than a careless shot. (寫作 U1 p.16)"
+  },
+  {
+    id: "v_1204_59",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "barely",
+    syllable: "bare · ly [ˈbɛrlɪ]",
+    shortAns: "adv. 幾乎不、勉強才（= hardly = scarcely）",
+    meaning: "adv. 幾乎不、僅僅勉強（具否定含意，不可再與 not 連用！）",
+    hack: "<b>寫作三劍客互換</b>：<b>barely = hardly = scarcely</b>（幾乎不）；I could barely dribble the ball while running。",
+    example: "Kevin was so exhausted the next morning that he could barely concentrate during class. (寫作 U1 p.17)"
+  },
+  {
+    id: "v_1204_60",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "doomsday",
+    syllable: "dooms · day [ˈdumzˌde]",
+    shortAns: "n. 世界末日、末日",
+    meaning: "n. 世界末日、最後審判日（doomsday scenario 末日情境）",
+    hack: "字源拆解：doom（厄運、毀滅）+ day → 世界末日！",
+    example: "Critics warned against exaggerated doomsday predictions about artificial intelligence. (講義 p.18)"
+  },
+  {
+    id: "v_1204_61",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "figure",
+    syllable: "fig · ure [ˈfɪgjɚ]",
+    shortAns: "n. 數字；人物；身材；v. 認為、計算",
+    meaning: "n. 統計數字；重要人物 (public figure)；體態身材；v. 想出 (figure out)",
+    hack: "四大高頻義：① <b>數字</b>（講義 p.18 重點義）② 人物 ③ 身材 ④ 片語 figure out（想出/弄懂）！",
+    example: "Official figures show that voter turnout by mail reached a record high. (講義 p.18)"
+  },
+  {
+    id: "v_1204_62",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "intervention",
+    syllable: "in · ter · ven · tion [ˌɪntɚˈvɛnʃən]",
+    shortAns: "n. 干預、介入",
+    meaning: "n. 干預、介入、調停（動詞 intervene；government intervention 政府介入）",
+    hack: "字根拆解：inter-(在中間) + vent-(來) → 走進中間來「干預、介入」！",
+    example: "Early intervention by independent experts prevented the crisis from escalating. (講義 p.18)"
+  },
+  {
+    id: "v_1204_63",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "instruction",
+    syllable: "in · struc · tion [ɪnˈstrʌkʃən]",
+    shortAns: "n. 指示、指令、說明",
+    meaning: "n. 指示、操作說明（常用複數 instructions）；教學指導（動詞 instruct）",
+    hack: "詞族：instruct (v. 指示) → <b>instruction</b> (n. 指令/說明) → instructor (n. 講師/教練)。",
+    example: "Please follow the voting instructions carefully before sealing the return envelope. (講義 p.18)"
+  },
+  {
+    id: "v_1204_64",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "safeguard",
+    syllable: "safe · guard [ˈsefˌgɑrd]",
+    shortAns: "n. 防護措施、保護機制；v. 保護",
+    meaning: "n. 防護措施、保障機制；v. 維護、保障",
+    hack: "合成字超直覺：safe（安全）+ guard（守衛）＝防護機制、保障！",
+    example: "Strict safeguards must be put in place to protect the integrity of every ballot. (講義 p.18)"
+  },
+  {
+    id: "v_1204_65",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "transparent",
+    syllable: "trans · par · ent [trænsˈpɛrənt]",
+    shortAns: "adj. 透明的、公開的、透明化的",
+    meaning: "adj. 透明的；資訊公開透明的（名詞 transparency 透明度）",
+    hack: "<b>紅筆畫圈重點！</b>字根 trans-(穿透) + par-(看見) → 看得透徹＝<b>透明公開的</b>！",
+    example: "The public demands a transparent counting process that everyone can trust. (講義 p.18 畫圈重點)"
+  },
+  {
+    id: "v_1204_66",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "auditor",
+    syllable: "au · di · tor [ˈɔdɪtɚ]",
+    shortAns: "n. 稽核員、審計員",
+    meaning: "n. 稽核員、審計員；旁聽生（動詞 audit 審計、稽核）",
+    hack: "字根 <b>aud-＝聽</b>（audio 音訊、audience 聽眾）→ 聽取並核對帳目/系統的人＝<b>稽核員</b>！",
+    example: "Independent auditors were hired to inspect the safety protocols of the AI lab. (講義 p.18)"
+  },
+  {
+    id: "v_1204_67",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "access",
+    syllable: "ac · cess [ˈæksɛs]",
+    shortAns: "n. 使用權、取得機會、通道；v. 存取、取得",
+    meaning: "n. 使用權、進入通道 (have access to + N)；v. 存取、取得(資訊/地點)",
+    hack: "<b>必考搭配</b>：作名詞時固定配介系詞 <b>to</b>（<b>have access to</b>）；作動詞直接接名詞（access the database），不加 to！",
+    example: "Every citizen should have equal access to reliable election information. (講義 p.18)"
+  },
+  {
+    id: "v_1204_68",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "sensible",
+    syllable: "sen · si · ble [ˈsɛnsəbḷ]",
+    shortAns: "adj. 明智的、合理的、理性的",
+    meaning: "adj. 明智的、合情理的（有 common sense 的）",
+    hack: "<b>大考頭號易混淆對比</b>：<b>sensible</b>（明智理性的）vs. <b>sensitive</b>（敏感的、有同理心的）！千千萬萬別搞混！",
+    example: "Setting clear safety standards is a sensible approach to managing new technology. (講義 p.18)"
+  },
+  {
+    id: "v_1204_69",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "breakneck",
+    syllable: "break · neck [ˈbrɛkˌnɛk]",
+    shortAns: "adj. 極快的、高速的、飛快的",
+    meaning: "adj. 快得危險的、極高速的（at a breakneck pace/speed 以驚人高速）",
+    hack: "畫面記憶：快到差點扭斷脖子（break + neck）→ <b>at a breakneck speed</b>（以飛快的速度）！",
+    example: "Artificial intelligence is advancing at a breakneck pace that outstrips current regulations. (講義 p.18)"
+  },
+  {
+    id: "v_1204_70",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "logical",
+    syllable: "log · i · cal [ˈlɑdʒɪkḷ]",
+    shortAns: "adj. 合乎邏輯的、合理的、有條理的",
+    meaning: "adj. 合乎邏輯的、理所當然的（反義 illogical 不合邏輯的）",
+    hack: "名詞 logic（邏輯）+ -al → <b>a logical conclusion</b>（合乎邏輯的結論）。",
+    example: "Expanding mail-in ballots was a logical solution during wartime deployments. (講義 p.18)"
+  },
+  {
+    id: "v_1204_71",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "scaremonger",
+    syllable: "scare · mon · ger [ˈskɛrˌmʌŋgɚ]",
+    shortAns: "v. 散播恐慌、危言聳聽；n. 造謠者",
+    meaning: "v. 故意散播恐慌、危言聳聽；n. 散布謠言製造恐慌的人",
+    hack: "<b>紅筆畫圈重點！</b>scare（嚇唬）+ monger（販子，如 warmonger 戰爭販子）→ 靠嚇人博眼球＝<b>危言聳聽</b>！",
+    example: "Scientists urged the media not to scaremonger without verified evidence. (講義 p.18 畫圈重點)"
+  },
+  {
+    id: "v_1204_72",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "enable",
+    syllable: "en · a · ble [ɪnˈebḷ]",
+    shortAns: "v. 使…能夠、使…得以（enable sb to V）",
+    meaning: "v. 使能夠 (= allow sb to V = make it possible for sb to V)",
+    hack: "<b>老師手寫四胞胎比較</b>：<b>enable / allow / empower + O + to V</b>（使能夠／允許／賦權給力量）！cf. <b>employ</b>（雇用／運用 = use）。",
+    example: "Early approaches to voting by mail enabled military service members to participate in elections. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_73",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "participate",
+    syllable: "par · tic · i · pate [pɑrˈtɪsəˌpet]",
+    shortAns: "v. 參與、參加（participate in）",
+    meaning: "v. 參加、參與（= take part in；名詞 participant 參與者 / participation 參與）",
+    hack: "不及物動詞，必接介系詞 <b>in</b>：<b>participate in elections</b>（參與選舉）！",
+    example: "Voting by mail allowed citizens to participate even when they could not return home. (時事[B] p.19-20)"
+  },
+  {
+    id: "v_1204_74",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "deployment",
+    syllable: "de · ploy · ment [dɪˈplɔɪmənt]",
+    shortAns: "n. 部署、派駐（wartime deployments 戰時部署）",
+    meaning: "n. (軍隊/資源/技術的)部署調動；動詞 deploy (be deployed overseas 被派駐海外)",
+    hack: "<b>老師手寫搭配</b>：<b>人 be deployed overseas</b>（被派駐海外）；<b>wartime deployments</b>（戰時部署）！",
+    example: "Wartime deployments took military service members far away from their polling precincts. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_75",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "precinct",
+    syllable: "pre · cinct [ˈprisɪŋkt]",
+    shortAns: "n. 選區；警局轄區",
+    meaning: "n. ①選舉區 (polling precincts 投票選區) ②(美式)警察分局轄區",
+    hack: "<b>老師星號雙義</b>：① 選區（polling precinct 投票所/選區）② 警局（美劇常見 police precinct）！",
+    example: "Wartime deployments took soldiers away from their local polling precincts. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_76",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "personnel",
+    syllable: "per · son · nel [ˌpɝsṇˈɛl]",
+    shortAns: "n. [複數概念] 全體人員、職員",
+    meaning: "n. [集合複數名詞，不加 s！] 全體工作人員、官兵（重音在尾音節 -nel）",
+    hack: "<b>老師手寫四大領域＋易混淆</b>：<b>military / technical / sales / medical personnel</b>（軍方/技術/銷售/醫療人員）；注意別與 personal（個人的）搞混！",
+    example: "The Civil War led many states to provide ways for military personnel to vote away from home. (時事[B] p.18-19)"
+  },
+  {
+    id: "v_1204_77",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "presidential",
+    syllable: "pres · i · den · tial [ˌprɛzəˈdɛnʃəl]",
+    shortAns: "adj. 總統的、總統職位的",
+    meaning: "adj. 總統的（presidential election / race 總統大選）",
+    hack: "<b>老師手寫搭配</b>：<b>run for president / the office</b>（競選總統）；<b>the Oval Office</b>（白宮橢圓形辦公室）！",
+    example: "Ohio created envelopes for soldiers to mail in their votes for the 1864 presidential election. (時事[B] p.19-20)"
+  },
+  {
+    id: "v_1204_78",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "contain",
+    syllable: "con · tain [kənˈten]",
+    shortAns: "v. 含有、包含；控制(疫情/火勢)",
+    meaning: "v. 包含、容納（名詞 container 容器、貨櫃）；遏止、控制",
+    hack: "老師筆記連結：<b>contain</b> (v. 含有) → <b>container</b> (n. 容器)；envelope contained a tally sheet。",
+    example: "This pre-printed envelope was sent from an army hospital, and it contained a tally sheet. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_79",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "tally",
+    syllable: "tal · ly [ˈtælɪ]",
+    shortAns: "n. 記錄、計票、總數；v. 計算、吻合",
+    meaning: "n. 計票記錄、帳目總數 (tally sheet 計票單)；v. 統計；相符",
+    hack: "<b>老師手寫筆記</b>：<b>tally sheet</b>（計票工作單）、<b>spreadsheet</b>（試算表）、<b>keep a tally / track of expenses</b>（追蹤支出）！",
+    example: "The envelope contained a tally sheet recording the votes of Highland County soldiers. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_80",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根拆解",
+    word: "precedent",
+    syllable: "prec · e · dent [ˈprɛsədənt]",
+    shortAns: "n. 先例、前例",
+    meaning: "n. 先例、慣例（衍生超高頻大考字：unprecedented adj. 史無前例的）",
+    hack: "<b>老師箭頭必考衍生字</b>：<b>precedent</b>（n. 先例）→ <b>unprecedented</b>（adj. 史無前例的，學測閱讀常客！）",
+    example: "Precedents for voting away from home date back to Pennsylvania's 1813 legislation. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_81",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "legislation",
+    syllable: "leg · is · la · tion [ˌlɛdʒɪsˈleʃən]",
+    shortAns: "n. 立法、法規、法律條文",
+    meaning: "n. [不可數] 立法、法律法規（詞族：legislator 立法委員 / legislative 立法的）",
+    hack: "字根 <b>leg-＝法律</b>（legal 合法的）→ <b>legislation</b>（立法、法規，不可數名詞）。",
+    example: "Precedents for absentee voting date back to Pennsylvania's 1813 legislation during the War of 1812. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_82",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "provision",
+    syllable: "pro · vi · sion [prəˈvɪʒən]",
+    shortAns: "n. 條款、規定；提供、預備物資",
+    meaning: "n. ①(法律/合約)條款、規定 ②提供、供應 ③[複數] 糧食物資（衍生自動詞 provide）",
+    hack: "<b>老師手寫必考雙義</b>：來自 <b>provide</b>！在此不譯「提供」，而是法律/政策上的「<b>條款、規定</b>」（developed provisions）！",
+    example: "Between 1861 and 1862, seven of the 11 Confederate states developed provisions for soldiers to vote. (時事[B] p.18-19)"
+  },
+  {
+    id: "v_1204_83",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔤 單字與音節",
+    word: "grant",
+    syllable: "grant [grænt]",
+    shortAns: "v. 同意、准予、授予；n. 補助金",
+    meaning: "v. 同意、准予 (grant sb sth)；n. 政府/研究補助金",
+    hack: "<b>老師手寫授與動詞</b>：<b>grant + sb + sth</b>（准予某人某事）；常見片語 take sth for granted（視…為理所當然）。",
+    example: "Most Union states granted absentee voting for military service members in time for the 1864 race. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_84",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "absentee",
+    syllable: "ab · sen · tee [ˌæbsṇˈti]",
+    shortAns: "n. 缺席者；adj. 不在籍的、缺席的",
+    meaning: "n. 缺席者；adj. 不在籍的（absentee voting 不在籍投票）",
+    hack: "<b>老師手寫反義對比</b>：<b>absent</b>（缺席的）↔ <b>present</b>（①出席/在場的 ②存在的）；字尾 -ee 表「…的人」。",
+    example: "Most Union states granted absentee voting for military service members before the 1864 election. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_85",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "marine",
+    syllable: "ma · rine [məˈrin]",
+    shortAns: "n. 海軍陸戰隊員；adj. 海洋的",
+    meaning: "n. 海軍陸戰隊員 (soldiers, sailors, and marines)；adj. 海洋的 (marine creatures / ecosystem)",
+    hack: "<b>老師手寫雙義</b>：字根 <b>mar-＝海</b>（submarine 潛水艇）→ n. 海軍陸戰隊員；adj. <b>marine ecosystem</b>（海洋生態系）！",
+    example: "The question of voting away from home grew more important as the number of soldiers, sailors, and marines grew. (時事[B] p.19)"
+  },
+  {
+    id: "v_1204_86",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🧩 字根／易混淆",
+    word: "candidate",
+    syllable: "can · di · date [ˈkændəˌdet]",
+    shortAns: "n. 候選人、求職應徵者",
+    meaning: "n. (選舉)候選人；應試者/應徵者（cf. candid adj. 坦白的、率直的）",
+    hack: "<b>p.20 老師手寫超重點比較</b>：<b>candidate</b>（n. 候選人）vs. <b>candid</b>（adj. 坦白誠實的，古羅馬候選人穿白袍象徵清白！）",
+    example: "The 1864 presidential race was between Republican Abraham Lincoln and Democratic candidate George McClellan. (時事[B] p.20)"
+  },
+  {
+    id: "v_1204_87",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 熟詞生義",
+    word: "poll",
+    syllable: "poll [pol]",
+    shortAns: "n. 民意調查；投票計票；v. 進行民調",
+    meaning: "n. ①民意調查 (opinion poll) ②投票所/投票計票 (go to the polls 去投票)",
+    hack: "<b>老師星號雙義</b>：① <b>opinion poll</b>（民調）② <b>polling precincts</b>（投票選區），注意別與 pole（桿/極點）搞混！",
+    example: "Wartime deployments took military members away from their local polling precincts. (時事[B] p.19 筆記)"
+  },
+  {
+    id: "p_1204_01",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "run in the blood",
+    syllable: "run · in · the · blood",
+    shortAns: "來自血統的、家族遺傳的",
+    meaning: "phr. (天賦/特質)存在於血統中、家族代代遺傳（= run in the family）",
+    hack: "寫作加分慣用語：Musical talent <b>runs in the blood</b>（音樂天賦是流在血裡的／家族遺傳）。",
+    example: "Some believe that certain talents run in the blood, inherited through generations. (9000單 p.41)"
+  },
+  {
+    id: "p_1204_02",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "board up",
+    syllable: "board · up",
+    shortAns: "用木板覆蓋／封閉某物",
+    meaning: "phr. 用木板把(門窗/空屋)釘起來封住（防颱風或閒置）",
+    hack: "防颱高頻搭配：<b>board up the windows</b>（用木板封住窗戶）！代名詞放中間：board it up。",
+    example: "He boarded up the window in an attempt to reduce the damage the typhoon might cause. (9000單 p.41)"
+  },
+  {
+    id: "p_1204_03",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "on board",
+    syllable: "on · board",
+    shortAns: "在船／火車／飛機上；成為團隊的一員",
+    meaning: "phr. ①已登機/上船/在車上 ②加入團隊、支持某計畫 (welcome on board)",
+    hack: "<b>雙重用法</b>：搭機廣播 All passengers are <b>on board</b>；職場歡迎新人 Welcome <b>on board</b>（歡迎加入團隊）！",
+    example: "All passengers are now on board and ready for departure. (9000單 p.41)"
+  },
+  {
+    id: "p_1204_04",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "boil the ocean",
+    syllable: "boil · the · o · cean",
+    shortAns: "無法辦到的事、試圖做不可能的任務",
+    meaning: "phr. 煮沸海洋（比喻野心過大、不可能完成的任務）",
+    hack: "生動比喻：把整片大海煮滾 → <b>不可能辦到的事</b>！",
+    example: "Trying to solve all the world's problems at once is like trying to boil the ocean. (9000單 p.41)"
+  },
+  {
+    id: "p_1204_05",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "boiling with rage",
+    syllable: "boil · ing · with · rage",
+    shortAns: "怒火中燒、氣得七竅生煙",
+    meaning: "phr. 氣得像滾水一樣沸騰、怒不可遏（rage n. 狂怒）",
+    hack: "寫作情緒高級替換：把 very angry 升級成 <b>be boiling with rage</b>！",
+    example: "He was boiling with rage, unable to stay calm after the injustice he had witnessed. (9000單 p.42)"
+  },
+  {
+    id: "p_1204_06",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "boil down to",
+    syllable: "boil · down · to",
+    shortAns: "歸根究底、總結起來是",
+    meaning: "phr. 濃縮歸結為、說到底就是…（to 為介系詞，後接名詞）",
+    hack: "畫面記憶：湯熬煮濃縮到底剩下精華 → <b>It all boils down to + N</b>（歸根究底就是…）！",
+    example: "After hours of discussion, it all boiled down to the fact that we needed more resources. (9000單 p.42)"
+  },
+  {
+    id: "p_1204_07",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "bring to a boil",
+    syllable: "bring · to · a · boil",
+    shortAns: "使…煮沸、燒開",
+    meaning: "phr. 把(水/湯)加熱煮至沸騰（boil 在此當名詞，必加冠詞 a）",
+    hack: "食譜與克漏字必考：<b>bring sth. to a boil</b>（把…煮滾），別漏掉不定冠詞 <b>a</b>！",
+    example: "She placed the pot on the stove and brought the soup to a boil before adding the vegetables. (9000單 p.42)"
+  },
+  {
+    id: "p_1204_08",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "bone up on",
+    syllable: "bone · up · on",
+    shortAns: "臨時抱佛腳、死記硬背、惡補",
+    meaning: "phr. 考前突擊複習、死記硬背（= cram for）",
+    hack: "學生最貼切片語：<b>bone up on all the key concepts</b>（考前惡補所有核心觀念）！",
+    example: "Before his final exam, he boned up on all the key concepts to make sure he passed. (9000單 p.43)"
+  },
+  {
+    id: "p_1204_09",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "boot out",
+    syllable: "boot · out",
+    shortAns: "將某人踢出、開除、趕走",
+    meaning: "phr. 把某人強行趕出(團隊/比賽/職位) (= kick out)",
+    hack: "畫面記憶：穿大靴子(boot)一腳把人踢出去(out) → <b>boot sb. out of...</b>！",
+    example: "They decided to boot him out of the game for cheating. (9000單 p.43)"
+  },
+  {
+    id: "p_1204_10",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "do not bother to",
+    syllable: "do · not · both · er · to",
+    shortAns: "懶得做…、不費心去做…",
+    meaning: "phr. 懶得費心去做某事（後接原形動詞 VR，亦可接 V-ing）",
+    hack: "高頻句型：<b>didn't bother to turn up</b>（連出現都懶得出現）；<b>Don't bother!</b>（別麻煩了！）",
+    example: "The team went to a lot of trouble for their dinner party, but half the guests didn't bother to turn up. (9000單 p.44)"
+  },
+  {
+    id: "p_1204_11",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "the brains of",
+    syllable: "the · brains · of",
+    shortAns: "(某團體)的智囊、幕後軍師",
+    meaning: "phr. 團體中出主意的核心人物、智囊（注意 brain 要加 s！）",
+    hack: "<b>必考單複數陷阱</b>：表示「團體的智囊」時固定用複數 <b>the brains of + 團體</b>（就算指單一個人也加 s！）",
+    example: "She is known as the brains of the team, always coming up with brilliant solutions. (9000單 p.45)"
+  },
+  {
+    id: "p_1204_12",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "hit the brakes",
+    syllable: "hit · the · brakes",
+    shortAns: "踩剎車；減慢或暫停正在做的事",
+    meaning: "phr. ①緊急踩剎車 ②(比喻)暫緩、喊停某個專案或行動 (hit the brakes on sth)",
+    hack: "商業與新聞超常用：<b>hit the brakes on the project</b>（先暫緩這個專案），brake 恆用複數 brakes！",
+    example: "The manager told us to hit the brakes on the project until we had more information. (9000單 p.45)"
+  },
+  {
+    id: "p_1204_13",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "branch into",
+    syllable: "branch · in · to",
+    shortAns: "分岔成…；跨足擴展業務到…",
+    meaning: "phr. (河流/道路)分岔成兩條；(企業)拓展新領域",
+    hack: "搭配介系詞 <b>into</b>：The river <b>branches into</b> two smaller streams（河水分岔成兩條小支流）。",
+    example: "The river branches into two smaller streams further downstream. (9000單 p.45)"
+  },
+  {
+    id: "p_1204_14",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "wake up",
+    syllable: "wake · up",
+    shortAns: "醒來；喚醒、叫醒",
+    meaning: "phr. ①(不及物)醒來 ②(可分及物)喚醒某人 (= awake / awaken)",
+    hack: "<b>L9 必考代名詞位置</b>：當受詞是代名詞（you/him/me）時，<b>必須放在 wake 與 up 中間</b>：<b>wake you up</b>（不可寫 wake up you）！",
+    example: "I'll wake you up at seven so that you won't miss the morning train. (片語 L9 p.123-124)"
+  },
+  {
+    id: "p_1204_15",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "take charge of",
+    syllable: "take · charge · of",
+    shortAns: "主持、負責、接管（= have charge of）",
+    meaning: "phr. 負責管理、主持 (= have charge of = be in charge of)",
+    hack: "<b>L9 同義三胞胎</b>：<b>take charge of</b> = <b>have charge of</b> = <b>be in charge of</b>；注意無冠詞 the！",
+    example: "Though young, he takes charge of the whole company with great confidence. (片語 L9 p.125)"
+  },
+  {
+    id: "p_1204_16",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "get in touch with",
+    syllable: "get · in · touch · with",
+    shortAns: "與…取得聯絡（= communicate with）",
+    meaning: "phr. 與某人取得聯繫 (= get/come into contact with)",
+    hack: "<b>L9 聯絡家族一次背</b>：<br>• 取得聯絡：<b>get in touch with</b><br>• 保持聯絡：<b>keep in touch with</b><br>• 失去聯絡：<b>lose touch with / be out of touch with</b>！",
+    example: "I have been trying all morning to get in touch with Mr. Jones. (片語 L9 p.126)"
+  },
+  {
+    id: "p_1204_17",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "take care of",
+    syllable: "take · care · of",
+    shortAns: "照顧、照料；留意（= look after）",
+    meaning: "phr. 照顧人或物 (= look after = care for)；可插形容詞：take good/better care of",
+    hack: "<b>L9 三大陷阱辨析</b>：<br>1. <b>take after</b>＝長得像（常與 <b>look after</b> 照顧混淆！）<br>2. <b>care for</b> 否定/疑問可表「喜歡/想要」<br>3. <b>take care</b>（無 of）＝小心留意！",
+    example: "The doctor says that she should take better care of herself. (片語 L9 p.127-128)"
+  },
+  {
+    id: "p_1204_18",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "once in a while",
+    syllable: "once · in · a · while",
+    shortAns: "偶爾、有時（= occasionally）",
+    meaning: "phr. 偶爾、間或（頻率副詞，常放句首或句尾）",
+    hack: "<b>L9 偶爾七胞胎全收錄</b>：<b>once in a while</b> = occasionally = now and then (again) = from time to time = at times = on occasion = off and on！",
+    example: "Previously I saw him very often, but now he comes here only once in a while. (片語 L9 p.128-129)"
+  },
+  {
+    id: "p_1204_19",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "at work",
+    syllable: "at · work",
+    shortAns: "發揮作用、正在運作中",
+    meaning: "phr. (某股力量/因素)在幕後發揮作用、正在運作；在工作中",
+    hack: "<b>熟詞生義片語</b>：別只譯「在上班」！在閱讀測驗中 <b>climate change was at work</b>＝氣候變遷正在發揮影響力！",
+    example: "Climate change was at work, conditioning the slope for failure long before the collapse. (時事[A] p.2)"
+  },
+  {
+    id: "p_1204_20",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "unaccounted for",
+    syllable: "un · ac · count · ed · for",
+    shortAns: "下落不明、失蹤（= missing）",
+    meaning: "phr. (災難後)下落不明、未被查明去向（= missing）",
+    hack: "<b>老師頁頂手寫補充</b>：<b>account for</b>＝解釋／佔比例 → <b>unaccounted for</b>＝無法交代去向＝<b>下落不明 (missing)</b>！",
+    example: "After the devastating debris flow, thousands of residents remained unaccounted for. (時事[A] p.2 筆記)"
+  },
+  {
+    id: "p_1204_21",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "in terms of",
+    syllable: "in · terms · of",
+    shortAns: "就…而言、以…觀點來看",
+    meaning: "phr. 就…方面而言、從…的角度（大考作文/克漏字超高頻片語）",
+    hack: "<b>老師星號必考</b>：<b>in terms of + N</b>（就…而言），注意 term 必加 <b>s</b>！",
+    example: "Nepal framed the request in terms of climate justice, saying it paid the ultimate price. (時事[A] p.3)"
+  },
+  {
+    id: "p_1204_22",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "yet another",
+    syllable: "yet · an · oth · er",
+    shortAns: "還有另一個、又一個（強調接連發生）",
+    meaning: "phr. 又一個、再一次（帶有無奈或強調一再發生的語氣）",
+    hack: "時事新聞高頻開頭：<b>yet another warning sign</b>（又一個警訊）；對比連詞 <b>yet</b>（然而 = but）。",
+    example: "The Rasuwa disaster is yet another warning sign that climate change is transforming mountain environments. (時事[A] p.3)"
+  },
+  {
+    id: "p_1204_23",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "no match for",
+    syllable: "no · match · for",
+    shortAns: "不是…的對手、完全無法匹敵",
+    meaning: "phr. 遠非…的對手、敵不過（match 在此指「勢均力敵的對手」）",
+    hack: "閱讀必考語氣：The warning system <b>was no match for</b> the debris flow（預警系統根本敵不過土石流）！",
+    example: "The country's flood warning system was no match for the speed and volume of the debris flow. (時事[A] p.3)"
+  },
+  {
+    id: "p_1204_24",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "bottle up",
+    syllable: "bot · tle · up",
+    shortAns: "壓抑、憋住(情緒)",
+    meaning: "phr. 把情緒/怒火壓抑在心底不說出來（bottle sth up）",
+    hack: "<b>老師頁底手寫筆記</b>：把情緒裝進瓶子蓋緊 → <b>bottle up your emotions</b>（壓抑你的情緒）！",
+    example: "It is unhealthy to bottle up your emotions instead of talking to someone you trust. (時事[A] p.3 筆記)"
+  },
+  {
+    id: "p_1204_25",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "instead of",
+    syllable: "in · stead · of",
+    shortAns: "不…反而…、代替（+ N / V-ing）",
+    meaning: "phr. 介系詞片語，後必接名詞或動名詞 V-ing，不可直接接句子",
+    hack: "<b>寫作 U1 句法秘笈</b>：<b>Instead of + V-ing</b>（不但沒有…反而…）；對比副詞 instead 單獨用不接名詞！",
+    example: "Instead of laughing at me, my friends patiently taught me the basic skills and encouraged me to keep practicing. (寫作 U1 p.17)"
+  },
+  {
+    id: "p_1204_26",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "at first",
+    syllable: "at · first",
+    shortAns: "起初、一開始（= initially = in the beginning）",
+    meaning: "phr. 一開始、最初（暗示後來情況有所轉變）",
+    hack: "<b>寫作 U1 老師手寫三替換</b>：<b>At first</b> = <b>Initially</b> = <b>In the beginning</b>（起初）！",
+    example: "At first, I could barely dribble the ball while running, and most of my shots missed the basket. (寫作 U1 p.17)"
+  },
+  {
+    id: "p_1204_27",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "free throw",
+    syllable: "free · throw",
+    shortAns: "n. (籃球)罰球",
+    meaning: "phr. 籃球罰球（搭配：practice dribbling, passing, and free throws）",
+    hack: "籃球寫作必備三大基本功：<b>dribbling</b>（運球）、<b>passing</b>（傳球）、<b>free throws</b>（罰球）！",
+    example: "After each game, my friends and I usually practice basic skills such as dribbling, passing, and free throws. (寫作 U1 p.16)"
+  },
+  {
+    id: "p_1204_28",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "cast a vote",
+    syllable: "cast · a · vote",
+    shortAns: "投下一票（= cast a ballot）",
+    meaning: "phr. 投票（動詞用 cast 投出，三態同形 cast-cast-cast）",
+    hack: "<b>老師手寫選舉搭配</b>：<b>cast a vote / cast a ballot</b>（投下一票）；<b>mail-in voting</b>（郵寄投票）；<b>mid-term election</b>（期中選舉）！",
+    example: "Mail-in voting allows citizens deployed overseas to cast a ballot safely on time. (時事[B] p.19 筆記)"
+  },
+  {
+    id: "p_1204_29",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "keep a tally of",
+    syllable: "keep · a · tal · ly · of",
+    shortAns: "追蹤、記錄總數（= keep track of）",
+    meaning: "phr. 持續記錄、追蹤(票數/支出)（= keep track of）",
+    hack: "<b>老師手寫同義替換</b>：<b>keep a tally of = keep track of</b>（追蹤記錄，例：keep track of expenses 記錄支出）！",
+    example: "We use a spreadsheet to keep a tally of our monthly expenses. (時事[B] p.19 筆記)"
+  },
+  {
+    id: "p_1204_30",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "run for president",
+    syllable: "run · for · pres · i · dent",
+    shortAns: "競選總統（= run for the office）",
+    meaning: "phr. 參選總統／公職（run for + 職位名稱，職位前不加冠詞）",
+    hack: "<b>老師手寫政治常考</b>：<b>run for president</b>（競選總統）＝ <b>run for the office</b>（競選公職）；<b>the Oval Office</b>（白宮總統辦公室）！",
+    example: "Abraham Lincoln ran for president again in the historic 1864 election. (時事[B] p.19 筆記)"
+  },
+  {
+    id: "p_1204_31",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 必考片語",
+    word: "in person",
+    syllable: "in · per · son",
+    shortAns: "親自、當面、本人到場",
+    meaning: "phr. 本人親自到場（相對於郵寄 by mail 或線上 online）",
+    hack: "高頻對比：<b>vote in person</b>（親自到場投票）vs. <b>vote by mail</b>（郵寄投票）！",
+    example: "Election systems changed to allow citizens to participate even when they could not return home to vote in person. (時事[B] p.20)"
+  },
+  {
+    id: "g_1204_01",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "be in charge of vs. be in the charge of",
+    syllable: "active vs. passive (the)",
+    shortAns: "主動「負責照顧」vs. 被動「由…負責照料」",
+    meaning: "文法對比：無 the 表主動（人負責管理某事/某人）；加 the 表被動（某人/某物由…掌管照料）",
+    hack: "<b>L9 頭號必考秒殺題！</b><br>• 主動（無 the）：The nurse <b>was in charge of</b> the patients.（護士照顧病人）<br>• 被動（有 the）：The patients <b>were in the charge of</b> the nurse.（病人由護士照料）！",
+    example: "The nurse was in charge of the patients. = The patients were in the charge of the nurse. (片語 L9 p.124-125)"
+  },
+  {
+    id: "g_1204_02",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "have a good time + V-ing",
+    syllable: "have · a · good / hard · time + V-ing",
+    shortAns: "做某事很愉快／很困難（必接 V-ing，不可接 to V！）",
+    meaning: "文法公式：have a good / wonderful / hard time + (in) V-ing；time 指「一段時間」須加冠詞 a",
+    hack: "<b>L9 必考陷阱</b>：後方接動作時<b>必須用動名詞 V-ing</b>，絕不可接 to V！反義 <b>have a hard time + V-ing</b>（做…很吃力）用法完全相同！",
+    example: "I have a good time doing homework with you. / He always has a hard time communicating with others. (片語 L9 p.127)"
+  },
+  {
+    id: "g_1204_03",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "quite a few vs. quite a little",
+    syllable: "countable vs. uncountable",
+    shortAns: "相當多：quite a few + 可數複數 vs. quite a little + 不可數",
+    meaning: "文法對比：quite a few = a good few = not a few (+ 複數可數名詞)；quite a little = not a little (+ 不可數名詞)",
+    hack: "<b>L9 數量詞秒殺</b>：<br>1. <b>quite a few</b> 絕不可少 a！（❌ quite few / quite the few）<br>2. <b>few</b> 含否定（幾乎沒有）vs. <b>a few</b> 含肯定（一些）<br>3. 接 beer/water 等不可數用 <b>quite a little</b>！",
+    example: "Quite a few students were absent yesterday. / He drank quite a little beer yesterday. (片語 L9 p.129-130)"
+  },
+  {
+    id: "g_1204_04",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "used to + V",
+    syllable: "used · to + VR",
+    shortAns: "過去常常（現在已不再如此；to 為不定詞接原形！）",
+    meaning: "文法公式：S + used to + VR（表示過去持續的習慣或狀態）；否定 didn't use to / usedn't to；疑問 Did ... use to ...?",
+    hack: "<b>L9 三胞胎辨析 (1/3)</b>：只有 <b>used to</b>（前面沒 be/get）的 to 是不定詞，後接<b>原形動詞 VR</b>！否定記助動詞還原：<b>didn't use to</b>！",
+    example: "When I was younger, I used to play tennis quite well. / She didn't use to play basketball. (片語 L9 p.130)"
+  },
+  {
+    id: "g_1204_05",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "be used to + V-ing",
+    syllable: "be · used · to + N / V-ing",
+    shortAns: "習慣於…(目前狀態；to 是介系詞，後接 N / V-ing！)",
+    meaning: "文法公式：S(人) + be used to + N / V-ing（= be accustomed to，強調「已經習慣的狀態」）",
+    hack: "<b>L9 三胞胎辨析 (2/3)</b>：這裡的 <b>to 是介系詞</b>，後接 <b>V-ing 或名詞</b>！<br>⚠️ 防呆：若主詞是「物」，be used to + VR 是「被用來做…」（Wood is used to make paper）！",
+    example: "I am used to studying with Mr. Jones. / My grandparents are used to living in the country. (片語 L9 p.131)"
+  },
+  {
+    id: "g_1204_06",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "get used to + V-ing",
+    syllable: "get · used · to + N / V-ing",
+    shortAns: "逐漸習慣於…(動態過程；to 是介系詞接 N / V-ing！)",
+    meaning: "文法公式：get / become used to + N / V-ing（強調「由不習慣變成習慣的過程」）",
+    hack: "<b>L9 三胞胎辨析 (3/3)</b>：<b>get used to</b>（動態漸進）vs. <b>be used to</b>（靜態已習慣）！兩者 to 都是介系詞，後必接 <b>N / V-ing</b>！",
+    example: "You should try to get used to getting up early. / He used to stay up late, but now he is used to going to bed early. (片語 L9 p.131-132)"
+  },
+  {
+    id: "g_1204_07",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "make believe",
+    syllable: "make · be · lieve",
+    shortAns: "假裝（= pretend；believe 恆用原形，過去式 made believe！）",
+    meaning: "文法公式：make believe + that 子句 / to V（由 make people believe 演變而來，故 believe 永不加 d/ing/s）",
+    hack: "<b>L9 頭號字形陷阱（p.133 Q4 真題）</b>：過去式是 <b>made believe</b>，進行式是 <b>making believe</b>！絕不可寫 ❌ made believed 或 ❌ made belief！",
+    example: "George made believe that he was sick so that he would not have to go to school. (片語 L9 p.132-133)"
+  },
+  {
+    id: "g_1204_08",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "leave + O + OC",
+    syllable: "leave + O + V-ing / p.p. / adj.",
+    shortAns: "使／讓某人或某物維持在、造成某種狀態",
+    meaning: "文法公式：leave (left) + 受詞 O + 受詞補語 OC（OC 可用 V-ing 主動持續 / V-p.p. 被動 / adj. / 介+N）",
+    hack: "<b>兩篇時事雙重強調！</b>災難新聞必考句型：The disaster <b>left</b> many people <b>missing</b> (V-ing) and <b>dead</b> (adj.) / <b>killed</b> (V-p.p.)！",
+    example: "The debris flow killed over 1,300 people and left 5,000 more missing. (時事[A] p.2 ＆ [B] p.18 筆記)"
+  },
+  {
+    id: "g_1204_09",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "under no circumstances",
+    syllable: "un · der · no · cir · cum · stan · ces",
+    shortAns: "絕不、在任何情況下都不（置句首須倒裝！）",
+    meaning: "文法公式：Under no circumstances / conditions + 助動詞 + S + V（否定副詞片語置句首強制倒裝）",
+    hack: "<b>老師井字號重點 #</b>：<b>under no conditions / circumstances</b>（絕不）放句首時，後面主詞動詞要倒裝（如 Under no circumstances should we give up）！",
+    example: "Under no circumstances should students compromise their academic integrity. (時事[A] p.2 筆記)"
+  },
+  {
+    id: "g_1204_10",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "attribute A to B",
+    syllable: "at · tri · bute · A · to · B",
+    shortAns: "把 A(結果) 歸因於 B(原因)",
+    meaning: "文法公式：attribute + 結果(A) + to + 原因(B)；被動：結果(A) + be attributed to + 原因(B)",
+    hack: "<b>老師井字號重點 #</b>：記口訣「<b>果前因後</b>」！<b>attribute + 果 + to + 因</b>（主動）；<b>果 be attributed to 因</b>（被動）！",
+    example: "Scientists attributed the devastating Nepal floods to rapid atmospheric warming. (時事[A] p.2 筆記)"
+  },
+  {
+    id: "g_1204_11",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "cannot ... without ...",
+    syllable: "double negative & implied subjunctive",
+    shortAns: "雙重否定／暗藏假設法：若沒有…就無法…",
+    meaning: "文法公式：① 雙重否定 cannot ... without ... ② 暗藏假設法 would not be complete without + N / V-ing",
+    hack: "<b>寫作 U1 p.16 老師手寫王牌句型！</b><br>• 雙重否定：cannot be completed without cooperation<br>• <b>暗藏假設法</b>：A trip to Taiwan <b>would not be complete without</b> (paying) a visit to night markets！",
+    example: "A trip to Taiwan would not be complete without paying a visit to night markets. (寫作 U1 p.16 筆記)"
+  },
+  {
+    id: "g_1204_12",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "while + V-ing",
+    syllable: "while + (S + be) + V-ing",
+    shortAns: "當正在…時（副詞子句主詞相同省略 S + be）",
+    meaning: "文法公式：從屬連接詞 (while / when) 後方若主詞與主句相同，可省略「主詞 + be 動詞」，直接保留 V-ing / V-p.p.",
+    hack: "<b>寫作 U1 p.17 老師批註</b>：I could barely dribble the ball <b>while (I was) running</b>（一邊跑步一邊運球）！",
+    example: "At first, I could barely dribble the ball while running, and most of my shots missed the basket. (寫作 U1 p.17)"
+  },
+  {
+    id: "g_1204_13",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "lead + O + to V",
+    syllable: "lead / cause / enable + O + to VR",
+    shortAns: "導致某人去做某事（= cause sb to V）",
+    meaning: "文法公式：lead (led) / cause / allow / enable / empower + O + to VR",
+    hack: "<b>p.18-19 老師手寫動詞句型總整理</b>：<br>• 導致：<b>lead / cause + O + to V</b><br>• 使能夠：<b>allow / enable / empower + O + to V</b><br>⚠️ 注意 <b>let + O + VR</b>（無 to），絕不可寫 let sb can！",
+    example: "The Civil War led many states to provide ways for military personnel to vote away from home. (時事[B] p.18-19)"
+  },
+  {
+    id: "g_1204_14",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "date back to",
+    syllable: "date / go · back · to (active!)",
+    shortAns: "追溯回…(恆主動無被動！被動用 be traced back to)",
+    meaning: "文法對比：date back to = go back to + 時代（永遠主動，不用被動、不用進行式！）= be traced back to（被動）",
+    hack: "<b>學測文法超級愛考！</b><br>• 主動無被動：<b>date back to</b> / <b>go back to</b> + 時代<br>• 被動寫法：<b>be traced back to</b> + 時代（切勿寫 is dated back to！）",
+    example: "Precedents for voting away from home date back to Pennsylvania's 1813 legislation. (時事[B] p.18-19 筆記)"
+  },
+  {
+    id: "g_1204_15",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "in the absence of",
+    syllable: "in · the · ab · sence / pres · ence · of",
+    shortAns: "在沒有…的情況下（= without）↔ in the presence of（= with）",
+    meaning: "文法對比：in the absence of + N（= without 在缺乏…下）↔ in the presence of + N（= with 在有…在場/存在下）",
+    hack: "<b>p.18 老師井字號 # 高階寫作替換</b>：把國中的 without / with 升級成 <b>in the absence of</b> / <b>in the presence of</b>，作文立刻加分！",
+    example: "In the absence of absentee voting provisions, deployed soldiers could not participate in elections. (時事[B] p.18 筆記)"
+  },
+  {
+    id: "g_1204_16",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "the number of vs. a number of",
+    syllable: "the number (+單V) vs. a number (+複V)",
+    shortAns: "…的數量（配單數V）vs. 許多（= numerous，配複數V）",
+    meaning: "主詞動詞一致必考：① the number of + 複數N + 單數動詞 ② a number of + 複數N + 複數動詞 (= numerous / many)",
+    hack: "<b>p.18 老師手寫文法秒殺</b>：<br>• <b>the number of</b> soldiers <b>is</b> growing（士兵的「數量」正在增加 → 單數！）<br>• <b>a number of</b> soldiers <b>are</b> voting（＝<b>numerous / many</b> 許多士兵 → 複數！）",
+    example: "The question grew more important as the number of soldiers, sailors, and marines grew. (時事[B] p.18-19 筆記)"
+  },
+  {
+    id: "g_1204_17",
+    pack: "lichi_1204",
+    packName: "李奇 12/04",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "⚡ 文法秒殺",
+    word: "approach to + V-ing",
+    syllable: "ap · proach · to + N / V-ing",
+    shortAns: "解決／做…的方法（名詞後接介系詞 to + N / V-ing！）",
+    meaning: "文法辨析：① approach (n. 方法) + 介系詞 to + N / V-ing ② approach (v. 接近) 為及物動詞，直接接名詞，不加 to！",
+    hack: "<b>p.19 老師畫框重點！</b><br>• 名詞「方法」：<b>approaches to voting</b>（to 是介系詞，後必接 <b>N / V-ing</b>！）<br>• 動詞「接近」：approach the building（直接接名詞，絕不可寫 approach to the building！）",
+    example: "Early approaches to voting by mail in the U.S. enabled military service members to participate in elections. (時事[B] p.19)"
+  },
+  // ==========================================================================
+  // 📚 歷屆考試、二段範圍與錯題題庫 (共 589 張)
   // ==========================================================================
   {
     id: "x_1122_01",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 錯題衍生字",
@@ -745,6 +2643,7 @@
   {
     id: "x_1122_02",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 空白衍生字",
@@ -758,6 +2657,7 @@
   {
     id: "x_1122_03",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 R2 空白單字",
@@ -771,6 +2671,7 @@
   {
     id: "x_1122_04",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 R2 空白單字",
@@ -784,6 +2685,7 @@
   {
     id: "x_1122_05",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 R2 空白單字",
@@ -797,6 +2699,7 @@
   {
     id: "x_1122_06",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "meaning",
     catName: "🔍 閱測錯題關鍵字",
@@ -810,6 +2713,7 @@
   {
     id: "x_1122_07",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔍 閱測核心單字",
@@ -823,6 +2727,7 @@
   {
     id: "x_1122_08",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 翻譯核心單字",
@@ -836,6 +2741,7 @@
   {
     id: "x_1122_09",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🚨 雙殺錯題片語",
@@ -849,6 +2755,7 @@
   {
     id: "x_1122_10",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 翻譯錯題片語",
@@ -862,6 +2769,7 @@
   {
     id: "x_1122_11",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 錯題介系詞搭配",
@@ -875,6 +2783,7 @@
   {
     id: "x_1122_12",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 錯題介系詞陷阱",
@@ -888,6 +2797,7 @@
   {
     id: "x_1122_13",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 錯題文法陷阱",
@@ -901,6 +2811,7 @@
   {
     id: "x_1122_14",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 錯題核心句型",
@@ -914,6 +2825,7 @@
   {
     id: "x_1122_15",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔍 篇章結構關鍵字",
@@ -927,6 +2839,7 @@
   {
     id: "x_1122_16",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "meaning",
     catName: "🔍 閱測熟詞生義",
@@ -940,6 +2853,7 @@
   {
     id: "x_1122_17",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -953,6 +2867,7 @@
   {
     id: "x_1122_18",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "💎 考卷高價片語",
@@ -966,6 +2881,7 @@
   {
     id: "x_1122_19",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "💎 考卷高價片語",
@@ -979,6 +2895,7 @@
   {
     id: "x_1122_20",
     pack: "lichi_1122x",
+    packName: "11/22 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -989,12 +2906,10 @@
     hack: "龍騰 L6 自由女神像必考背景字！這層綠色 <b>patina</b> 保護雕像免受風雨侵蝕（exposure to wind and water）。",
     example: "The copper reacted with air and water, forming a green layer called patina. (Cloze C)"
   },
-  // ==========================================================================
-  // 📚 二段全範圍與歷屆核心題庫 (共 569 張)
-  // ==========================================================================
   {
     id: "m2tb_001",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1008,6 +2923,7 @@
   {
     id: "m2tb_002",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1021,6 +2937,7 @@
   {
     id: "m2tb_003",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1034,6 +2951,7 @@
   {
     id: "m2tb_004",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1047,6 +2965,7 @@
   {
     id: "m2tb_005",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "meaning",
     catName: "📘 L4 熟詞生義",
@@ -1060,6 +2979,7 @@
   {
     id: "m2tb_006",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1073,6 +2993,7 @@
   {
     id: "m2tb_007",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1086,6 +3007,7 @@
   {
     id: "m2tb_008",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1099,6 +3021,7 @@
   {
     id: "m2tb_009",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1112,6 +3035,7 @@
   {
     id: "m2tb_010",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1125,6 +3049,7 @@
   {
     id: "m2tb_011",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1138,6 +3063,7 @@
   {
     id: "m2tb_012",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1151,6 +3077,7 @@
   {
     id: "m2tb_013",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1164,6 +3091,7 @@
   {
     id: "m2tb_014",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1177,6 +3105,7 @@
   {
     id: "m2tb_015",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1190,6 +3119,7 @@
   {
     id: "m2tb_016",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1203,6 +3133,7 @@
   {
     id: "m2tb_017",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "meaning",
     catName: "📘 L4 熟詞生義",
@@ -1216,6 +3147,7 @@
   {
     id: "m2tb_018",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1229,6 +3161,7 @@
   {
     id: "m2tb_019",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1242,6 +3175,7 @@
   {
     id: "m2tb_020",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L4 單字",
@@ -1255,6 +3189,7 @@
   {
     id: "m2tb_021",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L4 片語",
@@ -1268,6 +3203,7 @@
   {
     id: "m2tb_022",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L4 片語",
@@ -1281,6 +3217,7 @@
   {
     id: "m2tb_023",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L4 片語",
@@ -1294,6 +3231,7 @@
   {
     id: "m2tb_024",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L4 片語",
@@ -1307,6 +3245,7 @@
   {
     id: "m2tb_025",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L4 片語",
@@ -1320,6 +3259,7 @@
   {
     id: "m2tb_026",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1333,6 +3273,7 @@
   {
     id: "m2tb_027",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1346,6 +3287,7 @@
   {
     id: "m2tb_028",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1359,6 +3301,7 @@
   {
     id: "m2tb_029",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "meaning",
     catName: "📘 L5 熟詞生義",
@@ -1372,6 +3315,7 @@
   {
     id: "m2tb_030",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1385,6 +3329,7 @@
   {
     id: "m2tb_031",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1398,6 +3343,7 @@
   {
     id: "m2tb_032",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1411,6 +3357,7 @@
   {
     id: "m2tb_033",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1424,6 +3371,7 @@
   {
     id: "m2tb_034",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1437,6 +3385,7 @@
   {
     id: "m2tb_035",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1450,6 +3399,7 @@
   {
     id: "m2tb_036",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1463,6 +3413,7 @@
   {
     id: "m2tb_037",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1476,6 +3427,7 @@
   {
     id: "m2tb_038",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1489,6 +3441,7 @@
   {
     id: "m2tb_039",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1502,6 +3455,7 @@
   {
     id: "m2tb_040",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1515,6 +3469,7 @@
   {
     id: "m2tb_041",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1528,6 +3483,7 @@
   {
     id: "m2tb_042",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1541,6 +3497,7 @@
   {
     id: "m2tb_043",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1554,6 +3511,7 @@
   {
     id: "m2tb_044",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1567,6 +3525,7 @@
   {
     id: "m2tb_045",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1580,6 +3539,7 @@
   {
     id: "m2tb_046",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 單字",
@@ -1593,6 +3553,7 @@
   {
     id: "m2tb_047",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L5 片語",
@@ -1606,6 +3567,7 @@
   {
     id: "m2tb_048",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L5 片語",
@@ -1619,6 +3581,7 @@
   {
     id: "m2tb_049",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L5 片語",
@@ -1632,6 +3595,7 @@
   {
     id: "m2tb_050",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L5 片語",
@@ -1645,6 +3609,7 @@
   {
     id: "m2tb_051",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1658,6 +3623,7 @@
   {
     id: "m2tb_052",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1671,6 +3637,7 @@
   {
     id: "m2tb_053",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1684,6 +3651,7 @@
   {
     id: "m2tb_054",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1697,6 +3665,7 @@
   {
     id: "m2tb_055",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1710,6 +3679,7 @@
   {
     id: "m2tb_056",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1723,6 +3693,7 @@
   {
     id: "m2tb_057",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1736,6 +3707,7 @@
   {
     id: "m2tb_058",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1749,6 +3721,7 @@
   {
     id: "m2tb_059",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1762,6 +3735,7 @@
   {
     id: "m2tb_060",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1775,6 +3749,7 @@
   {
     id: "m2tb_061",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1788,6 +3763,7 @@
   {
     id: "m2tb_062",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1801,6 +3777,7 @@
   {
     id: "m2tb_063",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1814,6 +3791,7 @@
   {
     id: "m2tb_064",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1827,6 +3805,7 @@
   {
     id: "m2tb_065",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1840,6 +3819,7 @@
   {
     id: "m2tb_066",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L5 補充單字",
@@ -1853,6 +3833,7 @@
   {
     id: "m2tb_067",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1866,6 +3847,7 @@
   {
     id: "m2tb_068",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1879,6 +3861,7 @@
   {
     id: "m2tb_069",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1892,6 +3875,7 @@
   {
     id: "m2tb_070",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1905,6 +3889,7 @@
   {
     id: "m2tb_071",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1918,6 +3903,7 @@
   {
     id: "m2tb_072",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1931,6 +3917,7 @@
   {
     id: "m2tb_073",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1944,6 +3931,7 @@
   {
     id: "m2tb_074",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1957,6 +3945,7 @@
   {
     id: "m2tb_075",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1970,6 +3959,7 @@
   {
     id: "m2tb_076",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "meaning",
     catName: "📘 L6 熟詞生義",
@@ -1983,6 +3973,7 @@
   {
     id: "m2tb_077",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -1996,6 +3987,7 @@
   {
     id: "m2tb_078",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2009,6 +4001,7 @@
   {
     id: "m2tb_079",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2022,6 +4015,7 @@
   {
     id: "m2tb_080",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2035,6 +4029,7 @@
   {
     id: "m2tb_081",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2048,6 +4043,7 @@
   {
     id: "m2tb_082",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2061,6 +4057,7 @@
   {
     id: "m2tb_083",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2074,6 +4071,7 @@
   {
     id: "m2tb_084",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2087,6 +4085,7 @@
   {
     id: "m2tb_085",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2100,6 +4099,7 @@
   {
     id: "m2tb_086",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2113,6 +4113,7 @@
   {
     id: "m2tb_087",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2126,6 +4127,7 @@
   {
     id: "m2tb_088",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2139,6 +4141,7 @@
   {
     id: "m2tb_089",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "vocab",
     cat: "phonics",
     catName: "📘 L6 單字",
@@ -2152,6 +4155,7 @@
   {
     id: "m2tb_090",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L6 片語",
@@ -2165,6 +4169,7 @@
   {
     id: "m2tb_091",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L6 片語",
@@ -2178,6 +4183,7 @@
   {
     id: "m2tb_092",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L6 片語",
@@ -2191,6 +4197,7 @@
   {
     id: "m2tb_093",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L6 片語",
@@ -2204,6 +4211,7 @@
   {
     id: "m2tb_094",
     pack: "midterm2_textbook",
+    packName: "二段課本",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 L6 片語",
@@ -2217,6 +4225,7 @@
   {
     id: "m2m1_001",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2230,6 +4239,7 @@
   {
     id: "m2m1_002",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2243,6 +4253,7 @@
   {
     id: "m2m1_003",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2256,6 +4267,7 @@
   {
     id: "m2m1_004",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2269,6 +4281,7 @@
   {
     id: "m2m1_005",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2282,6 +4295,7 @@
   {
     id: "m2m1_006",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2295,6 +4309,7 @@
   {
     id: "m2m1_007",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2308,6 +4323,7 @@
   {
     id: "m2m1_008",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(上) 熟詞生義",
@@ -2321,6 +4337,7 @@
   {
     id: "m2m1_009",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2334,6 +4351,7 @@
   {
     id: "m2m1_010",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2347,6 +4365,7 @@
   {
     id: "m2m1_011",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2360,6 +4379,7 @@
   {
     id: "m2m1_012",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2373,6 +4393,7 @@
   {
     id: "m2m1_013",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2386,6 +4407,7 @@
   {
     id: "m2m1_014",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "trap",
     catName: "⚠️ 雜誌(上) 文法字",
@@ -2399,6 +4421,7 @@
   {
     id: "m2m1_015",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2412,6 +4435,7 @@
   {
     id: "m2m1_016",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2425,6 +4449,7 @@
   {
     id: "m2m1_017",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2438,6 +4463,7 @@
   {
     id: "m2m1_018",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2451,6 +4477,7 @@
   {
     id: "m2m1_019",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2464,6 +4491,7 @@
   {
     id: "m2m1_020",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(上) 熟詞生義",
@@ -2477,6 +4505,7 @@
   {
     id: "m2m1_021",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2490,6 +4519,7 @@
   {
     id: "m2m1_022",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2503,6 +4533,7 @@
   {
     id: "m2m1_023",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2516,6 +4547,7 @@
   {
     id: "m2m1_024",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2529,6 +4561,7 @@
   {
     id: "m2m1_025",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2542,6 +4575,7 @@
   {
     id: "m2m1_026",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2555,6 +4589,7 @@
   {
     id: "m2m1_027",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2568,6 +4603,7 @@
   {
     id: "m2m1_028",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2581,6 +4617,7 @@
   {
     id: "m2m1_029",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2594,6 +4631,7 @@
   {
     id: "m2m1_030",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2607,6 +4645,7 @@
   {
     id: "m2m1_031",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2620,6 +4659,7 @@
   {
     id: "m2m1_032",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2633,6 +4673,7 @@
   {
     id: "m2m1_033",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2646,6 +4687,7 @@
   {
     id: "m2m1_034",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2659,6 +4701,7 @@
   {
     id: "m2m1_035",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2672,6 +4715,7 @@
   {
     id: "m2m1_036",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2685,6 +4729,7 @@
   {
     id: "m2m1_037",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2698,6 +4743,7 @@
   {
     id: "m2m1_038",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2711,6 +4757,7 @@
   {
     id: "m2m1_039",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2724,6 +4771,7 @@
   {
     id: "m2m1_040",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2737,6 +4785,7 @@
   {
     id: "m2m1_041",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2750,6 +4799,7 @@
   {
     id: "m2m1_042",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2763,6 +4813,7 @@
   {
     id: "m2m1_043",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2776,6 +4827,7 @@
   {
     id: "m2m1_044",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2789,6 +4841,7 @@
   {
     id: "m2m1_045",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(上) 熟詞生義",
@@ -2802,6 +4855,7 @@
   {
     id: "m2m1_046",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2815,6 +4869,7 @@
   {
     id: "m2m1_047",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2828,6 +4883,7 @@
   {
     id: "m2m1_048",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2841,6 +4897,7 @@
   {
     id: "m2m1_049",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2854,6 +4911,7 @@
   {
     id: "m2m1_050",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2867,6 +4925,7 @@
   {
     id: "m2m1_051",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2880,6 +4939,7 @@
   {
     id: "m2m1_052",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2893,6 +4953,7 @@
   {
     id: "m2m1_053",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2906,6 +4967,7 @@
   {
     id: "m2m1_054",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2919,6 +4981,7 @@
   {
     id: "m2m1_055",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2932,6 +4995,7 @@
   {
     id: "m2m1_056",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2945,6 +5009,7 @@
   {
     id: "m2m1_057",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -2958,6 +5023,7 @@
   {
     id: "m2m1_058",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2971,6 +5037,7 @@
   {
     id: "m2m1_059",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2984,6 +5051,7 @@
   {
     id: "m2m1_060",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -2997,6 +5065,7 @@
   {
     id: "m2m1_061",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3010,6 +5079,7 @@
   {
     id: "m2m1_062",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3023,6 +5093,7 @@
   {
     id: "m2m1_063",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3036,6 +5107,7 @@
   {
     id: "m2m1_064",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3049,6 +5121,7 @@
   {
     id: "m2m1_065",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3062,6 +5135,7 @@
   {
     id: "m2m1_066",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3075,6 +5149,7 @@
   {
     id: "m2m1_067",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3088,6 +5163,7 @@
   {
     id: "m2m1_068",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3101,6 +5177,7 @@
   {
     id: "m2m1_069",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3114,6 +5191,7 @@
   {
     id: "m2m1_070",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3127,6 +5205,7 @@
   {
     id: "m2m1_071",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3140,6 +5219,7 @@
   {
     id: "m2m1_072",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3153,6 +5233,7 @@
   {
     id: "m2m1_073",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3166,6 +5247,7 @@
   {
     id: "m2m1_074",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3179,6 +5261,7 @@
   {
     id: "m2m1_075",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3192,6 +5275,7 @@
   {
     id: "m2m1_076",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3205,6 +5289,7 @@
   {
     id: "m2m1_077",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3218,6 +5303,7 @@
   {
     id: "m2m1_078",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3231,6 +5317,7 @@
   {
     id: "m2m1_079",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3244,6 +5331,7 @@
   {
     id: "m2m1_080",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3257,6 +5345,7 @@
   {
     id: "m2m1_081",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3270,6 +5359,7 @@
   {
     id: "m2m1_082",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(上) 單字",
@@ -3283,6 +5373,7 @@
   {
     id: "m2m1_083",
     pack: "midterm2_mag1",
+    packName: "二段雜誌上",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(上) 片語",
@@ -3296,6 +5387,7 @@
   {
     id: "m2m2_001",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3309,6 +5401,7 @@
   {
     id: "m2m2_002",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3322,6 +5415,7 @@
   {
     id: "m2m2_003",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3335,6 +5429,7 @@
   {
     id: "m2m2_004",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3348,6 +5443,7 @@
   {
     id: "m2m2_005",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3361,6 +5457,7 @@
   {
     id: "m2m2_006",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "trap",
     catName: "⚠️ 雜誌(下) 文法片語",
@@ -3374,6 +5471,7 @@
   {
     id: "m2m2_007",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3387,6 +5485,7 @@
   {
     id: "m2m2_008",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3400,6 +5499,7 @@
   {
     id: "m2m2_009",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3413,6 +5513,7 @@
   {
     id: "m2m2_010",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3426,6 +5527,7 @@
   {
     id: "m2m2_011",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3439,6 +5541,7 @@
   {
     id: "m2m2_012",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3452,6 +5555,7 @@
   {
     id: "m2m2_013",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3465,6 +5569,7 @@
   {
     id: "m2m2_014",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3478,6 +5583,7 @@
   {
     id: "m2m2_015",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3491,6 +5597,7 @@
   {
     id: "m2m2_016",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3504,6 +5611,7 @@
   {
     id: "m2m2_017",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3517,6 +5625,7 @@
   {
     id: "m2m2_018",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3530,6 +5639,7 @@
   {
     id: "m2m2_019",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3543,6 +5653,7 @@
   {
     id: "m2m2_020",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3556,6 +5667,7 @@
   {
     id: "m2m2_021",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3569,6 +5681,7 @@
   {
     id: "m2m2_022",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3582,6 +5695,7 @@
   {
     id: "m2m2_023",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3595,6 +5709,7 @@
   {
     id: "m2m2_024",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(下) 熟詞生義",
@@ -3608,6 +5723,7 @@
   {
     id: "m2m2_025",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3621,6 +5737,7 @@
   {
     id: "m2m2_026",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3634,6 +5751,7 @@
   {
     id: "m2m2_027",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "trap",
     catName: "⚠️ 雜誌(下) 文法字",
@@ -3647,6 +5765,7 @@
   {
     id: "m2m2_028",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3660,6 +5779,7 @@
   {
     id: "m2m2_029",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3673,6 +5793,7 @@
   {
     id: "m2m2_030",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3686,6 +5807,7 @@
   {
     id: "m2m2_031",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3699,6 +5821,7 @@
   {
     id: "m2m2_032",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3712,6 +5835,7 @@
   {
     id: "m2m2_033",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3725,6 +5849,7 @@
   {
     id: "m2m2_034",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3738,6 +5863,7 @@
   {
     id: "m2m2_035",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3751,6 +5877,7 @@
   {
     id: "m2m2_036",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3764,6 +5891,7 @@
   {
     id: "m2m2_037",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(下) 熟詞生義",
@@ -3777,6 +5905,7 @@
   {
     id: "m2m2_038",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3790,6 +5919,7 @@
   {
     id: "m2m2_039",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3803,6 +5933,7 @@
   {
     id: "m2m2_040",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3816,6 +5947,7 @@
   {
     id: "m2m2_041",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3829,6 +5961,7 @@
   {
     id: "m2m2_042",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3842,6 +5975,7 @@
   {
     id: "m2m2_043",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3855,6 +5989,7 @@
   {
     id: "m2m2_044",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3868,6 +6003,7 @@
   {
     id: "m2m2_045",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3881,6 +6017,7 @@
   {
     id: "m2m2_046",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3894,6 +6031,7 @@
   {
     id: "m2m2_047",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3907,6 +6045,7 @@
   {
     id: "m2m2_048",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -3920,6 +6059,7 @@
   {
     id: "m2m2_049",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3933,6 +6073,7 @@
   {
     id: "m2m2_050",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3946,6 +6087,7 @@
   {
     id: "m2m2_051",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "trap",
     catName: "⚠️ 雜誌(下) 不可數名詞",
@@ -3959,6 +6101,7 @@
   {
     id: "m2m2_052",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3972,6 +6115,7 @@
   {
     id: "m2m2_053",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3985,6 +6129,7 @@
   {
     id: "m2m2_054",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -3998,6 +6143,7 @@
   {
     id: "m2m2_055",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4011,6 +6157,7 @@
   {
     id: "m2m2_056",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4024,6 +6171,7 @@
   {
     id: "m2m2_057",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -4037,6 +6185,7 @@
   {
     id: "m2m2_058",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4050,6 +6199,7 @@
   {
     id: "m2m2_059",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4063,6 +6213,7 @@
   {
     id: "m2m2_060",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4076,6 +6227,7 @@
   {
     id: "m2m2_061",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4089,6 +6241,7 @@
   {
     id: "m2m2_062",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4102,6 +6255,7 @@
   {
     id: "m2m2_063",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4115,6 +6269,7 @@
   {
     id: "m2m2_064",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4128,6 +6283,7 @@
   {
     id: "m2m2_065",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4141,6 +6297,7 @@
   {
     id: "m2m2_066",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4154,6 +6311,7 @@
   {
     id: "m2m2_067",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4167,6 +6325,7 @@
   {
     id: "m2m2_068",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4180,6 +6339,7 @@
   {
     id: "m2m2_069",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -4193,6 +6353,7 @@
   {
     id: "m2m2_070",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4206,6 +6367,7 @@
   {
     id: "m2m2_071",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4219,6 +6381,7 @@
   {
     id: "m2m2_072",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4232,6 +6395,7 @@
   {
     id: "m2m2_073",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4245,6 +6409,7 @@
   {
     id: "m2m2_074",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4258,6 +6423,7 @@
   {
     id: "m2m2_075",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4271,6 +6437,7 @@
   {
     id: "m2m2_076",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4284,6 +6451,7 @@
   {
     id: "m2m2_077",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "meaning",
     catName: "📰 雜誌(下) 熟詞生義",
@@ -4297,6 +6465,7 @@
   {
     id: "m2m2_078",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4310,6 +6479,7 @@
   {
     id: "m2m2_079",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "vocab",
     cat: "phonics",
     catName: "📰 雜誌(下) 單字",
@@ -4323,6 +6493,7 @@
   {
     id: "m2m2_080",
     pack: "midterm2_mag2",
+    packName: "二段雜誌下",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 雜誌(下) 片語",
@@ -4336,6 +6507,7 @@
   {
     id: "x_1115_01",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4349,6 +6521,7 @@
   {
     id: "x_1115_02",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 不會片語 (文意選填)",
@@ -4362,6 +6535,7 @@
   {
     id: "x_1115_03",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 不會片語 (文意選填)",
@@ -4375,6 +6549,7 @@
   {
     id: "x_1115_04",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4388,6 +6563,7 @@
   {
     id: "x_1115_05",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4401,6 +6577,7 @@
   {
     id: "x_1115_06",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4414,6 +6591,7 @@
   {
     id: "x_1115_07",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4427,6 +6605,7 @@
   {
     id: "x_1115_08",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 不會片語 (文意選填)",
@@ -4440,6 +6619,7 @@
   {
     id: "x_1115_09",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 不會片語 (文意選填)",
@@ -4453,6 +6633,7 @@
   {
     id: "x_1115_10",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 不會單字 (文意選填)",
@@ -4466,6 +6647,7 @@
   {
     id: "x_1115_11",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 考卷錯題 (搭配詞)",
@@ -4479,6 +6661,7 @@
   {
     id: "x_1115_12",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 考卷錯題 (搭配詞)",
@@ -4492,6 +6675,7 @@
   {
     id: "x_1115_13",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "meaning",
     catName: "🎯 考卷錯題 (熟詞生義)",
@@ -4505,6 +6689,7 @@
   {
     id: "x_1115_14",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 考卷錯題 (片語)",
@@ -4518,6 +6703,7 @@
   {
     id: "x_1115_15",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔍 閱讀圈字 (同義替換)",
@@ -4531,6 +6717,7 @@
   {
     id: "x_1115_16",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "meaning",
     catName: "🔍 閱讀畫線 (同義替換)",
@@ -4544,6 +6731,7 @@
   {
     id: "x_1115_17",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔍 閱讀圈字 (高頻形容詞)",
@@ -4557,6 +6745,7 @@
   {
     id: "x_1115_18",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "meaning",
     catName: "🔍 閱讀圈字 (熟詞生義)",
@@ -4570,6 +6759,7 @@
   {
     id: "x_1115_19",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🎯 考卷錯題 (精修寫作)",
@@ -4583,6 +6773,7 @@
   {
     id: "x_1115_20",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 考卷錯題 (文法死穴)",
@@ -4596,6 +6787,7 @@
   {
     id: "x_1115_21",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🎯 考卷錯題 (精修寫作)",
@@ -4609,6 +6801,7 @@
   {
     id: "x_1115_22",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 考卷錯題 (文法語態)",
@@ -4622,6 +6815,7 @@
   {
     id: "x_1115_23",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "trap",
     catName: "🎯 考卷錯題 (介系詞)",
@@ -4635,6 +6829,7 @@
   {
     id: "x_1115_24",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "🎯 考卷錯題 (介系詞)",
@@ -4648,6 +6843,7 @@
   {
     id: "x_1115_25",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4661,6 +6857,7 @@
   {
     id: "x_1115_26",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4674,6 +6871,7 @@
   {
     id: "x_1115_27",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4687,6 +6885,7 @@
   {
     id: "x_1115_28",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4700,6 +6899,7 @@
   {
     id: "x_1115_29",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4713,6 +6913,7 @@
   {
     id: "x_1115_30",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4726,6 +6927,7 @@
   {
     id: "x_1115_31",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4739,6 +6941,7 @@
   {
     id: "x_1115_32",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "phrase",
     cat: "chunks",
     catName: "💎 考卷高價片語",
@@ -4752,6 +6955,7 @@
   {
     id: "x_1115_33",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4765,6 +6969,7 @@
   {
     id: "x_1115_34",
     pack: "lichi_1115x",
+    packName: "11/15 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "💎 考卷高價單字",
@@ -4778,6 +6983,7 @@
   {
     id: "v_1115_01",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4791,6 +6997,7 @@
   {
     id: "v_1115_02",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4804,6 +7011,7 @@
   {
     id: "v_1115_03",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4817,6 +7025,7 @@
   {
     id: "v_1115_04",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -4830,6 +7039,7 @@
   {
     id: "v_1115_05",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4843,6 +7053,7 @@
   {
     id: "v_1115_06",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4856,6 +7067,7 @@
   {
     id: "v_1115_07",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4869,6 +7081,7 @@
   {
     id: "v_1115_08",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4882,6 +7095,7 @@
   {
     id: "v_1115_09",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -4895,6 +7109,7 @@
   {
     id: "v_1115_10",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4908,6 +7123,7 @@
   {
     id: "v_1115_11",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4921,6 +7137,7 @@
   {
     id: "v_1115_12",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4934,6 +7151,7 @@
   {
     id: "v_1115_13",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -4947,6 +7165,7 @@
   {
     id: "v_1115_14",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4960,6 +7179,7 @@
   {
     id: "v_1115_15",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -4973,6 +7193,7 @@
   {
     id: "v_1115_16",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -4986,6 +7207,7 @@
   {
     id: "v_1115_17",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -4999,6 +7221,7 @@
   {
     id: "v_1115_18",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5012,6 +7235,7 @@
   {
     id: "v_1115_19",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5025,6 +7249,7 @@
   {
     id: "v_1115_20",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5038,6 +7263,7 @@
   {
     id: "v_1115_21",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5051,6 +7277,7 @@
   {
     id: "v_1115_22",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5064,6 +7291,7 @@
   {
     id: "v_1115_23",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5077,6 +7305,7 @@
   {
     id: "v_1115_24",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5090,6 +7319,7 @@
   {
     id: "v_1115_25",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5103,6 +7333,7 @@
   {
     id: "v_1115_26",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5116,6 +7347,7 @@
   {
     id: "v_1115_27",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5129,6 +7361,7 @@
   {
     id: "v_1115_28",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5142,6 +7375,7 @@
   {
     id: "v_1115_29",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5155,6 +7389,7 @@
   {
     id: "v_1115_30",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5168,6 +7403,7 @@
   {
     id: "v_1115_31",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -5181,6 +7417,7 @@
   {
     id: "v_1115_32",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5194,6 +7431,7 @@
   {
     id: "v_1115_33",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5207,6 +7445,7 @@
   {
     id: "v_1115_34",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5220,6 +7459,7 @@
   {
     id: "v_1115_35",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5233,6 +7473,7 @@
   {
     id: "v_1115_36",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5246,6 +7487,7 @@
   {
     id: "v_1115_37",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5259,6 +7501,7 @@
   {
     id: "v_1115_38",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5272,6 +7515,7 @@
   {
     id: "v_1115_39",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5285,6 +7529,7 @@
   {
     id: "v_1115_40",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5298,6 +7543,7 @@
   {
     id: "v_1115_41",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5311,6 +7557,7 @@
   {
     id: "v_1115_42",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5324,6 +7571,7 @@
   {
     id: "v_1115_43",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5337,6 +7585,7 @@
   {
     id: "v_1115_44",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5350,6 +7599,7 @@
   {
     id: "p_1115_01",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5363,6 +7613,7 @@
   {
     id: "p_1115_02",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5376,6 +7627,7 @@
   {
     id: "p_1115_03",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5389,6 +7641,7 @@
   {
     id: "p_1115_04",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5402,6 +7655,7 @@
   {
     id: "p_1115_05",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5415,6 +7669,7 @@
   {
     id: "p_1115_06",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5428,6 +7683,7 @@
   {
     id: "p_1115_07",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5441,6 +7697,7 @@
   {
     id: "p_1115_08",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5454,6 +7711,7 @@
   {
     id: "p_1115_09",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5467,6 +7725,7 @@
   {
     id: "p_1115_10",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5480,6 +7739,7 @@
   {
     id: "p_1115_11",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -5493,6 +7753,7 @@
   {
     id: "p_1115_12",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5506,6 +7767,7 @@
   {
     id: "p_1115_13",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5519,6 +7781,7 @@
   {
     id: "p_1115_14",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5532,6 +7795,7 @@
   {
     id: "p_1115_15",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5545,6 +7809,7 @@
   {
     id: "p_1115_16",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5558,6 +7823,7 @@
   {
     id: "p_1115_17",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5571,6 +7837,7 @@
   {
     id: "p_1115_18",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5584,6 +7851,7 @@
   {
     id: "p_1115_19",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5597,6 +7865,7 @@
   {
     id: "p_1115_20",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5610,6 +7879,7 @@
   {
     id: "p_1115_21",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5623,6 +7893,7 @@
   {
     id: "p_1115_22",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5636,6 +7907,7 @@
   {
     id: "p_1115_23",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5649,6 +7921,7 @@
   {
     id: "p_1115_24",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5662,6 +7935,7 @@
   {
     id: "p_1115_25",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5675,6 +7949,7 @@
   {
     id: "p_1115_26",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5688,6 +7963,7 @@
   {
     id: "p_1115_27",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5701,6 +7977,7 @@
   {
     id: "p_1115_28",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5714,6 +7991,7 @@
   {
     id: "p_1115_29",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5727,6 +8005,7 @@
   {
     id: "p_1115_30",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5740,6 +8019,7 @@
   {
     id: "p_1115_31",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5753,6 +8033,7 @@
   {
     id: "p_1115_32",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -5766,6 +8047,7 @@
   {
     id: "p_1115_33",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5779,6 +8061,7 @@
   {
     id: "p_1115_34",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5792,6 +8075,7 @@
   {
     id: "p_1115_35",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5805,6 +8089,7 @@
   {
     id: "p_1115_36",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -5818,6 +8103,7 @@
   {
     id: "p_1115_37",
     pack: "lichi_1115",
+    packName: "李奇 11/15",
     subPack: "phrase",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5831,6 +8117,7 @@
   {
     id: "c_1108x_01",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -5844,6 +8131,7 @@
   {
     id: "c_1108x_02",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5857,6 +8145,7 @@
   {
     id: "c_1108x_03",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5870,6 +8159,7 @@
   {
     id: "c_1108x_04",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5883,6 +8173,7 @@
   {
     id: "c_1108x_05",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5896,6 +8187,7 @@
   {
     id: "c_1108x_06",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5909,6 +8201,7 @@
   {
     id: "c_1108x_07",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5922,6 +8215,7 @@
   {
     id: "c_1108x_08",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -5935,6 +8229,7 @@
   {
     id: "c_1108x_09",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -5948,6 +8243,7 @@
   {
     id: "c_1108x_10",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5961,6 +8257,7 @@
   {
     id: "c_1108x_11",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5974,6 +8271,7 @@
   {
     id: "c_1108x_12",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -5987,6 +8285,7 @@
   {
     id: "c_1108x_13",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6000,6 +8299,7 @@
   {
     id: "c_1108x_14",
     pack: "lichi_1108x",
+    packName: "11/08 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6013,6 +8313,7 @@
   {
     id: "v_1108_01",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6026,6 +8327,7 @@
   {
     id: "v_1108_02",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6039,6 +8341,7 @@
   {
     id: "v_1108_03",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -6052,6 +8355,7 @@
   {
     id: "v_1108_04",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -6065,6 +8369,7 @@
   {
     id: "v_1108_05",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6078,6 +8383,7 @@
   {
     id: "v_1108_06",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6091,6 +8397,7 @@
   {
     id: "v_1108_07",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6104,6 +8411,7 @@
   {
     id: "v_1108_08",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6117,6 +8425,7 @@
   {
     id: "v_1108_09",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6130,6 +8439,7 @@
   {
     id: "v_1108_10",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6143,6 +8453,7 @@
   {
     id: "v_1108_11",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6156,6 +8467,7 @@
   {
     id: "v_1108_12",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6169,6 +8481,7 @@
   {
     id: "v_1108_13",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6182,6 +8495,7 @@
   {
     id: "v_1108_14",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -6195,6 +8509,7 @@
   {
     id: "v_1108_15",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6208,6 +8523,7 @@
   {
     id: "v_1108_16",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6221,6 +8537,7 @@
   {
     id: "v_1108_17",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -6234,6 +8551,7 @@
   {
     id: "v_1108_18",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6247,6 +8565,7 @@
   {
     id: "v_1108_19",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6260,6 +8579,7 @@
   {
     id: "v_1108_20",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6273,6 +8593,7 @@
   {
     id: "v_1108_21",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6286,6 +8607,7 @@
   {
     id: "v_1108_22",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6299,6 +8621,7 @@
   {
     id: "v_1108_23",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6312,6 +8635,7 @@
   {
     id: "v_1108_24",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6325,6 +8649,7 @@
   {
     id: "v_1108_25",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6338,6 +8663,7 @@
   {
     id: "v_1108_26",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6351,6 +8677,7 @@
   {
     id: "v_1108_27",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6364,6 +8691,7 @@
   {
     id: "v_1108_28",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6377,6 +8705,7 @@
   {
     id: "v_1108_29",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6390,6 +8719,7 @@
   {
     id: "v_1108_30",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6403,6 +8733,7 @@
   {
     id: "v_1108_31",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6416,6 +8747,7 @@
   {
     id: "v_1108_32",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6429,6 +8761,7 @@
   {
     id: "v_1108_33",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6442,6 +8775,7 @@
   {
     id: "v_1108_34",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6455,6 +8789,7 @@
   {
     id: "v_1108_35",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6468,6 +8803,7 @@
   {
     id: "v_1108_36",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6481,6 +8817,7 @@
   {
     id: "v_1108_37",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6494,6 +8831,7 @@
   {
     id: "v_1108_38",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "📰 新聞進階字彙",
@@ -6507,6 +8845,7 @@
   {
     id: "v_1108_39",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6520,6 +8859,7 @@
   {
     id: "v_1108_40",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6533,6 +8873,7 @@
   {
     id: "v_1108_41",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6546,6 +8887,7 @@
   {
     id: "v_1108_42",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6559,6 +8901,7 @@
   {
     id: "v_1108_43",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6572,6 +8915,7 @@
   {
     id: "v_1108_44",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6585,6 +8929,7 @@
   {
     id: "v_1108_45",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6598,6 +8943,7 @@
   {
     id: "v_1108_46",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6611,6 +8957,7 @@
   {
     id: "v_1108_47",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6624,6 +8971,7 @@
   {
     id: "v_1108_48",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6637,6 +8985,7 @@
   {
     id: "v_1108_49",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6650,6 +8999,7 @@
   {
     id: "v_1108_50",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6663,6 +9013,7 @@
   {
     id: "v_1108_51",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6676,6 +9027,7 @@
   {
     id: "v_1108_52",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6689,6 +9041,7 @@
   {
     id: "v_1108_53",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6702,6 +9055,7 @@
   {
     id: "v_1108_54",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6715,6 +9069,7 @@
   {
     id: "v_1108_55",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -6728,6 +9083,7 @@
   {
     id: "v_1108_56",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -6741,6 +9097,7 @@
   {
     id: "p_1108_01",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6754,6 +9111,7 @@
   {
     id: "p_1108_02",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6767,6 +9125,7 @@
   {
     id: "p_1108_03",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6780,6 +9139,7 @@
   {
     id: "p_1108_04",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6793,6 +9153,7 @@
   {
     id: "p_1108_05",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6806,6 +9167,7 @@
   {
     id: "p_1108_06",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6819,6 +9181,7 @@
   {
     id: "p_1108_07",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6832,6 +9195,7 @@
   {
     id: "p_1108_08",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6845,6 +9209,7 @@
   {
     id: "p_1108_09",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6858,6 +9223,7 @@
   {
     id: "p_1108_10",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6871,6 +9237,7 @@
   {
     id: "p_1108_11",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6884,6 +9251,7 @@
   {
     id: "p_1108_12",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6897,6 +9265,7 @@
   {
     id: "p_1108_13",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6910,6 +9279,7 @@
   {
     id: "p_1108_14",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6923,6 +9293,7 @@
   {
     id: "p_1108_15",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6936,6 +9307,7 @@
   {
     id: "p_1108_16",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6949,6 +9321,7 @@
   {
     id: "p_1108_17",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6962,6 +9335,7 @@
   {
     id: "p_1108_18",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6975,6 +9349,7 @@
   {
     id: "p_1108_19",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -6988,6 +9363,7 @@
   {
     id: "p_1108_20",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7001,6 +9377,7 @@
   {
     id: "p_1108_21",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7014,6 +9391,7 @@
   {
     id: "p_1108_22",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7027,6 +9405,7 @@
   {
     id: "p_1108_23",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7040,6 +9419,7 @@
   {
     id: "p_1108_24",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7053,6 +9433,7 @@
   {
     id: "p_1108_25",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7066,6 +9447,7 @@
   {
     id: "p_1108_26",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7079,6 +9461,7 @@
   {
     id: "p_1108_27",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7092,6 +9475,7 @@
   {
     id: "p_1108_28",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7105,6 +9489,7 @@
   {
     id: "p_1108_29",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7118,6 +9503,7 @@
   {
     id: "p_1108_30",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7131,6 +9517,7 @@
   {
     id: "p_1108_31",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7144,6 +9531,7 @@
   {
     id: "p_1108_32",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7157,6 +9545,7 @@
   {
     id: "p_1108_33",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7170,6 +9559,7 @@
   {
     id: "p_1108_34",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7183,6 +9573,7 @@
   {
     id: "p_1108_35",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7196,6 +9587,7 @@
   {
     id: "p_1108_36",
     pack: "lichi_1108",
+    packName: "李奇 11/08",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7209,6 +9601,7 @@
   {
     id: "c_1101x_01",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7222,6 +9615,7 @@
   {
     id: "c_1101x_02",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7235,6 +9629,7 @@
   {
     id: "c_1101x_03",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7248,6 +9643,7 @@
   {
     id: "c_1101x_04",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "🧩 字根拆解",
@@ -7261,6 +9657,7 @@
   {
     id: "c_1101x_05",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7274,6 +9671,7 @@
   {
     id: "c_1101x_06",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7287,6 +9685,7 @@
   {
     id: "c_1101x_07",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "🧩 字根拆解",
@@ -7300,6 +9699,7 @@
   {
     id: "c_1101x_08",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7313,6 +9713,7 @@
   {
     id: "c_1101x_09",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7326,6 +9727,7 @@
   {
     id: "c_1101x_10",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7339,6 +9741,7 @@
   {
     id: "c_1101x_11",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7352,6 +9755,7 @@
   {
     id: "c_1101x_12",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7365,6 +9769,7 @@
   {
     id: "c_1101x_13",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7378,6 +9783,7 @@
   {
     id: "c_1101x_14",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7391,6 +9797,7 @@
   {
     id: "c_1101x_15",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "🧩 字根拆解",
@@ -7404,6 +9811,7 @@
   {
     id: "c_1101x_16",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7417,6 +9825,7 @@
   {
     id: "c_1101x_17",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "roots",
     catName: "🧩 字根拆解",
@@ -7430,6 +9839,7 @@
   {
     id: "c_1101x_18",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7443,6 +9853,7 @@
   {
     id: "c_1101x_19",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7456,6 +9867,7 @@
   {
     id: "c_1101x_20",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7469,6 +9881,7 @@
   {
     id: "c_1101x_21",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7482,6 +9895,7 @@
   {
     id: "c_1101x_22",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -7495,6 +9909,7 @@
   {
     id: "c_1101x_23",
     pack: "lichi_1101x",
+    packName: "11/01 考後",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7508,6 +9923,7 @@
   {
     id: "c_1101_01",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7521,6 +9937,7 @@
   {
     id: "c_1101_02",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7534,6 +9951,7 @@
   {
     id: "c_1101_03",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7547,6 +9965,7 @@
   {
     id: "c_1101_04",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7560,6 +9979,7 @@
   {
     id: "c_1101_05",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7573,6 +9993,7 @@
   {
     id: "c_1101_06",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7586,6 +10007,7 @@
   {
     id: "c_1101_07",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7599,6 +10021,7 @@
   {
     id: "c_1101_08",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7612,6 +10035,7 @@
   {
     id: "c_1101_09",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7625,6 +10049,7 @@
   {
     id: "c_1101_10",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7638,6 +10063,7 @@
   {
     id: "c_1101_11",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7651,6 +10077,7 @@
   {
     id: "c_1101_12",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7664,6 +10091,7 @@
   {
     id: "c_1101_13",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7677,6 +10105,7 @@
   {
     id: "c_1101_14",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7690,6 +10119,7 @@
   {
     id: "c_1101_15",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7703,6 +10133,7 @@
   {
     id: "c_1101_16",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7716,6 +10147,7 @@
   {
     id: "c_1101_17",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7729,6 +10161,7 @@
   {
     id: "c_1101_18",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7742,6 +10175,7 @@
   {
     id: "c_1101_19",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7755,6 +10189,7 @@
   {
     id: "c_1101_20",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7768,6 +10203,7 @@
   {
     id: "c_1101_21",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7781,6 +10217,7 @@
   {
     id: "c_1101_22",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7794,6 +10231,7 @@
   {
     id: "c_1101_23",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7807,6 +10245,7 @@
   {
     id: "c_1101_24",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7820,6 +10259,7 @@
   {
     id: "c_1101_25",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7833,6 +10273,7 @@
   {
     id: "c_1101_26",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -7846,6 +10287,7 @@
   {
     id: "c_1101_27",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7859,6 +10301,7 @@
   {
     id: "c_1101_28",
     pack: "lichi_1101",
+    packName: "李奇 11/01",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7872,6 +10315,7 @@
   {
     id: "c_1025_01",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7885,6 +10329,7 @@
   {
     id: "c_1025_02",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7898,6 +10343,7 @@
   {
     id: "c_1025_03",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7911,6 +10357,7 @@
   {
     id: "c_1025_04",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7924,6 +10371,7 @@
   {
     id: "c_1025_05",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7937,6 +10385,7 @@
   {
     id: "c_1025_06",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -7950,6 +10399,7 @@
   {
     id: "c_1025_07",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7963,6 +10413,7 @@
   {
     id: "c_1025_08",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7976,6 +10427,7 @@
   {
     id: "c_1025_09",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -7989,6 +10441,7 @@
   {
     id: "c_1025_10",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8002,6 +10455,7 @@
   {
     id: "c_1025_11",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -8015,6 +10469,7 @@
   {
     id: "c_1025_12",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -8028,6 +10483,7 @@
   {
     id: "c_1025_13",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8041,6 +10497,7 @@
   {
     id: "c_1025_14",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8054,6 +10511,7 @@
   {
     id: "c_1025_15",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8067,6 +10525,7 @@
   {
     id: "c_1025_16",
     pack: "lichi_1025",
+    packName: "李奇 10/25",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8080,6 +10539,7 @@
   {
     id: "c_1018_01",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8093,6 +10553,7 @@
   {
     id: "c_1018_02",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8106,6 +10567,7 @@
   {
     id: "c_1018_03",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8119,6 +10581,7 @@
   {
     id: "c_1018_04",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8132,6 +10595,7 @@
   {
     id: "c_1018_05",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -8145,6 +10609,7 @@
   {
     id: "c_1018_06",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8158,6 +10623,7 @@
   {
     id: "c_1018_07",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -8171,6 +10637,7 @@
   {
     id: "c_1018_08",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -8184,6 +10651,7 @@
   {
     id: "c_1018_09",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "grammar",
     catName: "⚡ 文法秒殺",
@@ -8197,6 +10665,7 @@
   {
     id: "c_1018_10",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8210,6 +10679,7 @@
   {
     id: "c_1018_11",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -8223,6 +10693,7 @@
   {
     id: "c_1018_12",
     pack: "lichi_1018",
+    packName: "李奇 10/18",
     subPack: "vocab",
     cat: "roots",
     catName: "⚠️ 熟詞生義",
@@ -8236,6 +10707,7 @@
   {
     id: "c_mid1_01",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8249,6 +10721,7 @@
   {
     id: "c_mid1_02",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8262,6 +10735,7 @@
   {
     id: "c_mid1_03",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8275,6 +10749,7 @@
   {
     id: "c_mid1_04",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8288,6 +10763,7 @@
   {
     id: "c_mid1_05",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8301,6 +10777,7 @@
   {
     id: "c_mid1_06",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8314,6 +10791,7 @@
   {
     id: "c_mid1_07",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8327,6 +10805,7 @@
   {
     id: "c_mid1_08",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8340,6 +10819,7 @@
   {
     id: "c_mid1_09",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "phonics",
     catName: "🔤 單字與音節",
@@ -8353,6 +10833,7 @@
   {
     id: "c_mid1_10",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8366,6 +10847,7 @@
   {
     id: "c_mid1_11",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8379,6 +10861,7 @@
   {
     id: "c_mid1_12",
     pack: "midterm1",
+    packName: "一中一段",
     subPack: "vocab",
     cat: "chunks",
     catName: "🔗 必考片語",
@@ -8405,7 +10888,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1122x";
+    let currentPack = "lichi_1204";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
@@ -8458,7 +10941,7 @@
 
     function buildSyncPayload() {
       const summary = { mastered: [], review: [], sos: [], errCards: {}, byPack: {} };
-      ["lichi_1122x", "midterm2_textbook", "midterm2_mag1", "midterm2_mag2", "lichi_1115x", "lichi_1115", "lichi_1108x", "lichi_1108", "lichi_1101x", "lichi_1101", "lichi_1025", "lichi_1018", "midterm1"].forEach(pk => {
+      Object.keys(PACK_META).forEach(pk => {
         summary.byPack[pk] = { total: 0, mastered: 0, sos: 0 };
       });
       CARDS_DB.forEach(c => {
@@ -8554,7 +11037,7 @@
       // 1. Update live counts inside the Dropdown <option> labels
       const packTotals = {};
       const packMastered = {};
-      ["lichi_1122x", "midterm2_textbook", "midterm2_mag1", "midterm2_mag2", "lichi_1115x", "lichi_1115", "lichi_1108x", "lichi_1108", "lichi_1101x", "lichi_1101", "lichi_1025", "lichi_1018", "midterm1", "all"].forEach(pk => {
+      [...Object.keys(PACK_META), "all"].forEach(pk => {
         packTotals[pk] = 0;
         packMastered[pk] = 0;
       });
@@ -8916,13 +11399,10 @@
     // ============================================================================
     function renderReportView() {
       const mastered = [], review = [], sos = [];
-      const byPack = {
-        lichi_1101x: { label: "🎯 11/01 考後：錯題＋圈字", total: 0, mastered: 0, sos: 0 },
-        lichi_1101: { label: "🔥 11/01 考前：9000單 B篇", total: 0, mastered: 0, sos: 0 },
-        lichi_1025: { label: "📅 上週：李奇 10/25 小考", total: 0, mastered: 0, sos: 0 },
-        lichi_1018: { label: "📅 前週：李奇 10/18 小考", total: 0, mastered: 0, sos: 0 },
-        midterm1:   { label: "🏫 段考：台中一中一段", total: 0, mastered: 0, sos: 0 }
-      };
+      const byPack = {};
+      Object.keys(PACK_META).forEach(pk => {
+        byPack[pk] = { label: PACK_META[pk].name, total: 0, mastered: 0, sos: 0 };
+      });
 
       CARDS_DB.forEach(c => {
         const st = (appState.cards[c.id] && appState.cards[c.id].status) || "new";
@@ -8984,38 +11464,15 @@
       const attempts = appState.stats.totalAttempts || 0;
       const correct = appState.stats.firstTryCorrect || 0;
       const acc = attempts > 0 ? Math.round((correct / attempts) * 100) : 0;
-      const b1122x = p.summary.byPack.lichi_1122x || { mastered: 0, total: 0, sos: 0 };
-      const bm2tb = p.summary.byPack.midterm2_textbook || { mastered: 0, total: 0, sos: 0 };
-      const bm2m1 = p.summary.byPack.midterm2_mag1 || { mastered: 0, total: 0, sos: 0 };
-      const bm2m2 = p.summary.byPack.midterm2_mag2 || { mastered: 0, total: 0, sos: 0 };
-      const b1115x = p.summary.byPack.lichi_1115x || { mastered: 0, total: 0, sos: 0 };
-      const b1115 = p.summary.byPack.lichi_1115 || { mastered: 0, total: 0, sos: 0 };
-      const b1108x = p.summary.byPack.lichi_1108x || { mastered: 0, total: 0, sos: 0 };
-      const b1108 = p.summary.byPack.lichi_1108 || { mastered: 0, total: 0, sos: 0 };
-      const b1101 = p.summary.byPack.lichi_1101;
-      const b1101x = p.summary.byPack.lichi_1101x;
+      const packLines = Object.keys(PACK_META).map(pk => {
+        const info = p.summary.byPack[pk] || { mastered: 0, total: 0, sos: 0 };
+        return `${PACK_META[pk].shortName}：已封印 ${info.mastered} / ${info.total} 張 (急救 ${info.sos} 張)`;
+      });
 
       const text = [
         `【🌿 Gordon 英文閃卡分週進度戰報】`,
         `時間：${new Date().toLocaleString("zh-TW")}`,
-        `🎯 11/22 二段複習錯題＋生字：已封印 ${b1122x.mastered} / ${b1122x.total} 張 (急救 ${b1122x.sos} 張)`,
-        `🏫 二段課本 L4–L6：已封印 ${bm2tb.mastered} / ${bm2tb.total} 張 (急救 ${bm2tb.sos} 張)`,
-        `📰 二段雜誌 (上)：已封印 ${bm2m1.mastered} / ${bm2m1.total} 張 (急救 ${bm2m1.sos} 張)`,
-        `📰 二段雜誌 (下)：已封印 ${bm2m2.mastered} / ${bm2m2.total} 張 (急救 ${bm2m2.sos} 張)`,
-        `🎯 11/15 考後錯題＋不會單字：已封印 ${b1115x.mastered} / ${b1115x.total} 張 (急救 ${b1115x.sos} 張)`,
-        `📅 李奇 11/15 考前全範圍：已封印 ${b1115.mastered} / ${b1115.total} 張 (急救 ${b1115.sos} 張)`,
-        `🎯 11/08 考後錯題攻堅：已封印 ${b1108x.mastered} / ${b1108x.total} 張 (急救 ${b1108x.sos} 張)`,
-        `🔥 本週 (11/08 考試進度)：已封印 ${b1108.mastered} / ${b1108.total} 張 (急救 ${b1108.sos} 張)`,
-        `🎯 11/22 二段複習錯題＋生字：已封印 ${b1122x.mastered} / ${b1122x.total} 張 (急救 ${b1122x.sos} 張)`,
-        `🏫 二段課本 L4–L6：已封印 ${bm2tb.mastered} / ${bm2tb.total} 張 (急救 ${bm2tb.sos} 張)`,
-        `📰 二段雜誌 (上)：已封印 ${bm2m1.mastered} / ${bm2m1.total} 張 (急救 ${bm2m1.sos} 張)`,
-        `📰 二段雜誌 (下)：已封印 ${bm2m2.mastered} / ${bm2m2.total} 張 (急救 ${bm2m2.sos} 張)`,
-        `🎯 11/15 考後錯題＋不會單字：已封印 ${b1115x.mastered} / ${b1115x.total} 張 (急救 ${b1115x.sos} 張)`,
-        `📅 李奇 11/15 考前全範圍：已封印 ${b1115.mastered} / ${b1115.total} 張 (急救 ${b1115.sos} 張)`,
-        `🎯 11/08 考後錯題攻堅：已封印 ${b1108x.mastered} / ${b1108x.total} 張 (急救 ${b1108x.sos} 張)`,
-        `🔥 本週 (11/08 考試進度)：已封印 ${b1108.mastered} / ${b1108.total} 張 (急救 ${b1108.sos} 張)`,
-        `🔥 本週 (11/01 9000單B篇) 進度：已封印 ${b1101.mastered} / ${b1101.total} 張 (急救 ${b1101.sos} 張)`,
-        `🎯 11/01 考後錯題＋圈字：已封印 ${b1101x.mastered} / ${b1101x.total} 張 (急救 ${b1101x.sos} 張)`,
+        ...packLines,
         `🎯 微測試首次命中率：${acc}% (${correct}/${attempts} 次)`,
         `😎 累計已封印 (${p.summary.mastered.length}字)：${p.summary.mastered.join(", ") || "無"}`,
         `🆘 睡前急救死穴 (${p.summary.sos.length}字)：${p.summary.sos.join("、") || "無"}`
