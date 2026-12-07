@@ -604,14 +604,15 @@
     </div>
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
-        <optgroup label="🔥 本週最新考試進度（預設）">
-          <option value="lichi_1213" id="opt-lichi_1213" selected>🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (0/56 已封印)</option>
-        </optgroup>
-        <optgroup label="🎯 李奇考後錯題攻堅專區">
+        <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
+          <option value="lichi_1206x" id="opt-lichi_1206x" selected>🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
           <option value="lichi_1122x" id="opt-lichi_1122x">🎯 李奇 11/22 考後｜二段複習錯題＋生字 (0/20 已封印)</option>
           <option value="lichi_1115x" id="opt-lichi_1115x">🎯 李奇 11/15 考後｜錯題＋不會單字 (0/34 已封印)</option>
           <option value="lichi_1108x" id="opt-lichi_1108x">🎯 李奇 11/08 考後｜錯題＋圈字 (0/14 已封印)</option>
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
+        </optgroup>
+        <optgroup label="🔥 下週考試進度預習">
+          <option value="lichi_1213" id="opt-lichi_1213">🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (0/56 已封印)</option>
         </optgroup>
         <optgroup label="🏫 學校段考專區">
           <option value="midterm2_textbook" id="opt-midterm2_textbook">🏫 二段｜龍騰課本 L4–L6 核心單字片語 (0/94 已封印)</option>
@@ -628,7 +629,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/780 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/810 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -712,6 +713,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1206x:       { name: "🎯 李奇 12/06 考後｜錯題與不熟單字片語 (30張)", shortName: "12/06 考後" },
   lichi_1213:        { name: "🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (56張)", shortName: "李奇 12/13" },
   lichi_1204:        { name: "📅 李奇 12/04 進度｜全範圍單字片語 (135張)", shortName: "李奇 12/04" },
   lichi_1122x:       { name: "🎯 李奇 11/22 考後｜二段複習錯題＋生字 (20張)", shortName: "11/22 考後" },
@@ -731,7 +733,400 @@
 
     const CARDS_DB = [
   // ==========================================================================
-  // 🔥 李奇 12/13 小考專屬題庫 (單字21 + 片語25 + 文法10, 共 56 張)
+  // 🎯 12/06 李奇小考考後錯題＋不熟單字片語文法 (共 30 張)
+  // ==========================================================================
+  {
+    id: "x_1206_01",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "meaning",
+    catName: "🚨 新聞錯題單字",
+    word: "approach",
+    syllable: "ap · proach [əˈprotʃ]",
+    shortAns: "n. 方法、途徑 (+ to V-ing)；v. 接近",
+    meaning: "n. [C] 處理問題的方法、途徑（搭配 approach to + N/V-ing）；v. 接近、著手處理",
+    hack: "⚠️ <b>12/06 Q16 錯選 provision！</b>看到 <b>innovative _____ to solving the problem</b>（解決問題的創新「方法」），後面有介系詞 <b>to + V-ing</b>，直接鎖定 <b>approach</b>！",
+    example: "The team's innovative approach to solving the problem improved efficiency. (Q16)"
+  },
+  {
+    id: "x_1206_02",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "⚠️ 混淆誘答單字",
+    word: "provision",
+    syllable: "pro · vi · sion [prəˈvɪʒən]",
+    shortAns: "n. 條款、規定；供應、準備",
+    meaning: "n. [C] （法律/合約的）條款、規定；[U] 供應、提供（動詞 provide）",
+    hack: "⚠️ <b>12/06 Q16 誤選干擾字！</b>字根 <b>pro-(提前) + vis-(看)</b> ➔ 提前看好的準備＝<b>供應、條款</b>（如 legal provisions 法律條款），絕非「解決方法」！",
+    example: "Under the new provision, companies must disclose all environmental risks. (Q16/Q19 選項)"
+  },
+  {
+    id: "x_1206_03",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "trap",
+    catName: "🚨 句型黃金錯題",
+    word: "grant",
+    syllable: "grant [grænt]",
+    shortAns: "v. 授予、准許 (grant 人 權力)；n. 補助金",
+    meaning: "v. 授予、賜予、批准（雙受詞：grant sb. sth.）；n. 政府補助金、研究經費",
+    hack: "🚨 <b>12/06 Q17 錯選 empowered！</b>關鍵在「雙受詞」：<b>grant + the army(人) + special powers(物)</b>！記住：grant 直接給「人＋權力」，empower 必須接「人＋to V」！",
+    example: "The interim government granted the army special powers to maintain law and restore peace. (Q17)"
+  },
+  {
+    id: "x_1206_04",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "trap",
+    catName: "⚠️ 混淆誘答單字",
+    word: "empower",
+    syllable: "em · pow · er [ɪmˈpaʊɚ]",
+    shortAns: "v. 授權、賦權予… (empower 人 to V)",
+    meaning: "v. 授權給某人、賦予權力或能力（固定句型：empower sb. to do sth.）",
+    hack: "⚠️ <b>12/06 Q17 誤選陷阱！</b>字首 <b>em-(使) + power(權力)</b> 本身已含 power，後面<b>不可再加 special powers</b>，只能說 <code>empower the army to maintain law</code>！",
+    example: "Education empowers young people to make informed decisions about their future. (Q17 對比)"
+  },
+  {
+    id: "x_1206_05",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "meaning",
+    catName: "🚨 新聞熟詞生義",
+    word: "frame",
+    syllable: "frame [frem]",
+    shortAns: "v. 把…定調/詮釋為 (frame A as B)；誣陷",
+    meaning: "v. 把…塑造成／框架化為（frame A as B）；陷害誣陷；n. 框架、眼鏡框",
+    hack: "🚨 <b>12/06 Q22 錯選 cascade！</b>新聞超高頻熟詞生義：媒體「給事件套上框框」＝<b>把 A 定調為 B（frame A as B）</b>！看到後面有 <code>as a serious conflict</code> 必選 frame！",
+    example: "The media should not frame every disagreement between teenagers and parents as a serious conflict. (Q22)"
+  },
+  {
+    id: "x_1206_06",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "⚠️ 混淆誘答單字",
+    word: "cascade",
+    syllable: "cas · cade [kæsˈked]",
+    shortAns: "v. 傾瀉、接連發生；n. 小瀑布、連鎖反應",
+    meaning: "v. 如瀑布般傾瀉而下、一連串發生；n. 小瀑布、連鎖效應（新聞 003 冰川/地質字）",
+    hack: "⚠️ <b>12/06 Q22 誤選干擾字！</b>字根 <b>cas-(落下)</b> ➔ 水像瀑布一層層落下＝<b>傾瀉／連鎖發生</b>（不及物動詞，不能接 every disagreement as...）！",
+    example: "Water cascaded down the rocky mountainside after the heavy storm. (Q22 選項)"
+  },
+  {
+    id: "x_1206_07",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 新聞錯題單字",
+    word: "vulnerable",
+    syllable: "vul · ner · a · ble [ˈvʌlnərəbḷ]",
+    shortAns: "adj. 脆弱的、易受攻擊的 (vulnerable to)",
+    meaning: "adj. 脆弱的、容易受到（攻擊、疾病、傷害）的（搭配 be vulnerable to + N）",
+    hack: "🚨 <b>12/06 Q25 錯選 unavoidable！</b>字根 <b>vulner-(傷口) + -able(易於)</b> ➔ 容易受傷＝<b>易受網攻的</b>！看到 <code>Without encryption ... highly _____ to cyberattacks</code> 秒選 vulnerable！",
+    example: "Without proper encryption, personal data stored on cloud servers can become highly vulnerable to cyberattacks. (Q25)"
+  },
+  {
+    id: "x_1206_08",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 綜合測驗錯題",
+    word: "affordable",
+    syllable: "af · ford · a · ble [əˈfɔrdəbḷ]",
+    shortAns: "adj. 負擔得起的、價格實惠的",
+    meaning: "adj. 買得起的、價格親民合理的（動詞 afford 負擔得起）",
+    hack: "🚨 <b>12/06 Q28 錯選 intimately involved！</b>前後對比線索超明顯：<code>for the general public, not just for the wealthy</code>（不只給富人，一般大眾都買得起）➔ <b>widely affordable</b>！",
+    example: "The Penny Black Stamp standardized postage rates and made mail services widely affordable for the general public. (Q28)"
+  },
+  {
+    id: "x_1206_09",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "meaning",
+    catName: "🚨 綜合測驗熟詞生義",
+    word: "cement",
+    syllable: "ce · ment [səˈmɛnt]",
+    shortAns: "v. 鞏固、加強地位/關係；n. 水泥",
+    meaning: "v. 鞏固、強化（地位、合作、友誼）；n. 水泥、黏合劑",
+    hack: "🚨 <b>12/06 Q29 錯選 opposed the idea！</b>熟詞生義王：用水泥把地基灌漿黏牢 ➔ <b>鞏固地位（cement the role of...）</b>！郵政多元化服務「鞏固」了日常生活角色！",
+    example: "Postal systems diversified to accommodate bank and government services, which cemented the role of postal systems in daily life. (Q29)"
+  },
+  {
+    id: "x_1206_10",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 寫作錯題(漏批)",
+    word: "compulsory",
+    syllable: "com · pul · so · ry [kəmˈpʌlsərɪ]",
+    shortAns: "adj. 強制的、義務的 (= mandatory)",
+    meaning: "adj. 強制性的、規定義務的（同義 mandatory / obligatory；反義 optional / voluntary）",
+    hack: "🚨 <b>12/06 Q35 錯選 considerable（考卷漏批！）</b>字根 <b>com-(一起) + puls-(推)</b> ➔ 推著大家都要做＝<b>強制的</b>！戴安全帽是法律強制規定，必修課＝compulsory course！",
+    example: "Wearing a helmet is compulsory for all motorcyclists, as it greatly reduces the risk of serious head injuries. (Q35)"
+  },
+  {
+    id: "x_1206_11",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "trap",
+    catName: "⚠️ 形近必考誘答",
+    word: "considerable",
+    syllable: "con · sid · er · a · ble [kənˈsɪdərəbḷ]",
+    shortAns: "adj. 相當大的、可觀的 (對比 considerate 體貼)",
+    meaning: "adj. 數量或程度相當大的、值得重視的（例：a considerable amount of time）",
+    hack: "⚠️ <b>12/06 Q35 誤選干擾字！</b>高中雙胞胎必分：<b>considerable</b> = 相當大的（量很大，值得考慮）；<b>considerate</b> = 體貼周到的（會替人著想）。兩者都不是「強制的」！",
+    example: "The research required a considerable amount of time and funding. (Q35 選項辨析)"
+  },
+  {
+    id: "x_1206_12",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "💎 新聞高價字彙",
+    word: "precedent",
+    syllable: "prec · e · dent [ˈprɛsədənt]",
+    shortAns: "n. 先例、前例 (set a precedent)",
+    meaning: "n. [C/U] 先例、判例（衍生字 unprecedented 史無前例的）",
+    hack: "字首 <b>pre-(前面) + ced-(走)</b> ➔ 走在前面的例子＝<b>先例</b>！別跟 president（總統）看混！新聞常考 <code>set a dangerous precedent</code>（開創危險先例）。",
+    example: "The court's ruling set an important legal precedent for future privacy cases. (Q16 選項)"
+  },
+  {
+    id: "x_1206_13",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "💎 綜合測驗高頻字",
+    word: "facilitate",
+    syllable: "fa · cil · i · tate [fəˈsɪləˌtet]",
+    shortAns: "v. 促進、使…更便利/順利",
+    meaning: "v. 促進、助長、使…變得容易（字根 facil- = 容易，同 facility 設施）",
+    hack: "綜合測驗原句字！蒙古驛站「讓長途通訊變得更容易」➔ <b>facilitate communication</b>。學測作文超高加分動詞（取代 make ... easier）！",
+    example: "The system facilitated rapid long-distance communication across the empire. (Cloze 原文)"
+  },
+  {
+    id: "x_1206_14",
+    pack: "lichi_1206x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🔍 閱測主旨關鍵字",
+    word: "shrinkage",
+    syllable: "shrink · age [ˈʃrɪŋkɪdʒ]",
+    shortAns: "n. 縮小、收縮 (動詞 shrink-shrank-shrunk)",
+    meaning: "n. [U] 體積縮小、縮水、減少（由 shrink + -age 構成）",
+    hack: "⚠️ <b>12/06 Q31 閱測主旨題核心！</b>全文反覆出現 <code>shrinking / shrank / shrinkage</code>（甲蟲因暖化變小），抓到這字就能秒選 (A) Large Beetles Are Shrinking！",
+    example: "Some ecologists say it hasn't yet been proved whether warming temperatures cause the beetle shrinkage. (Reading 原文)"
+  },
+  {
+    id: "x_1206_15",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 錯題介系詞搭配",
+    word: "approach to",
+    syllable: "ap · proach to (+ V-ing)",
+    shortAns: "phr. …的方法／途徑（to 為介系詞！）",
+    meaning: "phr. 解決某事的方法（注意：to 是介系詞，後面必接名詞或動名詞 V-ing！）",
+    hack: "🚨 <b>12/06 Q16 必背黃金搭配！</b>看到空格後接 <b>to + V-ing</b>（<code>to solving the problem</code>），立刻聯想介系詞 to 家族：<code>approach to / key to / solution to / devotion to</code>！",
+    example: "We need a practical approach to solving climate change. (Q16 延伸)"
+  },
+  {
+    id: "x_1206_16",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 錯題介系詞搭配",
+    word: "be vulnerable to",
+    syllable: "be vul · ner · a · ble to",
+    shortAns: "phr. 容易受到…的攻擊／傷害",
+    meaning: "phr. 面對…毫無防禦力、易受…侵害（to 為介系詞，後接 N / V-ing）",
+    hack: "🚨 <b>12/06 Q25 必考搭配！</b>新聞與科技題最愛考：<b>be vulnerable to cyberattacks / diseases / climate change</b>（易受網攻／疾病／氣候變遷威脅）！",
+    example: "Elderly people and young children are especially vulnerable to extreme heat. (Q25 延伸)"
+  },
+  {
+    id: "x_1206_17",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 綜合測驗語塊",
+    word: "cement the role of",
+    syllable: "ce · ment the role of",
+    shortAns: "phr. 鞏固…的地位／角色",
+    meaning: "phr. 牢牢確立並鞏固某事物的重要角色或地位（同 strengthen / solidify the role of）",
+    hack: "🚨 <b>12/06 Q29 正解語塊！</b>「水泥灌漿」＝「牢不可破」➔ <b>cement the role / cement a partnership / cement one's reputation</b>，作文寫出來直接飆高分！",
+    example: "This victory cemented her role as the undisputed leader of the team. (Q29 延伸)"
+  },
+  {
+    id: "x_1206_18",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 綜合測驗轉折語",
+    word: "in response to",
+    syllable: "in re · sponse to",
+    shortAns: "phr. 為了因應／回應…",
+    meaning: "phr. 作為對…的回應、為了應對某項挑戰或需求（= in reaction to）",
+    hack: "🚨 <b>12/06 Q30 錯選 In contrast to！</b>前句說「數位通訊讓傳統信件量銳減（挑戰）」，後句說「郵政機構擴充零售與社區中心功能」➔ 這是「<b>為了因應挑戰</b>（In response to the challenge）」！",
+    example: "In response to the challenge, postal organizations have expanded their functions. (Q30)"
+  },
+  {
+    id: "x_1206_19",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "trap",
+    catName: "⚠️ 混淆介系詞片語",
+    word: "in contrast to",
+    syllable: "in con · trast to",
+    shortAns: "phr. 與…相反／形成對比（區分 in return for / in advance of）",
+    meaning: "phr. 與…截然不同、形成鮮明對比（對比：in return for 作為回報；in advance of 在…之前）",
+    hack: "⚠️ <b>12/06 Q30 誤選陷阱！</b>四個 In + N + 介系詞一次分清：<br>① <b>in response to</b> 因應/回應 ② <b>in contrast to</b> 與…相反<br>③ <b>in return for</b> 作為…的回報 ④ <b>in advance of</b> 提前於…",
+    example: "In contrast to large beetles, smaller beetles were unaffected by warming temperatures. (Q30 + Reading 綜合)"
+  },
+  {
+    id: "x_1206_20",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "meaning",
+    catName: "🚨 閱測詞義推敲",
+    word: "a deep dive",
+    syllable: "a deep dive (in · to)",
+    shortAns: "n. 深入徹底的探討／調查 (= thorough examination)",
+    meaning: "n. phr. 對某主題進行全面、深入、徹底的分析或調查研究",
+    hack: "🚨 <b>12/06 Q32 錯選 An important finding！</b>字面「深潛」➔ 深入鑽研＝<b>a thorough examination（徹底檢視）</b>！下一句線索 <code>combed through all the articles</code> 直接給答案！",
+    example: "The study began with a deep dive into the scientific literature. (Q32)"
+  },
+  {
+    id: "x_1206_21",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔍 閱測破題線索",
+    word: "comb through",
+    syllable: "comb through [kom θru]",
+    shortAns: "phr. 仔細梳理、地毯式搜尋",
+    meaning: "phr. 像用梳子細細梳過一樣，徹底翻查、仔細過濾大量資料或區域",
+    hack: "<b>12/06 Q32 隱藏破題線索！</b>comb 本意「梳子（b不發音）」，<b>comb through all the articles</b>＝細細梳遍所有文獻 ➔ 呼應前句 <b>a deep dive（徹底調查）</b>！",
+    example: "Michelle Tseng and her students combed through all the articles they could find. (Reading 原文)"
+  },
+  {
+    id: "x_1206_22",
+    pack: "lichi_1206x",
+    subPack: "phrase",
+    cat: "trap",
+    catName: "🚨 精修寫作錯題",
+    word: "cannot ... without",
+    syllable: "can · not ... with · out (+ V-ing)",
+    shortAns: "phr. 沒有…就無法…（雙重否定表強調）",
+    meaning: "pattern 雙重否定句型：如果不做 B，就無法做到 A（＝唯有靠 B 才能做到 A）",
+    hack: "🚨 <b>12/06 Q36 錯選 cannot; with！</b>語意邏輯要通：「如果<b>沒有</b>一起面對挑戰，我們就<b>無法</b>充分體會團隊合作的重要」➔ <b>cannot</b> appreciate ... <b>without</b> facing challenges！",
+    example: "We cannot fully appreciate the importance of teamwork without facing challenges together. (Q36)"
+  },
+  {
+    id: "x_1206_23",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 綜合測驗文法",
+    word: "be thought to have p.p.",
+    syllable: "be thought to have + p.p.",
+    shortAns: "據信「過去曾…」完成不定詞",
+    meaning: "pattern S + be thought/believed/said + to have + p.p.（主詞在「更早以前」已發生某動作）",
+    hack: "🚨 <b>12/06 Q26 錯選 that originated！</b>只有 <code>It is thought that...</code> 才用 that！一旦把真正主詞（The first postal systems）搬到句首，後面必接 <b>to V</b>；起源發生在兩千年前（早於現在被認為），故用 <b>to have originated</b>！",
+    example: "The first postal systems are thought to have originated in Mesopotamia and Egypt. (Q26)"
+  },
+  {
+    id: "x_1206_24",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 綜合測驗文法",
+    word: "each + V-ing",
+    syllable: "S + V, each + V-ing",
+    shortAns: "獨立分詞構句（前句已有動詞且無連接詞！）",
+    meaning: "pattern 獨立分詞構句：完整子句, + 新主詞 (each) + V-ing（主動）/ p.p.（被動）",
+    hack: "🚨 <b>12/06 Q27 錯選 maintains！</b>先數動詞與連接詞：前句已有動詞 <code>were established</code>，逗號後<b>沒有 and/which</b>，絕不能再填動詞 maintains！每個驛站「主動」備有新鮮馬匹 ➔ 用現在分詞 <b>maintaining</b>！",
+    example: "Thousands of relay stations were established by the Mongol Empire, each maintaining fresh horses and supplies. (Q27)"
+  },
+  {
+    id: "x_1206_25",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞頭號陷阱",
+    word: "can't help but + V",
+    syllable: "can't help but + V (原形)",
+    shortAns: "忍不住…（絕不可加 to！）= can't help V-ing",
+    meaning: "pattern 忍不住做某事：① cannot help + V-ing ② cannot help but + 原形 V ③ cannot but + 原形 V",
+    hack: "🚨 <b>12/06 Q41 沒抓出錯句 (A)！</b>考卷 (A) 寫 <code>can't help but to shake</code> 多了一個 <b>to</b> 是致命錯誤！口訣：<b>help 後 V-ing，有 but 直接原V（不加 to）！</b>",
+    example: "I can't help but shake ( / can't help shaking) when I stand on the stage. (Q41 訂正)"
+  },
+  {
+    id: "x_1206_26",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞誤判盲點",
+    word: "It is strange that S should V",
+    syllable: "It is strange/surprising that ... should V",
+    shortAns: "情緒性 should（「竟然／居然」，文法完全正確！）",
+    meaning: "pattern 表示驚訝、遺憾、奇怪等情感形容詞（strange / surprising / a pity）後接 that 子句，常用 should 表示「竟然」",
+    hack: "🚨 <b>12/06 Q41 誤判 (C) 為錯句！</b>should 不只翻成「應該」，在 <code>It is strange / surprising / a pity that...</code> 裡面翻成「<b>竟然</b>」，文法 100% 正確！",
+    example: "It is strange that Emily should refuse such a wonderful opportunity to study abroad. (Q41 正確句)"
+  },
+  {
+    id: "x_1206_27",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞過去式",
+    word: "should not have p.p.",
+    syllable: "should not have + p.p. / could have + p.p.",
+    shortAns: "當初不該做卻做了（對過去的責備與遺憾）",
+    meaning: "pattern 助動詞 + have + p.p.：① should not have p.p. 當初不該… ② could have p.p. 本來可以…卻沒做",
+    hack: "🚨 <b>12/06 Q42 錯選 (B)！</b>(A) <code>should not have spent ... could have saved</code> 完全正確！反觀 (B) <code>as carefully as they can possible</code> 把 <code>as ... as possible</code> 與 <code>as ... as they can</code> 混寫成贅字！",
+    example: "You should not have spent so much money. You could have saved it for something important. (Q42 正確句)"
+  },
+  {
+    id: "x_1206_28",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞頭號陷阱",
+    word: "had better + V",
+    syllable: "had bet · ter (not) + V",
+    shortAns: "最好…（必接原形動詞！絕不接 V-ing 或 to V）",
+    meaning: "pattern 給予忠告或警告：had better + 原形 V；否定為 had better not + 原形 V",
+    hack: "🚨 <b>12/06 Q43 沒抓出錯句 (B)！</b>考卷 (B) 寫 <code>you had better eating it</code>，把原形誤寫成 V-ing！看到 <b>had better</b> 眼睛自動掃描後面是不是<b>原形動詞</b>！",
+    example: "You had better eat the bread before the best-before date. (Q43 訂正)"
+  },
+  {
+    id: "x_1206_29",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞誤判盲點",
+    word: "need never + V",
+    syllable: "need not / need nev · er + V",
+    shortAns: "need 當助動詞（否定/疑問句直接接原形 V！）",
+    meaning: "pattern need 雙重身分：① 助動詞（限否定/疑問）：need not / need never + 原V ② 一般動詞：don't need to + 原V",
+    hack: "🚨 <b>12/06 Q43 誤判 (A) 為錯句！</b>看到 <code>need not V</code> 或 <code>need never V</code> 別慌！否定句裡 need 可以直接當助動詞，不加 s 也不加 to，完全正確！",
+    example: "You need never worry about making mistakes because they are part of learning. (Q43 正確句)"
+  },
+  {
+    id: "x_1206_30",
+    pack: "lichi_1206x",
+    subPack: "grammar",
+    cat: "trap",
+    catName: "🚨 助動詞必考片語",
+    word: "may as well + V",
+    syllable: "may / might as well + V",
+    shortAns: "不妨／乾脆…（絕不可用 would as well！）",
+    meaning: "pattern 固定助動詞片語：may / might as well + 原形 V（既然如此，不如乾脆…）",
+    hack: "🚨 <b>12/06 Q44 錯選 (C) would as well！</b>「乾脆／不妨」只能配 <b>may / might as well</b>，絕沒有 would as well！本題正解 (D) <code>must be studying</code> 表「現在一定正在讀書」！",
+    example: "Since the bus will not arrive for another thirty minutes, we may as well walk to the station. (Q44 訂正)"
+  },
+  // ==========================================================================
+  // 📚 12/13 考前與歷屆核心題庫 (共 780 張)
   // ==========================================================================
   {
     id: "v1213_001",
@@ -1461,9 +1856,6 @@
     hack: "① <b>be in bud</b>（介系詞 in 強調「已處於含苞狀態」）<br>② <b>come into bud</b>（動詞 come into 強調「開始抽芽含苞的動態過程」）。",
     example: "The fruit trees were in bud. / The cherry trees are beginning to come into bud. (9000單)"
   },
-  // ==========================================================================
-  // 📚 二段與歷屆核心題庫 (共 724 張)
-  // ==========================================================================
   {
     id: "v_1204_01",
     pack: "lichi_1204",
@@ -10892,7 +11284,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1213";
+    let currentPack = "lichi_1206x";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
