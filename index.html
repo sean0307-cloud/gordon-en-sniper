@@ -605,7 +605,8 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="lichi_1206x" id="opt-lichi_1206x" selected>🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
+          <option value="midterm2_examx" id="opt-midterm2_examx" selected>🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
+          <option value="lichi_1206x" id="opt-lichi_1206x">🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
           <option value="lichi_1122x" id="opt-lichi_1122x">🎯 李奇 11/22 考後｜二段複習錯題＋生字 (0/20 已封印)</option>
           <option value="lichi_1115x" id="opt-lichi_1115x">🎯 李奇 11/15 考後｜錯題＋不會單字 (0/34 已封印)</option>
           <option value="lichi_1108x" id="opt-lichi_1108x">🎯 李奇 11/08 考後｜錯題＋圈字 (0/14 已封印)</option>
@@ -629,7 +630,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/810 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/852 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -713,6 +714,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  midterm2_examx:    { name: "🏫 台中一中二段考後｜錯題與不會單字片語 (42張)", shortName: "一中二段考後" },
   lichi_1206x:       { name: "🎯 李奇 12/06 考後｜錯題與不熟單字片語 (30張)", shortName: "12/06 考後" },
   lichi_1213:        { name: "🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (56張)", shortName: "李奇 12/13" },
   lichi_1204:        { name: "📅 李奇 12/04 進度｜全範圍單字片語 (135張)", shortName: "李奇 12/04" },
@@ -732,6 +734,556 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🏫 台中一中二段考後｜錯題與不會單字片語 (共 42 張)
+  // ==========================================================================
+  {
+    id: "m2x_01",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "demanding",
+    syllable: "de · mand · ing [dɪˈmændɪŋ]",
+    shortAns: "adj. 費力的",
+    meaning: "adj. 費力的；要求高的；吃重的",
+    hack: "🚨 <b>二段 Q11 錯選 shameful！</b>動詞 demand（要求）＋ -ing ➔ 需要高度體力與抗壓力的工作（<b>a demanding job</b>＝吃重的工作）。區分 shameful（可恥的）。",
+    example: "Working in an emergency room is often considered a demanding job because staff must handle unpredictable situations. (Q11)"
+  },
+  {
+    id: "m2x_02",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "disability",
+    syllable: "dis · a · bil · i · ty [ˌdɪsəˈbɪlətɪ]",
+    shortAns: "n. [C/U] 身心障礙",
+    meaning: "n. [C/U] 身心障礙；殘疾；失能",
+    hack: "🚨 <b>二段 Q18 錯選 capabilities！</b>字首 <b>dis-(否定) + ability(能力)</b> ➔ 失明、失聰、行動不便都是 <b>disabilities</b>，千萬別只看字尾沒看字首！",
+    example: "Nowadays, dogs are helping people with a wide range of disabilities, from blindness and deafness to mobility difficulties. (Q18)"
+  },
+  {
+    id: "m2x_03",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 混淆誘答單字",
+    word: "capability",
+    syllable: "ca · pa · bil · i · ty [ˌkepəˈbɪlətɪ]",
+    shortAns: "n. [C/U] 能力",
+    meaning: "n. [C/U] 能力；才能；性能",
+    hack: "⚠️ <b>二段 Q18 干擾誘答字！</b>形容詞 capable（be capable of V-ing）的名詞，意思是「能力」，與 <b>disability（殘疾）</b>意思完全相反！",
+    example: "The new software significantly expands the team's data-processing capabilities. (Q18 選項對比)"
+  },
+  {
+    id: "m2x_04",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "reference",
+    syllable: "ref · er · ence [ˈrɛfərəns]",
+    shortAns: "vt. 提及",
+    meaning: "vt. 提及；引用；向…致敬／呼應 n. 參考",
+    hack: "🚨 <b>二段 Q33 錯選 engages！</b>熟詞生義（Live 雜誌 p.31）！不只當名詞「參考」，當<b>及物動詞</b>表示「設計上呼應／影射某個典故或人物」。",
+    example: "Her ancient Roman-style robe references Libertas, the Roman goddess of freedom. (Q33)"
+  },
+  {
+    id: "m2x_05",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "⚠️ 混淆誘答單字",
+    word: "engage",
+    syllable: "en · gage [ɪnˈgedʒ]",
+    shortAns: "v. 吸引",
+    meaning: "v. 吸引（注意力）；從事；使參與；訂婚",
+    hack: "⚠️ <b>二段 Q33 誤選干擾字！</b>高頻搭配：<b>engage in + 活動</b>（從事）、be engaged to sb（訂婚）。不會用來表示雕像服裝「呼應」女神。",
+    example: "Interactive lessons help engage students in classroom discussions. (Q33 選項對比)"
+  },
+  {
+    id: "m2x_06",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "surround",
+    syllable: "sur · round [səˈraʊnd]",
+    shortAns: "vt. 圍繞",
+    meaning: "vt. 圍繞；包圍；環繞",
+    hack: "🚨 <b>二段 Q35 錯選 maintaining！</b>看到空間線索 <b>a ring of stones</b>（外圈石陣）＋ <b>an inner group</b>（內圈石陣），外圈把內圈包圍住 ➔ <b>surrounding</b>！",
+    example: "Stonehenge features a ring of enormous standing stones surrounding an inner group of stones arranged in a U shape. (Q35)"
+  },
+  {
+    id: "m2x_07",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "track",
+    syllable: "track [træk]",
+    shortAns: "vt. 追蹤",
+    meaning: "vt. 追蹤；監測；記錄動向 n. 軌道；蹤跡",
+    hack: "🚨 <b>二段 Q37 錯選 ensure！</b>巨石陣當作太陽曆是為了<b>追蹤太陽運行軌跡（track the movement of the sun）</b>，人類無法 ensure（確保）太陽移動！",
+    example: "Stonehenge may have served as a kind of solar calendar that helped ancient people track the movement of the sun. (Q37)"
+  },
+  {
+    id: "m2x_08",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "contrast",
+    syllable: "con · trast [ˈkɑntræst]",
+    shortAns: "n. 對比",
+    meaning: "n. 對比；反差（offer a contrast to） v. 對照",
+    hack: "🚨 <b>二段 Q47 錯填 destination（且重複填號）！</b>高頻搭配 <b>offer a contrast to...</b>（提供截然不同的對比）；介系詞必配 <b>to</b>！",
+    example: "Nestled in the mountains of northern Thailand, Chiang Mai offers a contrast to the country's bustling cities. (Q47)"
+  },
+  {
+    id: "m2x_09",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "complete",
+    syllable: "com · plete [kəmˈplit]",
+    shortAns: "adj. 完整的",
+    meaning: "adj. 完整的；完全的 vt. 完成",
+    hack: "🚨 <b>二段 Q49 與 Q54 displayed 互換雙殺！</b>旅遊必背句型：<b>A trip would not be complete without...</b>（少了…這趟旅程就不完整）。",
+    example: "A trip to Chiang Mai would not be complete without tasting the authentic Northern Thai cuisine and drinks. (Q49)"
+  },
+  {
+    id: "m2x_10",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "cultivate",
+    syllable: "cul · ti · vate [ˈkʌltəˌvet]",
+    shortAns: "vt. 栽種",
+    meaning: "vt. 栽種；耕作；栽培；培養（習慣／能力）",
+    hack: "🚨 <b>二段 Q50 錯填 contrast！</b>副詞 <code>locally</code> ＋ 空格 ＋ <code>coffee</code> ➔ 鎖定過去分詞形容詞 <b>locally cultivated coffee（當地栽種的咖啡）</b>！",
+    example: "After your meal, you can relax over a cup of locally cultivated coffee. (Q50)"
+  },
+  {
+    id: "m2x_11",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "celebrated",
+    syllable: "cel · e · brat · ed [ˈsɛləˌbretɪd]",
+    shortAns: "p.p. 被慶祝的 adj. 著名的、享譽盛名的",
+    meaning: "p.p. 被慶祝的 adj. 著名的、享譽盛名的",
+    hack: "🚨 <b>二段 Q51 漏用此選項！</b>句首分詞構句 <b>Celebrated across northern Thailand</b>（在泰北各地慶祝的…），主詞就是後面的水燈節（Festival）！",
+    example: "Celebrated across northern Thailand, the Yi Peng Lantern Festival is one of the country's most charming events. (Q51)"
+  },
+  {
+    id: "m2x_12",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "display",
+    syllable: "dis · play [dɪˈsple]",
+    shortAns: "vt. 展示",
+    meaning: "vt. 展示；陳列；顯示 n. 展覽",
+    hack: "🚨 <b>二段 Q54 與 Q49 complete 互換雙殺！</b>寫上祝福的燈籠被<b>展示／陳列在寺廟裡（is then displayed at the temple）</b>。搭配：on display（展出中）。",
+    example: "The lantern is then displayed at the temple as a way of sharing merit with that person. (Q54)"
+  },
+  {
+    id: "m2x_13",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "substantial",
+    syllable: "sub · stan · tial [səbˈstænʃəl]",
+    shortAns: "adj. 大量的",
+    meaning: "adj. 大量的；可觀的；實質的（= considerable）",
+    hack: "🚨 <b>二段 Q57 錯填 vital（引發三題連環錯）！</b>L5 補充高頻搭配：<b>a substantial number / amount of</b>（龐大數量的）！形容數量多絕不用 vital！",
+    example: "With a substantial number of plastic bags produced every year, they are showing up everywhere. (Q57)"
+  },
+  {
+    id: "m2x_14",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "vital",
+    syllable: "vi · tal [ˈvaɪtḷ]",
+    shortAns: "adj. 極為重要的",
+    meaning: "adj. 極為重要的；攸關生死的（= essential）",
+    hack: "🚨 <b>二段 Q66 錯填 disposed of！</b>虛主詞黃金句型：<b>It is vital that S + (should) + V</b>（…是至關重要的）！字根 vit-(生命) ➔ 像生命一樣重要。",
+    example: "It is vital that we work together to create a cleaner, healthier planet for the next generation. (Q66)"
+  },
+  {
+    id: "m2x_15",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "counterfeit",
+    syllable: "coun · ter · feit [ˈkaʊntɚfɪt]",
+    shortAns: "vt. 偽造",
+    meaning: "vt. 偽造；仿冒 adj. 偽造的 n. 贗品／偽鈔",
+    hack: "🚨 <b>二段 Q68 閱讀 2 分關鍵生字！</b>counter-(相反/對抗) + feit(做) ➔ 仿冒造假！防偽措施就是 <b>prevent counterfeiting / harder to counterfeit</b>。",
+    example: "Updating banknotes makes them harder to counterfeit and keeps cash secure. (Q68)"
+  },
+  {
+    id: "m2x_16",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "backlash",
+    syllable: "back · lash [ˈbækˌlæʃ]",
+    shortAns: "n. [C/U] 強烈反彈",
+    meaning: "n. [C/U] 強烈反彈；反對聲浪（= strong objection）",
+    hack: "🚨 <b>二段 Q70 閱讀 2 分題錯選 crisis！</b>back(反方向) + lash(猛烈抽打) ➔ 政策公布後遭到大眾強烈反擊＝<b>反彈／反對（objection）</b>！",
+    example: "However, the decision to replace the historical figures on the banknotes prompted a backlash in March. (Q70)"
+  },
+  {
+    id: "m2x_17",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 考卷錯題單字",
+    word: "objection",
+    syllable: "ob · jec · tion [əbˈdʒɛkʃən]",
+    shortAns: "n. [C/U] 反對",
+    meaning: "n. [C/U] 反對；異議（搭配 objection to）",
+    hack: "🚨 <b>二段 Q70 閱讀詞義題正解！</b>同義 <b>backlash</b>（反對聲浪）。動詞 object to + N./V-ing（反對，無被動式！）。",
+    example: "Opponents voiced strong objection to replacing historical figures on the banknotes. (Q70)"
+  },
+  {
+    id: "m2x_18",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 考卷錯題單字",
+    word: "exposure",
+    syllable: "ex · po · sure [ɪkˈspozɚ]",
+    shortAns: "n. [U] 暴露",
+    meaning: "n. [U] 暴露；接觸（搭配 exposure to）",
+    hack: "🚨 <b>二段 Q74 混合題錯寫動詞 expose！</b>在子句主詞位置（<code>that ___ to an environment may cause</code>）必轉名詞 <b>exposure</b>！字首 ex- 與字尾 -ure 絕不可漏。",
+    example: "Scientists found that exposure to an environment full of microplastics may cause health problems. (Q74)"
+  },
+  {
+    id: "m2x_19",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "✏️ 拼字急救單字",
+    word: "poisonous",
+    syllable: "poi · son · ous [ˈpɔɪzṇəs]",
+    shortAns: "adj. 有毒的",
+    meaning: "adj. 有毒的（= toxic）",
+    hack: "🚨 <b>二段 Q77 拼字錯寫成 poious！</b>務必音節拆解拼讀：名詞 <b>poi-son</b>（毒藥）＋ 形容詞尾 <b>-ous</b> ➔ <b>poisonous</b>，絕對不能吃掉中間的 <b>-son-</b>！",
+    example: "Mushrooms with bright colors and unusual spots are likely to be poisonous. (Q77)"
+  },
+  {
+    id: "m2x_20",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷錯題片語",
+    word: "come across",
+    syllable: "come a · cross",
+    shortAns: "phr. 偶然遇見",
+    meaning: "phr. 偶然遇見；無意間發現（= run into）",
+    hack: "🚨 <b>二段 Q20 錯選 packed up！</b>L4 課本核心片語，無被動式！嗅探犬在機場「發現／碰到」陽性樣本就是 <b>come across a sample</b>。",
+    example: "If the dog came across a sample that appeared to indicate infection, it would respond by yelping. (Q20)"
+  },
+  {
+    id: "m2x_21",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷混淆片語",
+    word: "pack up",
+    syllable: "pack up",
+    shortAns: "phr. 收拾",
+    meaning: "phr. 收拾；打包（行李／物品）",
+    hack: "⚠️ <b>二段 Q20 誤選干擾片語！</b>L5 課本片語，意思是「把東西打包收好」，與嗅探犬偵測病毒樣本完全無關！",
+    example: "We quickly packed up our camping gear before the heavy storm arrived. (Q20 選項對比)"
+  },
+  {
+    id: "m2x_22",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 考卷錯題文法",
+    word: "at such a rapid rate",
+    syllable: "at such a rap · id rate",
+    shortAns: "phr. 以如此驚人的速度",
+    meaning: "phr. 以如此驚人的速度（後常接 that 子句）",
+    hack: "🚨 <b>二段 Q45 錯選缺介系詞的 such a fast pace！</b>表達「以…速度」<b>絕對要有介系詞 at</b>（at a rapid rate / at a fast pace），且語序為 <b>such + a/an + adj. + N</b>！",
+    example: "The moths reproduced at such a rapid rate that their larvae soon spread throughout the area. (Q45)"
+  },
+  {
+    id: "m2x_23",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷錯題片語",
+    word: "dispose of",
+    syllable: "dis · pose of",
+    shortAns: "phr. 處理掉",
+    meaning: "phr. 處理掉；丟棄；處置（被動：be disposed of）",
+    hack: "🚨 <b>二段 Q61 錯填 substantial（引發三題連環錯）！</b>看到 <code>when improperly ___</code> ➔ 缺過去分詞 <b>disposed of</b>（被不當棄置時）！介系詞 <b>of</b> 不可省略。",
+    example: "Millions of plastic shopping bags pollute the environment when improperly disposed of. (Q61)"
+  },
+  {
+    id: "m2x_24",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷錯題片語",
+    word: "take a toll on",
+    syllable: "take a toll on",
+    shortAns: "phr. 對…造成嚴重損害／不良影響",
+    meaning: "phr. 對…造成嚴重損害／不良影響；使付出代價",
+    hack: "🚨 <b>二段 Q73 混合題 2 分失分！</b>學測寫作與閱讀神級片語！<code>toll</code>＝過路費／傷亡代價 ➔ 對生態系收取沉重代價＝造成嚴重傷害。",
+    example: "Plastic particles move up the food chains and potentially take a toll on entire ecosystems. (Q73)"
+  },
+  {
+    id: "m2x_25",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 考卷錯題文法",
+    word: "no matter who",
+    syllable: "no mat · ter who",
+    shortAns: "conj. 無論是誰",
+    meaning: "conj. 無論是誰（只能引導讓步副詞子句！）",
+    hack: "🚨 <b>二段 Q34 錯選 (A)！</b>致命文法鐵律：<b>no matter who 只能當副詞子句（後面有逗號）</b>，<b>絕不可當主詞或受詞</b>！要當主詞必須用 <b>whoever / anyone who / anyone V-ing</b>！",
+    example: "It is such a popular landmark that anyone traveling (= whoever travels) to NYC hopes to visit it. (Q34)"
+  },
+  {
+    id: "m2x_26",
+    pack: "midterm2_examx",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷黃金句型",
+    word: "would not be complete without",
+    syllable: "would not be com · plete with · out",
+    shortAns: "phr. 沒有…就不算完整",
+    meaning: "phr. 沒有…就不算完整（旅遊／體驗寫作金句）",
+    hack: "🚨 <b>二段 Q49 錯填 displayed！</b>高分作文萬用句型：<code>A trip to [地點] would not be complete without V-ing...</code>（沒做某事這趟旅行就不完整）。",
+    example: "A trip to Chiang Mai would not be complete without tasting the authentic Northern Thai cuisine. (Q49)"
+  },
+  {
+    id: "m2x_27",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷選項生字",
+    word: "shameful",
+    syllable: "shame · ful [ˈʃemfəl]",
+    shortAns: "adj. 可恥的",
+    meaning: "adj. 可恥的；丟臉的；不光彩的",
+    hack: "⚠️ <b>二段 Q11 誤選字！</b>shame(羞恥) + -ful ➔ 可恥的。區分 <b>ashamed</b>（人感到羞愧的，be ashamed of）。",
+    example: "It is shameful to cheat on an exam instead of studying honestly. (Q11 選項)"
+  },
+  {
+    id: "m2x_28",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷選項生字",
+    word: "sentimental",
+    syllable: "sen · ti · men · tal [ˌsɛntəˈmɛntḷ]",
+    shortAns: "adj. 感傷的",
+    meaning: "adj. 感傷的；多愁善感的；重感情的",
+    hack: "字根 <b>sent-(感覺)</b> ➔ 充滿情感與回憶的。高頻搭配：<b>sentimental value</b>（情感紀念價值）。",
+    example: "Although the old watch isn't expensive, it holds great sentimental value for my grandfather. (Q11 選項)"
+  },
+  {
+    id: "m2x_29",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "diagnostic",
+    syllable: "di · ag · nos · tic [ˌdaɪəgˈnɑstɪk]",
+    shortAns: "adj. 診斷的",
+    meaning: "adj. 診斷的；判斷病症的",
+    hack: "動詞 <b>diagnose</b>（診斷疾病），名詞 diagnosis。搭配：<b>diagnostic abilities / tests</b>（診斷能力／檢測）。",
+    example: "When the COVID-19 pandemic struck, the diagnostic abilities of dogs were put to the test. (Cloze A)"
+  },
+  {
+    id: "m2x_30",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "preliminary",
+    syllable: "pre · lim · i · nar · y [prɪˈlɪməˌnɛrɪ]",
+    shortAns: "adj. 初步的",
+    meaning: "adj. 初步的；預備的；開端的",
+    hack: "字根 <b>pre-(之前) + limin-(門檻)</b> ➔ 正式跨過門檻之前的＝<b>初步的</b>！搭配：preliminary tests / results（初步測試／結果）。",
+    example: "In preliminary tests, specially trained dogs identified COVID-19 patients with nearly 100% accuracy. (Cloze A)"
+  },
+  {
+    id: "m2x_31",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "verdict",
+    syllable: "ver · dict [ˈvɝdɪkt]",
+    shortAns: "n. [C] 裁決",
+    meaning: "n. [C] 裁決；判決；判斷結果",
+    hack: "字根 <b>ver-(真實) + dict-(說)</b> ➔ 說出真相＝<b>判決／最終判斷</b>！（同源字：verify 驗證、predict 預測）。",
+    example: "The passenger would then be advised to take a free PCR test to verify the dog's verdict. (Cloze A)"
+  },
+  {
+    id: "m2x_32",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "audacious",
+    syllable: "au · da · cious [ɔˈdeʃəs]",
+    shortAns: "adj. 大膽的",
+    meaning: "adj. 大膽的；無畏的；敢於冒險的",
+    hack: "高階學測字！形容想法或計畫極具魄力與膽識：<b>an audacious idea / plan</b>（大膽構想）。",
+    example: "In 1865, French historian Édouard de Laboulaye proposed the audacious idea to build a soaring monument. (Cloze C)"
+  },
+  {
+    id: "m2x_33",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "unveil",
+    syllable: "un · veil [ʌnˈvel]",
+    shortAns: "vt. 為…揭幕",
+    meaning: "vt. 為…揭幕；首次公開、揭露",
+    hack: "<b>un-(打開) + veil(面紗)</b> ➔ 揭開面紗＝<b>為雕像揭幕／發表新產品</b>！新聞超高頻動詞。",
+    example: "Lady Liberty has stood over New York Harbor since she was officially unveiled on October 28, 1886. (Cloze C)"
+  },
+  {
+    id: "m2x_34",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "unearth",
+    syllable: "un · earth [ʌnˈɝθ]",
+    shortAns: "vt. 挖掘出",
+    meaning: "vt. 挖掘出；發掘；揭發出（真相／證據）",
+    hack: "<b>un-(取出) + earth(泥土)</b> ➔ 從土裡挖出來＝<b>出土／發掘出新理論或古物</b>！",
+    example: "New excavations in recent years have unearthed a different theory based on hundreds of human bones. (Cloze D)"
+  },
+  {
+    id: "m2x_35",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "devour",
+    syllable: "de · vour [dɪˈvaʊr]",
+    shortAns: "vt. 吞食",
+    meaning: "vt. 吞食；狼吞虎嚥；吞噬",
+    hack: "比 eat 更有畫面感的高階動詞！形容害蟲吃光植物或人如飢似渴閱讀：<b>devour the soft tissue</b>。",
+    example: "They found that its larvae could eat through the plants' outer layers and devour the soft tissue inside. (Cloze E)"
+  },
+  {
+    id: "m2x_36",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "infested",
+    syllable: "in · fest · ed [ɪnˈfɛstɪd]",
+    shortAns: "adj. 肆虐的",
+    meaning: "adj. 肆虐的；充滿（害蟲／病菌／雜草）的",
+    hack: "高頻搭配：<b>be infested with + 害蟲/雜草</b>（遭…肆虐）。區分 infected（遭病毒感染的）。",
+    example: "Almost 7 million hectares of previously infested land was made available to settlers. (Cloze E)"
+  },
+  {
+    id: "m2x_37",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "omnipresent",
+    syllable: "om · ni · pres · ent [ˌɑmnɪˈprɛzṇt]",
+    shortAns: "adj. 無所不在的",
+    meaning: "adj. 無所不在的；無處不見的（= ubiquitous）",
+    hack: "字根 <b>omni-(全部) + present(存在的)</b> ➔ 到處都存在＝<b>無所不在的</b>！與下段 <b>ubiquitous</b> 是黃金同義字！",
+    example: "A novelty in the 1970s, plastic shopping bags are now an omnipresent product found in every corner of the world. (Fill B)"
+  },
+  {
+    id: "m2x_38",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "ubiquitous",
+    syllable: "u · biq · ui · tous [juˈbɪkwətəs]",
+    shortAns: "adj. 無所不在的",
+    meaning: "adj. 無所不在的；隨處可見的（= omnipresent）",
+    hack: "學測／指考最愛考的高階形容詞！看到 <b>omnipresent</b> 和 <b>ubiquitous</b> 立刻聯想「塑膠袋／手機無所不在」。",
+    example: "The same properties that have made plastic bags so commercially successful and ubiquitous have also led to their spread. (Fill B)"
+  },
+  {
+    id: "m2x_39",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "entangled",
+    syllable: "en · tan · gled [ɪnˈtæŋgḷd]",
+    shortAns: "adj. 纏住的",
+    meaning: "adj. 纏住的；糾結的；捲入困境的",
+    hack: "<b>en-(使) + tangle(糾結成團)</b> ➔ 海洋動物被塑膠袋或漁網纏住：<b>become entangled in...</b>。",
+    example: "Marine animals can also become entangled in the bags or their handles, restricting their movement. (Fill B)"
+  },
+  {
+    id: "m2x_40",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "malnutrition",
+    syllable: "mal · nu · tri · tion [ˌmælnjuˈtrɪʃən]",
+    shortAns: "n. [U] 營養不良",
+    meaning: "n. [U] 營養不良",
+    hack: "字根 <b>mal-(壞/不良) + nutrition(營養)</b> ➔ 營養不良！搭配：<b>suffer from malnutrition</b>（飽受營養不良之苦）。",
+    example: "As a result, the animals may end up suffering from malnutrition or even starving to death. (Fill B)"
+  },
+  {
+    id: "m2x_41",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "petition",
+    syllable: "pe · ti · tion [pəˈtɪʃən]",
+    shortAns: "n. [C] 請願書",
+    meaning: "n. [C] 請願書；連署書 v. 請願、連署",
+    hack: "高頻搭配：<b>launch / sign a petition</b>（發起／簽署連署請願書），是判斷 Q70 <code>backlash</code> 詞義的關鍵線索字！",
+    example: "Opponents even launched petitions calling for the plan to be stopped. (Reading)"
+  },
+  {
+    id: "m2x_42",
+    pack: "midterm2_examx",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "lurk",
+    syllable: "lurk [lɝk]",
+    shortAns: "vi. 潛伏",
+    meaning: "vi. 潛伏；埋伏；暗藏（危險／微粒）",
+    hack: "形容看不見的危機或塑膠微粒暗藏在環境中：<b>lurking largely unseen in the environment</b>。",
+    example: "Trillions of microplastic particles may be lurking largely unseen in the environment. (Mixed)"
+  },
+  // END midterm2_examx
   // ==========================================================================
   // 🎯 12/06 李奇小考考後錯題＋不熟單字片語文法 (共 30 張)
   // ==========================================================================
@@ -11284,7 +11836,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1206x";
+    let currentPack = "midterm2_examx";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
