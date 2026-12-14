@@ -605,7 +605,8 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="midterm2_examx" id="opt-midterm2_examx" selected>🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
+          <option value="lichi_1213x" id="opt-lichi_1213x" selected>🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
+          <option value="midterm2_examx" id="opt-midterm2_examx">🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
           <option value="lichi_1206x" id="opt-lichi_1206x">🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
           <option value="lichi_1122x" id="opt-lichi_1122x">🎯 李奇 11/22 考後｜二段複習錯題＋生字 (0/20 已封印)</option>
           <option value="lichi_1115x" id="opt-lichi_1115x">🎯 李奇 11/15 考後｜錯題＋不會單字 (0/34 已封印)</option>
@@ -630,7 +631,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/852 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/884 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -714,6 +715,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1213x:       { name: "🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張)", shortName: "12/13 考後" },
   midterm2_examx:    { name: "🏫 台中一中二段考後｜錯題與不會單字片語 (42張)", shortName: "一中二段考後" },
   lichi_1206x:       { name: "🎯 李奇 12/06 考後｜錯題與不熟單字片語 (30張)", shortName: "12/06 考後" },
   lichi_1213:        { name: "🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (56張)", shortName: "李奇 12/13" },
@@ -734,6 +736,426 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🎯 李奇 12/13 考後｜錯題＋L7單字片語 (共 32 張)
+  // ==========================================================================
+  {
+    id: "x_1213_01",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 L7 必考單字",
+    word: "encouragement",
+    syllable: "en · cour · age · ment [ɪnˈkɝɪdʒmənt]",
+    shortAns: "n. [U/C] 鼓勵",
+    meaning: "n. [U/C] 鼓勵；鼓舞；激勵",
+    hack: "🚨 <b>12/13 Q49 空白！</b>動詞 <b>encourage</b>（鼓勵）＋ 名詞尾 <b>-ment</b>。所有格 <code>teacher's ___</code> 後必填名詞！",
+    example: "The teacher's encouragement helped Laura gain confidence in public speaking. (Q49)"
+  },
+  {
+    id: "x_1213_02",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 L7 必考單字",
+    word: "somehow",
+    syllable: "some · how [ˈsʌmˌhaʊ]",
+    shortAns: "adv. 不知怎麼地",
+    meaning: "adv. 不知怎麼地；總覺得；以某種方式",
+    hack: "🚨 <b>12/13 Q51 空白！</b>some + how ➔ 「不知怎麼地／總覺得」，閱讀與寫作超高頻轉折副詞！",
+    example: "I have such high expectations for the movie adaptation that somehow, I don't think it can live up to them. (Q51)"
+  },
+  {
+    id: "x_1213_03",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 L7 必考單字",
+    word: "pursuit",
+    syllable: "pur · suit [pɚˈsut]",
+    shortAns: "n. [U/C] 追求",
+    meaning: "n. [U/C] 追求；追尋；追趕",
+    hack: "🚨 <b>12/13 Q52 空白！</b>動詞 <b>pursue</b>（追求）的名詞！必背黃金片語：<b>in pursuit of + N</b>（為了追求…）。注意拼字 pur-suit！",
+    example: "She changed careers and left her high-paying job in pursuit of her true passion for helping the homeless. (Q52)"
+  },
+  {
+    id: "x_1213_04",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 L7 字首陷阱",
+    word: "invaluable",
+    syllable: "in · val · u · a · ble [ɪnˈvæljuəbḷ]",
+    shortAns: "adj. 極為寶貴的",
+    meaning: "adj. 極為寶貴的；無價的（= priceless）",
+    hack: "🚨 <b>12/13 Q54 誤寫 immediate！</b>超級字首陷阱：<b>in-(無法) + valuable(估價)</b> ＝ <b>無價的、極其寶貴的</b>！沒價值的是 valueless / worthless！",
+    example: "The support from my friends during the difficult time was invaluable. It gave me the strength to keep going. (Q54)"
+  },
+  {
+    id: "x_1213_05",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "✏️ L7 拼字急救",
+    word: "dazzle",
+    syllable: "daz · zle [ˈdæzḷ]",
+    shortAns: "vt. 使驚嘆",
+    meaning: "vt. 使驚嘆；使目眩神迷；使傾倒",
+    hack: "🚨 <b>12/13 Q55 誤寫 determinate（旁註 dazel）！</b>你已經記得讀音了！拼字死記「<b>雙 z + le</b>」（像 puzzle）：<b>d-a-z-z-l-e</b>！",
+    example: "By using a bold mix of colors and textures, the designer sought to dazzle the audience at the fashion show. (Q55)"
+  },
+  {
+    id: "x_1213_06",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 L7 必考單字",
+    word: "determined",
+    syllable: "de · ter · mined [dɪˈtɝmɪnd]",
+    shortAns: "adj. 下定決心的",
+    meaning: "adj. 下定決心的；堅決的",
+    hack: "🚨 <b>12/13 Q56 與 Q55 dazzled 互換！</b>必背句型：<b>be determined to V</b>（下定決心做某事）。切勿再跟 dazzle（使驚嘆）搞混！",
+    example: "Molly worked night and day because she was determined to get the project finished. (Q56)"
+  },
+  {
+    id: "x_1213_07",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "✏️ L7 詞性急救",
+    word: "faithful",
+    syllable: "faith · ful [ˈfeθfəl]",
+    shortAns: "adj. 忠實的",
+    meaning: "adj. 忠實的；信守（承諾）的；忠誠的",
+    hack: "🚨 <b>12/13 Q57 只寫名詞 faith！</b>防呆習慣：看到 <code>is f________l</code>（be 動詞後＋字尾 l），立刻把名詞 <b>faith</b> 加 <b>-ful</b> 變形容詞 <b>faithful</b>（be faithful to）！",
+    example: "An honest person is faithful to his or her promises. (Q57)"
+  },
+  {
+    id: "x_1213_08",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷必考片語",
+    word: "live up to",
+    syllable: "live up to",
+    shortAns: "phr. 不辜負",
+    meaning: "phr. 不辜負（期望）；符合（標準）",
+    hack: "🔥 <b>12/13 Q51 題幹黃金片語！</b>超高頻搭配：<b>live up to one's expectations / reputation</b>（不負期望／名副其實）。",
+    example: "I have such high expectations for the movie that I don't think it can live up to them. (Q51 題幹)"
+  },
+  {
+    id: "x_1213_09",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 考卷必考片語",
+    word: "go back on one's word",
+    syllable: "go back on one's word",
+    shortAns: "phr. 食言",
+    meaning: "phr. 食言；違背諾言（= break one's promise）",
+    hack: "🔥 <b>12/13 Q57 題幹黃金片語！</b>word 在此指「承諾」，走回頭路＝食言！反義：keep one's word（信守承諾）。",
+    example: "Once honest people make a commitment, they will not go back on their word. (Q57 題幹)"
+  },
+  {
+    id: "x_1213_10",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷核心單字",
+    word: "commitment",
+    syllable: "com · mit · ment [kəˈmɪtmənt]",
+    shortAns: "n. [C/U] 承諾",
+    meaning: "n. [C/U] 承諾；奉獻；投入",
+    hack: "🔥 <b>12/13 Q57 題幹核心字！</b>高頻搭配：<b>make a commitment (to N./V-ing)</b>（做出承諾／全心投入）。動詞 commit。",
+    example: "Once they make a commitment, they will not go back on their word. (Q57 題幹)"
+  },
+  {
+    id: "x_1213_11",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 9000單熟詞生義",
+    word: "budget",
+    syllable: "bud · get [ˈbʌdʒɪt]",
+    shortAns: "adj. 平價的",
+    meaning: "adj. 平價的；經濟實惠的 n. 預算 v. 編列預算",
+    hack: "🚨 <b>12/13 Q9 錯選 broad！</b>熟詞生義！修飾 hotel / airline 時表<b>「平價的、經濟型的」</b>（對應題幹 affordable）！例：<b>budget hotel / budget airline</b>。",
+    example: "They stayed at a budget hotel during their trip, which was affordable yet surprisingly clean. (Q9)"
+  },
+  {
+    id: "x_1213_12",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 L10 錯題片語",
+    word: "get mixed up in",
+    syllable: "get mixed up in",
+    shortAns: "phr. 捲入、牽連進",
+    meaning: "phr. 捲入、牽連進（糾紛／麻煩／非法事件）",
+    hack: "🚨 <b>12/13 Q11 L10 片語錯題！</b>常搭配 <b>legal dispute</b>（法律糾紛）或 <b>trouble</b>。區分 <code>mix up A and B</code>（把 A 和 B 搞混）。",
+    example: "She got mixed up in a legal dispute after signing a contract she did not fully understand. (Q11)"
+  },
+  {
+    id: "x_1213_13",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 新聞錯題單字",
+    word: "nuanced",
+    syllable: "nu · anced [ˈnjuɑnst]",
+    shortAns: "adj. 有細微差別的",
+    meaning: "adj. 有細微差別的；微妙的；細膩的",
+    hack: "🚨 <b>12/13 Q17 錯選 advisory！</b>名詞 <b>nuance</b>（細微差別）＋ -ed。高頻新聞搭配：<b>nuanced differences / view</b>（細微的差異／細膩觀點）。",
+    example: "Although the two theories appear similar at first, a closer examination reveals nuanced differences. (Q17)"
+  },
+  {
+    id: "x_1213_14",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 混淆誘答單字",
+    word: "advisory",
+    syllable: "ad · vi · so · ry [ədˈvaɪzərɪ]",
+    shortAns: "adj. 顧問的",
+    meaning: "adj. 顧問的；諮詢的；提供建議的 n. 警報／通告",
+    hack: "⚠️ <b>12/13 Q17 誤選干擾字！</b>動詞 advise（建議）衍生。搭配：<b>advisory committee / board</b>（顧問委員會）、travel advisory（旅遊警示）。",
+    example: "The expert serves on an advisory committee that offers guidance on public health policy. (Q17 選項)"
+  },
+  {
+    id: "x_1213_15",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 新聞選項生字",
+    word: "binding",
+    syllable: "bind · ing [ˈbaɪndɪŋ]",
+    shortAns: "adj. 有法律約束力的",
+    meaning: "adj. 有法律約束力的；具拘束力的",
+    hack: "📖 <b>12/13 Q17 新聞高階字！</b>動詞 bind（綁住）➔ 像繩子綁住雙方一樣具強制力：<b>a legally binding agreement</b>（具法律約束力的協議）。",
+    example: "Both countries signed a legally binding treaty to reduce carbon emissions. (Q17 選項)"
+  },
+  {
+    id: "x_1213_16",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 新聞選項生字",
+    word: "eligible",
+    syllable: "el · i · gi · ble [ˈɛlɪdʒəbḷ]",
+    shortAns: "adj. 符合資格的",
+    meaning: "adj. 符合資格的；合格的（搭配 be eligible for / to V）",
+    hack: "📖 <b>12/13 Q17 新聞高階字！</b>必背介系詞 <b>for</b>：<code>be eligible for a scholarship</code>（符合申請獎學金資格）。",
+    example: "Students with a GPA above 3.5 are eligible for the exchange program. (Q17 選項)"
+  },
+  {
+    id: "x_1213_17",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 新聞錯題單字",
+    word: "quorum",
+    syllable: "quo · rum [ˈkwɔrəm]",
+    shortAns: "n. [C] 法定人數",
+    meaning: "n. [C] 法定人數（開會或表決所需的最低出席人數）",
+    hack: "🚨 <b>12/13 Q18 錯選 category！</b>議會／董事會新聞專用字！看到 <code>not enough members present to make official decisions</code> ➔ 鎖定 <b>form / reach a quorum</b>！",
+    example: "The meeting was postponed because there were not enough members present to form a quorum. (Q18)"
+  },
+  {
+    id: "x_1213_18",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 閱讀關鍵動詞",
+    word: "initiate",
+    syllable: "in · i · ti · ate [ɪˈnɪʃɪˌet]",
+    shortAns: "vt. 發起",
+    meaning: "vt. 發起；啟動；開始實施（= launch / start）",
+    hack: "🚨 <b>12/13 Q28 閱讀關鍵字！</b>沒看懂 initiate 導致把華盛頓選成亞當斯！字根 <b>init-(開始)</b> ➔ <b>initial</b>（最初的）、<b>initiate</b>（發起啟動）。",
+    example: "President George Washington initiated and oversaw the construction of the White House. (Q28)"
+  },
+  {
+    id: "x_1213_19",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 閱讀關鍵單字",
+    word: "inaugural",
+    syllable: "in · au · gu · ral [ɪnˈɔgjərəl]",
+    shortAns: "adj. 就職的",
+    meaning: "adj. 就職的；開幕的；首次舉行的",
+    hack: "🚨 <b>12/13 Q27 閱讀關鍵字！</b>總統就職演說＝<b>inaugural address</b>；白宮就職開放日＝<b>inaugural open house</b>（就是 Q27 <code>this practice</code> 的指代對象！）。",
+    example: "Thomas Jefferson held the first inaugural open house at the White House in 1805. (Q27)"
+  },
+  {
+    id: "x_1213_20",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 閱讀關鍵單字",
+    word: "accommodate",
+    syllable: "ac · com · mo · date [əˈkɑməˌdet]",
+    shortAns: "vt. 容納",
+    meaning: "vt. 容納；提供住宿；順應、配合",
+    hack: "📖 <b>12/13 Q27 閱讀核心字！</b>注意拼字「<b>雙 c 雙 m</b>」：ac-com-mo-date！名詞 accommodation（住宿）。",
+    example: "The inaugural crowds became far too large for the White House to accommodate comfortably. (Q27)"
+  },
+  {
+    id: "x_1213_21",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 形近雙胞胎錯題",
+    word: "considerate",
+    syllable: "con · sid · er · ate [kənˈsɪdərɪt]",
+    shortAns: "adj. 體貼的",
+    meaning: "adj. 體貼的；為他人著想的（be considerate of sb）",
+    hack: "🚨 <b>12/13 Q33 錯選 considerable！</b>字尾 <b>-ate</b> 聯想吃飯（ate）時要<b>體貼鄰桌客人</b>！必配介系詞 <b>of</b>：<code>be considerate of other customers</code>！",
+    example: "When dining at a restaurant, we need to be considerate of other customers. (Q33)"
+  },
+  {
+    id: "x_1213_22",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "⚠️ 形近雙胞胎對比",
+    word: "considerable",
+    syllable: "con · sid · er · a · ble [kənˈsɪdərəbḷ]",
+    shortAns: "adj. 相當大的",
+    meaning: "adj. 相當大的；可觀的；大量的（= substantial）",
+    hack: "⚠️ <b>12/13 Q33 誤選雙胞胎！</b>字尾 <b>-able</b> 表「程度／數量大到值得考量」➔ 形容金錢、壓力、時間（如 <code>considerable pressure / cost</code>），絕不形容人「體貼」！",
+    example: "Emergency room staff must make quick decisions under considerable pressure. (Q33 選項對比)"
+  },
+  {
+    id: "x_1213_23",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 助動詞錯題公式",
+    word: "cannot help V-ing",
+    syllable: "can · not help V-ing",
+    shortAns: "phr. 忍不住做某事",
+    meaning: "phr. 忍不住做某事；情不自禁（過去式 couldn't help V-ing）",
+    hack: "🚨 <b>12/13 Q36 錯選 wouldn't！</b>「忍不住」永遠只用 <b>can / could</b>！三兄弟一次背：<code>couldn't help + V-ing</code> ＝ <code>couldn't help but + V</code> ＝ <code>couldn't but + V</code>！",
+    example: "The smell was so horrible that the residents couldn't help feeling nauseated. (Q36)"
+  },
+  {
+    id: "x_1213_24",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 助動詞假設公式",
+    word: "might have been",
+    syllable: "might have been",
+    shortAns: "phr.",
+    meaning: "phr. （否則當時）可能會是…（與過去事實相反假設）",
+    hack: "🚨 <b>12/13 Q37 錯選 must be！</b>看到 <b>otherwise</b>（否則）＋前句過去式（<code>occurred</code>）➔ 與過去事實相反必用 <b>would / could / might + have + p.p.</b>！",
+    example: "Fortunately, few people were on the street; otherwise, the consequences might have been much more serious. (Q37)"
+  },
+  {
+    id: "x_1213_25",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "nauseated",
+    syllable: "nau · se · at · ed [ˈnɔzɪˌetɪd]",
+    shortAns: "adj. 感到噁心的",
+    meaning: "adj. 感到噁心的；反胃想吐的",
+    hack: "📖 <b>12/13 Q36 題幹高階字！</b>字根 <b>naus-(船)</b> ➔ 暈船想吐的感覺！名詞 nausea（噁心、暈船）。",
+    example: "Some residents claimed that the smell was so horrible that they couldn't help feeling nauseated. (Q36)"
+  },
+  {
+    id: "x_1213_26",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷閱讀生字",
+    word: "autopsy",
+    syllable: "au · top · sy [ˈɔtɑpsɪ]",
+    shortAns: "n. [C/U] 驗屍",
+    meaning: "n. [C/U] 驗屍；屍體解剖（perform an autopsy）",
+    hack: "📖 <b>12/13 Part V 台南抹香鯨文章生字！</b>auto-(親自) + opsy(看) ➔ 親自解剖檢視死因＝<b>驗屍／解剖</b>。",
+    example: "The authorities decided to send the 50-ton dead whale to Sicao Wildlife Refuge for an autopsy. (Part V)"
+  },
+  {
+    id: "x_1213_27",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 考卷閱讀生字",
+    word: "devastating",
+    syllable: "dev · as · tat · ing [ˈdɛvəˌstetɪŋ]",
+    shortAns: "adj. 毀滅性的",
+    meaning: "adj. 毀滅性的；極具破壞力的；令人震驚悲痛的",
+    hack: "📖 <b>12/13 Part V 鯨魚文章高頻學測字！</b>動詞 devastate（徹底摧毀）。搭配：<b>devastating impact / earthquake</b>。",
+    example: "Should a dead whale explode, the impact could be devastating and injure anyone nearby. (Part V)"
+  },
+  {
+    id: "x_1213_28",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "📖 雜誌生活字彙",
+    word: "cotton swab",
+    syllable: "cot · ton swab [ˈkɑtṇ swɑb]",
+    shortAns: "n. [C] 棉花棒",
+    meaning: "n. [C] 棉花棒；採檢拭子",
+    hack: "📖 <b>12/13 Part VI Live 雜誌主角！</b>swab 指棉籤／拭子（醫護鼻咽採檢棒也是 nasal swab）。",
+    example: "Most people use cotton swabs to clean their ears, though doctors warn them not to do so. (Part VI)"
+  },
+  {
+    id: "x_1213_29",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 雜誌生活字彙",
+    word: "eardrum",
+    syllable: "ear · drum [ˈɪrˌdrʌm]",
+    shortAns: "n. [C] 耳膜",
+    meaning: "n. [C] 耳膜；鼓膜",
+    hack: "📖 <b>12/13 Part VI Live 雜誌生字！</b>ear(耳朵) + drum(鼓) ➔ 耳朵裡像鼓面一樣振動的膜＝<b>耳膜</b>；ear canal＝耳道。",
+    example: "If cotton swabs are pushed too far into the ear canal, they may damage the eardrum. (Part VI)"
+  },
+  {
+    id: "x_1213_30",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 雜誌生活字彙",
+    word: "earwax",
+    syllable: "ear · wax [ˈɪrˌwæks]",
+    shortAns: "n. [U] 耳垢",
+    meaning: "n. [U] 耳垢；耳屎",
+    hack: "📖 <b>12/13 Part VI Live 雜誌生字！</b>ear(耳朵) + wax(蠟) ➔ 耳朵分泌的蠟狀保護物質＝<b>耳垢</b>（不可數名詞！）。",
+    example: "In fact, earwax is far from dirty; it protects our ears against infection. (Part VI)"
+  },
+  {
+    id: "x_1213_31",
+    pack: "lichi_1213x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 篇章結構轉承語",
+    word: "to put it another way",
+    syllable: "to put it a · noth · er way",
+    shortAns: "phr. 換句話說",
+    meaning: "phr. 換句話說（= in other words）",
+    hack: "🚨 <b>12/13 Q21 篇章結構正解訊號！</b>看到這句代表「用更白話的方式重述上一句的核心論點」，解篇章結構時必用來鎖定緊鄰前句的同義句！",
+    example: "All advertising includes an attempt to persuade. To put it another way, ads are designed to get someone to do something. (Q21)"
+  },
+  {
+    id: "x_1213_32",
+    pack: "lichi_1213x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🌟 熟詞生義鞏固",
+    word: "buffet",
+    syllable: "buf · fet [ˈbʌfɪt]",
+    shortAns: "vt. 反覆打擊、摧殘",
+    meaning: "vt. 反覆打擊、摧殘（[ˈbʌfɪt]）；n. 自助餐（[bəˈfe]）",
+    hack: "🌟 <b>12/13 Q10 秒殺大魔王鞏固卡！</b>Gordon 這次直接答對超強！保留複習以防忘記：動詞念 [ˈbʌfɪt]，常用被動 <b>be buffeted by life / storms</b>（飽受命運／風雨摧殘）！",
+    example: "The man felt emotionally exhausted after years of being buffeted by life. (Q10)"
+  },
+  // END lichi_1213x
   // ==========================================================================
   // 🏫 台中一中二段考後｜錯題與不會單字片語 (共 42 張)
   // ==========================================================================
@@ -11836,7 +12258,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "midterm2_examx";
+    let currentPack = "lichi_1213x";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
