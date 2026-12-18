@@ -605,6 +605,7 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
+          <option value="lichi_1218p" id="opt-lichi_1218p" selected>🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
           <option value="lichi_1213x" id="opt-lichi_1213x">🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
           <option value="midterm2_examx" id="opt-midterm2_examx">🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
           <option value="lichi_1206x" id="opt-lichi_1206x">🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
@@ -614,7 +615,7 @@
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
         </optgroup>
         <optgroup label="🔥 下週考試進度預習">
-          <option value="lichi_1215" id="opt-lichi_1215" selected>🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張) (0/68 已封印)</option>
+          <option value="lichi_1215" id="opt-lichi_1215">🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張) (0/68 已封印)</option>
           <option value="lichi_1213" id="opt-lichi_1213">🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (0/56 已封印)</option>
         </optgroup>
         <optgroup label="🏫 學校段考專區">
@@ -632,7 +633,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/952 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/988 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -716,6 +717,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1218p:       { name: "🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張)", shortName: "12/18 片語L11" },
   lichi_1215:        { name: "🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張)", shortName: "12/15 單字" },
   lichi_1213x:       { name: "🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張)", shortName: "12/13 考後" },
   midterm2_examx:    { name: "🏫 台中一中二段考後｜錯題與不會單字片語 (42張)", shortName: "一中二段考後" },
@@ -738,6 +740,478 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (共 36 張)
+  // ==========================================================================
+  {
+    id: "p1218_01",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 拼字與片語急救",
+    word: "gradually",
+    syllable: "grad · u · al · ly [ˈgrædʒʊəlɪ]",
+    shortAns: "adv. 逐漸地",
+    meaning: "adv. 逐漸地；漸漸地（= little by little）",
+    hack: "🚨 <b>L11 一之Q9 紅筆訂正拼錯成 gragually！</b>字根 <b>grad</b>（階梯，如 grade）➔ <b>g-r-a-<u>d</u>-u-a-l-l-y</b>（中間是 d 絕不是 g）！同義片語：<b>little by little / step by step</b>。",
+    example: "His health is improving little by little (= gradually). (p.153 Q9)"
+  },
+  {
+    id: "p1218_02",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 正式動詞轉換",
+    word: "extinguish",
+    syllable: "ex · tin · guish [ɪkˈstɪŋgwɪʃ]",
+    shortAns: "vt. 熄滅",
+    meaning: "vt. 熄滅（燈／火）；撲滅（= put out）",
+    hack: "🚨 <b>L11 一之Q5 紅圈錯題！</b>消防滅火器就是 <b>fire extinguisher</b>！口語用 <b>put out</b> the fire/light，學測正式字用 <b>extinguish</b>！",
+    example: "Be sure to put out (= extinguish) the light before you leave. (p.153 Q5)"
+  },
+  {
+    id: "p1218_03",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式動詞轉換",
+    word: "board",
+    syllable: "board [bɔrd]",
+    shortAns: "vt. 登上",
+    meaning: "vt. 登上（火車／公車／船／飛機）（= get on）",
+    hack: "🚨 <b>L11 一之Q6 & 二之Q6 雙錯點！</b>登機證叫 <b>boarding pass</b>！注意 <code>board</code> 是及物動詞直接接交通工具：<code>boarded the bus = <b>got on</b> the bus</code>！",
+    example: "They got on (= boarded) the train at Washington. (p.153 Q6)"
+  },
+  {
+    id: "p1218_04",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 正式副詞轉換",
+    word: "incidentally",
+    syllable: "in · ci · den · tal · ly [ˌɪnsəˈdɛntḷɪ]",
+    shortAns: "adv. 順帶一提",
+    meaning: "adv. 順帶一提；附帶地（= by the way）",
+    hack: "🚨 <b>L11 一之Q24 紅圈高頻副詞！</b>來自 incident（附帶小事件）➔ 轉換話題說「順便問一下」：口語 <b>by the way</b> ＝ 正式字 <b>incidentally</b>！",
+    example: "By the way (= Incidentally), have you seen John recently? (p.154 Q24)"
+  },
+  {
+    id: "p1218_05",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 正式動詞轉換",
+    word: "alternate",
+    syllable: "al · ter · nate [ˈɔltɚˌnet]",
+    shortAns: "vi./vt. 輪流",
+    meaning: "vi./vt. 輪流；交替（= take turns）",
+    hack: "🚨 <b>L11 一之Q25 紅圈錯題（但在三之Q4 反向答對！）</b>字根 <b>alter</b>（另一個）➔ 兩人交替輪流：<code>alternated driving = <b>took turns</b> driving</code>！",
+    example: "We took turns (= alternated) driving the car. (p.154 Q25)"
+  },
+  {
+    id: "p1218_06",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 正式動詞轉換",
+    word: "discard",
+    syllable: "dis · card [dɪsˈkɑrd]",
+    shortAns: "vt. 丟棄",
+    meaning: "vt. 丟棄；拋棄（= throw away）",
+    hack: "🚨 <b>L11 一之Q27 紅圈錯題！</b>拆字秒記：打牌把不要的牌丟掉 <b>dis-(離開) + card(牌)</b> ＝ <b>丟棄（= throw away）</b>！",
+    example: "Don't throw away (= discard) those magazines yet. (p.154 Q27)"
+  },
+  {
+    id: "p1218_07",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式動詞轉換",
+    word: "pretend",
+    syllable: "pre · tend [prɪˈtɛnd]",
+    shortAns: "vt./vi. 假裝",
+    meaning: "vt./vi. 假裝；佯裝（= make believe）",
+    hack: "🚨 <b>L11 一之Q31 紅圈錯題！</b><b>make believe + (that) 子句</b>（假裝信以為真）＝ <b>pretend</b>（後接 to V 或 that 子句）！",
+    example: "He made believe (= pretended) that he was ill. (p.154 Q31)"
+  },
+  {
+    id: "p1218_08",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式副詞轉換",
+    word: "purposely",
+    syllable: "pur · pose · ly [ˈpɝpəslɪ]",
+    shortAns: "adv. 故意地",
+    meaning: "adv. 故意地；蓄意地（= on purpose）",
+    hack: "🚨 <b>L11 一之Q35 紅圈拼字重點！</b>名詞 purpose 直接加 <b>-ly</b> 變副詞 <b>purposely</b>（絕不是 purposed！）；學測同義三劍客：<b>on purpose = purposely = intentionally = deliberately</b>！",
+    example: "He broke the mirror on purpose (= purposely / intentionally). (p.155 Q35)"
+  },
+  {
+    id: "p1218_09",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式副詞轉換",
+    word: "occasionally",
+    syllable: "oc · ca · sion · al · ly [əˈkeʒənəlɪ]",
+    shortAns: "adv. 偶爾",
+    meaning: "adv. 偶爾；有時候（= once in a while / now and then）",
+    hack: "🚨 <b>L11 一之Q30 & Q32 連錯兩次！</b>拼字注意「<b>雙 c 單 s 雙 l</b>」：oc-ca-sion-al-ly！一口氣綁定兩大片語：<b>once in a while</b> 與 <b>now and then</b>！",
+    example: "He comes here once in a while (= occasionally). / I see him now and then. (p.154 Q30, Q32)"
+  },
+  {
+    id: "p1218_10",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🚨 正式動詞轉換",
+    word: "occur",
+    syllable: "oc · cur [əˈkɝ]",
+    shortAns: "vi. 發生",
+    meaning: "vi. 發生；出現（過去式 occurred，= take place）",
+    hack: "🚨 <b>L11 一之Q15 訂正重點！</b>過去式與現在分詞必<b>重複字尾 r</b>：<b>oc-cur-red</b>（跟發生無被動語態！<code>took place = occurred</code>）！",
+    example: "The accident took place (= occurred) on Fifth Avenue. (p.154 Q15)"
+  },
+  {
+    id: "p1218_11",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式動詞轉換",
+    word: "cancel",
+    syllable: "can · cel [ˈkænsəl]",
+    shortAns: "vt. 取消",
+    meaning: "vt. 取消（= call off）",
+    hack: "🚨 <b>L11 一之Q18 紅圈錯題！</b>把比賽或會議「喊停取消」：<b>call off</b> ＝ <b>cancel</b>（注意勿與延期 <code>put off = postpone</code> 搞混！）。",
+    example: "The game was called off (= canceled) on account of rain. (p.154 Q18)"
+  },
+  {
+    id: "p1218_12",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🚨 正式動詞轉換",
+    word: "discuss",
+    syllable: "dis · cuss [dɪˈskʌs]",
+    shortAns: "vt. 討論",
+    meaning: "vt. 討論；商討（= talk over，不可加 about！）",
+    hack: "🚨 <b>L11 一之Q12 紅圈錯題！</b><code>talk over + 問題</code> ＝ <b>discuss + 問題</b>（萬年文法考點：discuss 是及物動詞，後面<b>嚴禁加 about</b>！）。",
+    example: "We talked over (= discussed) your problem for a long time. (p.154 Q12)"
+  },
+  {
+    id: "p1218_13",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 正式動詞轉換",
+    word: "discover",
+    syllable: "dis · cov · er [dɪˈskʌvɚ]",
+    shortAns: "vt. 查明",
+    meaning: "vt. 查明；發現（= find out）",
+    hack: "🚨 <b>L11 一之Q8 紅圈錯題！</b>把蓋子掀開 <b>dis-(除去) + cover(蓋子)</b> ➔ 查出真相／發現事實 ＝ <b>find out</b>！",
+    example: "I was unable to find out (= discover) his name. (p.153 Q8)"
+  },
+  {
+    id: "p1218_14",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式動詞轉換",
+    word: "continue",
+    syllable: "con · tin · ue [kənˈtɪnju]",
+    shortAns: "vt./vi. 持續",
+    meaning: "vt./vi. 持續；繼續（= keep on）",
+    hack: "🚨 <b>L11 一之Q22 紅圈錯題！</b><code>keep (on) + V-ing</code>（一直持續做…）＝ <b>continue + V-ing / to V</b>。",
+    example: "He kept on (= continued) talking for two hours. (p.154 Q22)"
+  },
+  {
+    id: "p1218_15",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式動詞轉換",
+    word: "match",
+    syllable: "match [mætʃ]",
+    shortAns: "vt. 與…相配",
+    meaning: "vt. 與…相配；搭配（= go with）",
+    hack: "🚨 <b>L11 一之Q33 紅圈錯題！</b>衣服配件顏色款式「很搭」：<b>A goes (well) with B</b> ＝ <b>A matches B</b>！",
+    example: "These gloves do not go with (= match) this dress. (p.155 Q33)"
+  },
+  {
+    id: "p1218_16",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 正式形副轉換",
+    word: "confused",
+    syllable: "con · fused [kənˈfjuzd]",
+    shortAns: "adj. 困惑的",
+    meaning: "adj. 困惑的；搞混的（= mixed up）",
+    hack: "🚨 <b>L11 一之Q34 紅圈錯題！</b>把方向或順序「攪在一起搞混了」：<b>get mixed up</b> ＝ <b>get confused</b>！",
+    example: "We got mixed up (= confused) in our directions. (p.155 Q34)"
+  },
+  {
+    id: "p1218_17",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 題幹高階字彙",
+    word: "extract",
+    syllable: "ex · tract [ɪkˈstrækt]",
+    shortAns: "vt. 取出",
+    meaning: "vt. 取出；拔出；提煉（= take out）",
+    hack: "🚨 <b>L11 三之Q3 紅圈題幹生字！</b>字根 <b>ex-(向外) + tract(拉，如 tractor 曳引機)</b> ➔ 從皮夾「抽出」鈔票／拔牙／萃取精華 ＝ <b>take out</b>！",
+    example: "He extracted (= took out) a dollar bill from his wallet. (p.156 三Q3)"
+  },
+  {
+    id: "p1218_18",
+    pack: "lichi_1218p",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "⚠️ 時態細節防呆",
+    word: "awoke",
+    syllable: "a · woke [əˈwok]",
+    shortAns: "v. 醒來",
+    meaning: "v. 醒來（awake 的過去式，= woke up）",
+    hack: "⚠️ <b>L11 一之Q29 時態防呆！</b>原句 <code>I woke up very early this morning</code> 為過去式！你寫原形 <code>awake</code> 會因時態不符被扣分，三態必背：<b>awake – awoke – awoken</b>！",
+    example: "I woke up (= awoke) very early this morning. (p.154 Q29)"
+  },
+  {
+    id: "p1218_19",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 get 核心片語",
+    word: "get over",
+    syllable: "get o · ver",
+    shortAns: "phr. 從",
+    meaning: "phr. 從（疾病／打擊／驚嚇）恢復過來；克服（= recover from）",
+    hack: "🚨 <b>L11 二之Q7 紅圈核心片語！</b>想像跨過一道難關（over）➔ 病好了或走出失戀傷痛 ＝ <b>recover from</b>！（例句中 pneumonia 為肺炎，p 不發音）。",
+    example: "It took him several months to recover from (= get over) the attack of pneumonia. (p.155 二Q7)"
+  },
+  {
+    id: "p1218_20",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 get 核心片語",
+    word: "get rid of",
+    syllable: "get rid of",
+    shortAns: "phr. 擺脫",
+    meaning: "phr. 擺脫；除掉；清除（= wipe out / eliminate）",
+    hack: "🚨 <b>L11 二之Q8 紅圈核心片語！</b>把貪官汙吏或壞習慣徹底「除掉／消滅」：<b>wipe out</b> ＝ <b>get rid of</b>！",
+    example: "The government should do all it can to wipe out (= get rid of) all these corrupt officials. (p.155 二Q8)"
+  },
+  {
+    id: "p1218_21",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 必考介系詞 to",
+    word: "get used to",
+    syllable: "get used to + N / V-ing",
+    shortAns: "phr. 逐漸習慣於…",
+    meaning: "phr. 逐漸習慣於…（= become accustomed to）",
+    hack: "🚨 <b>L11 二之Q4 紅圈萬年考點！</b>兩個 <b>to 都是介系詞</b>，後面必接<b>名詞或 V-ing</b>！注意進行式搭配：<code>becoming accustomed to = <b>getting used to</b></code>！",
+    example: "We are gradually becoming accustomed to (= getting used to) this climate. (p.155 二Q4)"
+  },
+  {
+    id: "p1218_22",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "⚠️ 介系詞防漏",
+    word: "get in touch with",
+    syllable: "get in touch with",
+    shortAns: "phr. 與",
+    meaning: "phr. 與（某人）取得聯繫（= communicate with / contact）",
+    hack: "⚠️ <b>L11 一之Q28 & 二之Q3 漏字防呆！</b>你在二之Q3 只寫 <code>get in touch</code> <b>漏掉 with</b> 被紅筆劃記！記住後接人時，<b>with 絕對不能掉</b>（反義：<code>lose touch with</code> 失聯）！",
+    example: "You can communicate with (= get in touch with) him by writing to him. (p.155 二Q3)"
+  },
+  {
+    id: "p1218_23",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 get 核心片語",
+    word: "get along",
+    syllable: "get a · long",
+    shortAns: "phr. (工作／學業) 進展",
+    meaning: "phr. (工作／學業) 進展；與人相處融洽",
+    hack: "🚨 <b>L11 一之Q14 & 二之Q1 連錯兩次！</b>不只指跟人相處（<code>get along with sb.</code>），單用 <code>How is Helen <b>getting along</b> in her job?</code> 指「<b>工作／學業進展如何（= doing）</b>」！",
+    example: "How is Helen doing (= getting along) in her new job? (p.155 二Q1)"
+  },
+  {
+    id: "p1218_24",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 L11 核心片語",
+    word: "make up one's mind",
+    syllable: "make up one's mind",
+    shortAns: "phr. 下定決心",
+    meaning: "phr. 下定決心（= decide / determine）",
+    hack: "🔥 <b>L11 一之Q17 必背句型！</b>注意 <code>mind</code> 隨主詞變單複數（<code>made up his mind / their minds</code>），後接 <b>to V</b>；同義詞組：<b>be determined to V</b>。",
+    example: "He has made up his mind (= decided) to stay with us. (p.154 Q17)"
+  },
+  {
+    id: "p1218_25",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 L11 核心片語",
+    word: "call up",
+    syllable: "call up",
+    shortAns: "phr. 打電話給…",
+    meaning: "phr. 打電話給…（= telephone）；召集；使回憶起",
+    hack: "🚨 <b>L11 一之Q2 紅圈片語！</b>除了打電話（<code>call sb. up</code>），高中閱讀常考第二義：<b>call up memories</b>（喚起回憶）與被徵召入伍！",
+    example: "He called up (= telephoned) all his friends to say good-bye. (p.153 Q2)"
+  },
+  {
+    id: "p1218_26",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 L11 核心片語",
+    word: "call on",
+    syllable: "call on + 人 / call at + 地點",
+    shortAns: "phr. 拜訪",
+    meaning: "phr. 拜訪（某人）（= visit）；呼籲、號召",
+    hack: "✅ <b>L11 一之Q10 答對延伸！</b>拜訪「人」用 <b>call on sb.</b>，拜訪「地點」用 <b>call at + 地點</b>；學測更常考「呼籲某人做某事」：<b>call on sb. to V</b>！",
+    example: "Last night some friends called on (= visited) us. (p.153 Q10)"
+  },
+  {
+    id: "p1218_27",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "⭐ 熟詞生義片語",
+    word: "for good",
+    syllable: "for good",
+    shortAns: "phr. 永久地",
+    meaning: "phr. 永久地；永遠（= forever / permanently）",
+    hack: "✅ <b>L11 一之Q19 答對必鞏固！</b>字面像「為了好」，其實是<b>一去不回、永遠地（= forever）</b>！學測克漏字超愛考的熟詞生義片語！",
+    example: "She has gone back to California for good (= forever). (p.154 Q19)"
+  },
+  {
+    id: "p1218_28",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "⭐ 寫作加分片語",
+    word: "on account of",
+    syllable: "on ac · count of",
+    shortAns: "phr. 因為",
+    meaning: "phr. 因為；由於（= because of / due to / owing to）",
+    hack: "🔥 <b>L11 一之Q18 題幹黃金片語！</b>後接<b>名詞或 V-ing</b>（不可接子句），寫作替換 <code>because of</code> 立刻加分！",
+    example: "The game was called off on account of rain. (p.154 Q18)"
+  },
+  {
+    id: "p1218_29",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 L11 易混三兄弟",
+    word: "put off",
+    syllable: "put off + N / V-ing",
+    shortAns: "phr. 延期",
+    meaning: "phr. 延期；推遲（= postpone / delay）",
+    hack: "✅ <b>L11 一之Q23 對比組！</b><b>put off</b> ＝ 延期（postpone，後接 V-ing）；<b>call off</b> ＝ 取消（cancel）；<b>put out</b> ＝ 撲滅（extinguish）！三兄弟放一起記永不混！",
+    example: "The meeting was put off (= postponed) until next week. (p.154 Q23)"
+  },
+  {
+    id: "p1218_30",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 時間頻率片語",
+    word: "at times",
+    syllable: "at times",
+    shortAns: "phr. 有時候",
+    meaning: "phr. 有時候；間或（= sometimes / from time to time）",
+    hack: "🚨 <b>L11 一之Q21 紅圈片語！</b>注意 <code>times</code> 必加 <b>s</b>！區分：<b>at times</b>（有時）、<b>at a time</b>（一次）、<b>at one time</b>（曾經一度）！",
+    example: "At times (= Sometimes) he does much better work. (p.154 Q21)"
+  },
+  {
+    id: "p1218_31",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "⭐ 特殊結構片語",
+    word: "make believe",
+    syllable: "make be · lieve",
+    shortAns: "phr. 假裝",
+    meaning: "phr. 假裝；想像（= pretend）",
+    hack: "🚨 <b>L11 一之Q31 紅圈特殊片語！</b>注意 <code>make</code> 後直接接原形動詞 <b>believe</b>（使自己相信＝假裝），過去式為 <code>made believe (that)...</code>！",
+    example: "He made believe (= pretended) that he was ill. (p.154 Q31)"
+  },
+  {
+    id: "p1218_32",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 look 家族辨析",
+    word: "look over",
+    syllable: "look o · ver",
+    shortAns: "phr. 審閱",
+    meaning: "phr. 審閱；檢查；快速瀏覽（= examine / inspect）",
+    hack: "✅ <b>L11 四之Q3 答對鞏固！</b>區分 look 家族：<b>look over</b>（檢查審閱）、<b>look into</b>（調查 investigate）、<b>look up</b>（查字典／電話簿）、<b>overlook</b>（忽略；俯瞰）！",
+    example: "I will examine (= look over) this and return it to you tomorrow. (p.156 四Q3)"
+  },
+  {
+    id: "p1218_33",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 look 家族辨析",
+    word: "look up",
+    syllable: "look up",
+    shortAns: "phr.",
+    meaning: "phr. （在字典／名冊中）查閱；情況好轉；（up to）尊敬",
+    hack: "✅ <b>L11 四之Q2 答對延伸！</b>注意受詞是「被查的資訊（a word / his number）」，不是字典本身（<code>look up the word <b>in</b> the dictionary</code>）！",
+    example: "You will have to search for (= look up) his number in the telephone book. (p.156 四Q2)"
+  },
+  {
+    id: "p1218_34",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "🔗 take 核心片語",
+    word: "take turns",
+    syllable: "take turns + (in) V-ing",
+    shortAns: "phr. 輪流",
+    meaning: "phr. 輪流（做某事）（= alternate）",
+    hack: "🔥 <b>L11 一之Q25 & 三之Q4 雙向考點！</b>注意 <code>turns</code> 永遠用複數加 <b>s</b>，後面直接接 <b>V-ing</b>（<code>took turns driving / helping</code>）！",
+    example: "John and I alternated (= took turns) helping the teacher to clean the blackboard. (p.156 三Q4)"
+  },
+  {
+    id: "p1218_35",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 L11 核心片語",
+    word: "pick out",
+    syllable: "pick out",
+    shortAns: "phr. 挑選",
+    meaning: "phr. 挑選；挑出（= choose / select）；辨認出",
+    hack: "✅ <b>L11 一之Q13 答對延伸！</b>除了挑禮物（choose），在人群或照片中「認出某人」也用 <b>pick out</b>！區分：<b>pick up</b>（撿起；接送；順便學會）。",
+    example: "I want to pick out (= choose) a present for my friend. (p.154 Q13)"
+  },
+  {
+    id: "p1218_36",
+    pack: "lichi_1218p",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 反身代名詞片語",
+    word: "by oneself",
+    syllable: "by one · self",
+    shortAns: "phr. 獨自地",
+    meaning: "phr. 獨自地；靠自己（= alone / on one's own）",
+    hack: "✅ <b>L11 一之Q11 必背對照！</b><b>by oneself</b> 側重「獨自一人（= alone）」；<b>for oneself</b> 側重「親自、為自己」；<b>of itself</b> 側重「自動地（如門自己開了）」！",
+    example: "She lives by herself (= alone) in a furnished room. (p.153 Q11)"
+  },
+  // END lichi_1218p
   // ==========================================================================
   // 🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (共 68 張)
   // ==========================================================================
@@ -13148,7 +13622,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1215";
+    let currentPack = "lichi_1218p";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
