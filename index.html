@@ -605,7 +605,8 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="lichi_1218p" id="opt-lichi_1218p" selected>🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
+          <option value="lichi_1220x" id="opt-lichi_1220x" selected>🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張) (0/26 已封印)</option>
+          <option value="lichi_1218p" id="opt-lichi_1218p">🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
           <option value="lichi_1213x" id="opt-lichi_1213x">🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
           <option value="midterm2_examx" id="opt-midterm2_examx">🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
           <option value="lichi_1206x" id="opt-lichi_1206x">🎯 李奇 12/06 考後｜錯題與不熟單字片語 (0/30 已封印)</option>
@@ -633,7 +634,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/988 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1014 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -717,6 +718,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1220x:       { name: "🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張)", shortName: "12/20 考後" },
   lichi_1218p:       { name: "🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張)", shortName: "12/18 片語L11" },
   lichi_1215:        { name: "🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張)", shortName: "12/15 單字" },
   lichi_1213x:       { name: "🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張)", shortName: "12/13 考後" },
@@ -740,6 +742,348 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (共 26 張)
+  // ==========================================================================
+  {
+    id: "x_1220_01",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 9000單錯題",
+    word: "cable",
+    syllable: "ca · ble [ˈkebḷ]",
+    shortAns: "n. 電纜",
+    meaning: "n. 電纜；網路線；纜線；有線電視",
+    hack: "🚨 <b>12/20 Q6 錯選 bush（超綱至 p.56）！</b>看到 <b>stable internet connection</b>（穩定網路連線）➔ 安裝「<b>電纜／網路線</b>」就是 <b>cable</b>！（<code>bush</code> 是灌木叢）。",
+    example: "The technician carefully installed the new cable to ensure a stable internet connection. (Q6)"
+  },
+  {
+    id: "x_1220_02",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 熟詞生義錯題",
+    word: "bullet",
+    syllable: "bul · let [ˈbʊlɪt]",
+    shortAns: "n. 子彈",
+    meaning: "n. 子彈",
+    hack: "🚨 <b>12/20 Q8 錯選 bull！</b>熟詞生義雙殺：<b>soldier + loaded... into the magazine</b>，這裡的 magazine 不是雜誌而是「<b>彈匣</b>」，裝進彈匣的是「<b>子彈 bullet</b>」（<code>bull</code> 是公牛）！",
+    example: "The soldier carefully loaded each bullet into the magazine before the exercise. (Q8)"
+  },
+  {
+    id: "x_1220_03",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 一字多義大陷阱",
+    word: "magazine",
+    syllable: "mag · a · zine [ˌmægəˈzin]",
+    shortAns: "n. 彈匣",
+    meaning: "n. 彈匣（槍械）；雜誌；彈藥庫",
+    hack: "🚨 <b>12/20 Q8 關鍵熟詞生義！</b>軍事／新聞題看到 <code>load bullets into the magazine</code>，<b>magazine ＝ 步槍彈匣</b>！平時當「雜誌」記熟，考場一字多義必防！",
+    example: "He checked that the magazine was empty before cleaning the rifle. (Q8 關鍵字)"
+  },
+  {
+    id: "x_1220_04",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "🚨 詞性鎖死錯題",
+    word: "picking out",
+    syllable: "pick · ing out",
+    shortAns: "phr. 挑選",
+    meaning: "phr. 挑選；選出（V-ing 型態）",
+    hack: "🚨 <b>12/20 Part II Q11 錯選 looked for！</b>文法鎖死：看到 <b>spend 時間 + (in) V-ing</b>，空格 100% 只能填 V-ing！挑選洋裝 ➔ <b>picking out</b>。",
+    example: "Jasmine spent a considerable amount of time carefully picking out the dress for the party. (Q11)"
+  },
+  {
+    id: "x_1220_05",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "🚨 詞性鎖死錯題",
+    word: "call on",
+    syllable: "call on + 人",
+    shortAns: "phr. 拜訪",
+    meaning: "phr. 拜訪（某人）；呼籲（= visit）",
+    hack: "🚨 <b>12/20 Part II Q13 錯選 picking out！</b>助動詞 <code>will</code> 後<b>必須接原形動詞</b>！區分：<b>call on + 人</b>（拜訪某人）vs. <b>call at + 地點</b>（拜訪某地）。",
+    example: "I will call on my grandparents this weekend to check on their well-being. (Q13)"
+  },
+  {
+    id: "x_1220_06",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 L11 錯題片語",
+    word: "looked for",
+    syllable: "looked for",
+    shortAns: "phr. 尋找",
+    meaning: "phr. 尋找（過去式，= searched for）",
+    hack: "🚨 <b>12/20 Part II Q15 錯選 took off！</b>後句有過去式 <code>could help</code>，且物件是 <code>clues</code>（線索）➔ 員工「<b>尋找線索</b>」＝ <b>looked for clues</b>！",
+    example: "The staff in charge of the dead mail looked for clues that could help them deliver the mail. (Q15)"
+  },
+  {
+    id: "x_1220_07",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 雜誌選填錯題",
+    word: "throughout the world",
+    syllable: "through · out the world",
+    shortAns: "phr. 遍及全世界",
+    meaning: "phr. 遍及全世界（= all over the world）",
+    hack: "🚨 <b>12/20 Part VI Q39 錯選 through！</b>「遍及整個世界／整個地區」固定用介系詞 <b>throughout</b>（<code>through</code> 是「穿過／透過」，不接 <code>the world</code>）。",
+    example: "Apples are enjoyed by people throughout the world. (Q39)"
+  },
+  {
+    id: "x_1220_08",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "🚨 雜誌詞性錯題",
+    word: "be familiar with",
+    syllable: "be fa · mil · iar with",
+    shortAns: "phr. 熟悉…",
+    meaning: "phr. 熟悉…；對…很了解",
+    hack: "🚨 <b>12/20 Part VI Q41 錯選介系詞 throughout！</b>看到 <code>be _____ with</code> 夾心結構，<code>be</code> 後必接<b>形容詞</b> ➔ 鎖定 <b>familiar</b>！（注意：人 be familiar <b>with</b> 事物；事物 be familiar <b>to</b> 人）。",
+    example: "You may already be familiar with some of these common English expressions. (Q41)"
+  },
+  {
+    id: "x_1220_09",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 雜誌高頻形容詞",
+    word: "crunchy",
+    syllable: "crunch · y [ˈkrʌntʃɪ]",
+    shortAns: "adj. 清脆爽口的",
+    meaning: "adj. 清脆爽口的；嘎吱作響的",
+    hack: "📖 <b>12/20 Part VI Q40 Live 雜誌生字（答對鞏固）！</b>形容蘋果、餅乾、洋芋片咬下去「<b>卡滋脆口</b>」的黃金形容詞（動詞 <code>crunch</code> 嘎吱咬）。",
+    example: "In addition to being a delicious and crunchy fruit, apples appear in many idioms. (Q40)"
+  },
+  {
+    id: "x_1220_10",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 雜誌高頻形容詞",
+    word: "energetic",
+    syllable: "en · er · get · ic [ˌɛnɚˈdʒɛtɪk]",
+    shortAns: "adj. 精力充沛的",
+    meaning: "adj. 精力充沛的；充滿活力的",
+    hack: "📖 <b>12/20 Part VI Q43 Live 雜誌生字（答對鞏固）！</b>名詞 <b>energy</b>（能量）變形容詞 ➔ stay <b>energetic</b> and healthy（保持活力與健康）。",
+    example: "Eating healthy foods can help us stay energetic and healthy. (Q43)"
+  },
+  {
+    id: "x_1220_11",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 新聞錯題副詞",
+    word: "ultimately",
+    syllable: "ul · ti · mate · ly [ˈʌltəmɪtlɪ]",
+    shortAns: "adv. 最終",
+    meaning: "adv. 最終；終於；歸根結底（= eventually / finally）",
+    hack: "🚨 <b>12/20 Q20 錯選 annoyingly！</b>先看正負語氣：志工把絕望變成希望是正向結果，立刻刪掉負面字 <code>annoyingly</code>（惱人地），選表經歷努力後「<b>最終</b>」＝ <b>ultimately</b>！",
+    example: "The volunteers' tireless efforts ultimately turned despair into hope. (Q20)"
+  },
+  {
+    id: "x_1220_12",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 寫作 U1 錯題",
+    word: "encompass",
+    syllable: "en · com · pass [ɪnˈkʌmpəs]",
+    shortAns: "vt. 包含",
+    meaning: "vt. 包含；涵蓋；包圍（= include / cover）",
+    hack: "🚨 <b>12/20 Q30 錯選 conserve！</b>字根秒記：<b>en-(使進入) + compass(圓規範圍)</b> ➔ 用圓規把所有要素圈進來＝「<b>涵蓋、包含</b>」！（<code>conserve</code> 是節約／保育）。",
+    example: "A good education should encompass not only academic knowledge but also life skills. (Q30)"
+  },
+  {
+    id: "x_1220_13",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 假設語氣錯題公式",
+    word: "were to",
+    syllable: "If S were to + V",
+    shortAns: "phr.",
+    meaning: "phr. （萬一／假設未來絕不可能）若是…（零機率假設語氣）",
+    hack: "🚨 <b>12/20 Q34 錯選 could rise！</b>假設語氣表「<b>違背自然律／未來零機率</b>」（如太陽打西邊出來）：條件句必用 <b>If + S + were to + V</b>，主句用 <code>would/could + V</code>！",
+    example: "I would change my mind if the sun were to rise in the west. (Q34)"
+  },
+  {
+    id: "x_1220_14",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 閱讀推論關鍵字",
+    word: "underrepresentation",
+    syllable: "un · der · rep · re · sen · ta · tion",
+    shortAns: "n. [U] 代表性不足",
+    meaning: "n. [U] 代表性不足；比例過低",
+    hack: "🚨 <b>12/20 Q21 閱讀錯題關鍵字！</b>拆字：<b>under-(不足) + representation(代表)</b>。臨床試驗中女性代表不足 ➔ 導致療法「測試不足且風險更高（unsafe treatments）」！",
+    example: "What can be inferred about the impact of underrepresentation in clinical trials? (Q21)"
+  },
+  {
+    id: "x_1220_15",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🌟 閱讀核心動詞",
+    word: "generalize",
+    syllable: "gen · er · al · ize [ˈdʒɛnrəˌlaɪz]",
+    shortAns: "vi./vt. 概括",
+    meaning: "vi./vt. 概括；推廣；普遍適用（= apply widely）",
+    hack: "🌟 <b>12/20 Q24 閱讀猜詞答對鞏固！</b>醫學研究結果無法「<b>普遍適用於（apply widely to）</b>」未被納入試驗的族群。",
+    example: "Medical findings may not generalize to underrepresented groups, leaving treatments riskier. (Q24)"
+  },
+  {
+    id: "x_1220_16",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 新聞閱讀生字",
+    word: "impaired",
+    syllable: "im · paired [ɪmˈpɛrd]",
+    shortAns: "adj. 受損的",
+    meaning: "adj. 受損的；減弱的；有障礙的",
+    hack: "📖 <b>12/20 Part III-II 臨床試驗閱讀生字！</b>動詞 <code>impair</code>（損害、削弱）。常見新聞搭配：<b>impaired driving</b>（藥物／酒後能力受損駕駛）、<b>hearing-impaired</b>（聽障）。",
+    example: "Women metabolized the drug more slowly, increasing their risk of impaired driving. (Part III-II)"
+  },
+  {
+    id: "x_1220_17",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 閱讀指代定位字",
+    word: "preprogrammed",
+    syllable: "pre · pro · grammed [priˈprogræmd]",
+    shortAns: "adj. 預先設定好程式的",
+    meaning: "adj. 預先設定好程式的",
+    hack: "🚨 <b>12/20 Q27 閱讀錯題定位字！</b>pre-(預先) + programmed。代名詞 <b>it 永遠往前找</b>：問句 <code>Can you read this?</code>（<b>the request</b>）被辨識為 70 種預先設定指令之一！",
+    example: "Cindy identifies it (= the request) as one of 70 preprogrammed commands. (Q27)"
+  },
+  {
+    id: "x_1220_18",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 閱讀對比關鍵詞",
+    word: "respond to spoken commands",
+    syllable: "re · spond to spo · ken com · mands",
+    shortAns: "phr. 回應口頭／語音指令",
+    meaning: "phr. 回應口頭／語音指令（= voice command）",
+    hack: "🚨 <b>12/20 Q26 張冠李戴錯題！</b>看清題幹主角是 <b>Robot Aibo</b>：Aibo 只普及了語音指令（<b>voice command</b>）；辨識形狀顏色才是下一句 Cindy 的新功能！",
+    example: "Robot Aibo popularized voice command, meaning it could respond to spoken commands. (Q26)"
+  },
+  {
+    id: "x_1220_19",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 新聞核心動詞",
+    word: "fortify",
+    syllable: "for · ti · fy [ˈfɔrtəˌfaɪ]",
+    shortAns: "vt. 加固",
+    meaning: "vt. 加固；強化（防禦／營養）",
+    hack: "📖 <b>12/20 Q16 新聞題幹核心字！</b>字根 <b>fort-(強壯，如 fortress 堡壘) + -ify(使…)</b> ➔ 強化邊境防禦（fortify defenses）。",
+    example: "The government decided to fortify its defenses by building stronger walls. (Q16)"
+  },
+  {
+    id: "x_1220_20",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📖 新聞高頻動詞",
+    word: "deploy",
+    syllable: "de · ploy [dɪˈplɔɪ]",
+    shortAns: "vt. 部署",
+    meaning: "vt. 部署（軍隊／資源）；有效運用",
+    hack: "✅ <b>12/20 Q16 答對高頻字！</b>新聞英文超高頻動詞：<b>deploy soldiers / troops / AI technology</b>（部署兵力／導入技術）。名詞 deployment。",
+    example: "The government decided to fortify its defenses by deploying more soldiers along the coast. (Q16)"
+  },
+  {
+    id: "x_1220_21",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 新聞寫作高頻字",
+    word: "constraint",
+    syllable: "con · straint [kənˈstrent]",
+    shortAns: "n. [C] 限制",
+    meaning: "n. [C] 限制；約束；侷限（= limitation）",
+    hack: "✅ <b>12/20 Q17 答對寫作必背！</b>黃金搭配：<b>budget constraints / time constraints</b>（預算限制／時間緊迫），作文寫出這組立刻升格！",
+    example: "Due to budget constraints, the school play used cardboard swords as costumes. (Q17)"
+  },
+  {
+    id: "x_1220_22",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 考卷選項高階字",
+    word: "alleviate",
+    syllable: "al · le · vi · ate [əˈlivɪˌet]",
+    shortAns: "vt. 減輕",
+    meaning: "vt. 減輕；緩和（痛苦／壓力／貧窮）",
+    hack: "📖 <b>12/20 Q16 選項高階字！</b>字根 <b>lev-(輕，如 elevator)</b> ➔ 把重量變輕＝「<b>減輕／舒緩</b>」：<b>alleviate pain / traffic congestion / poverty</b>。",
+    example: "Regular exercise and adequate sleep can help alleviate stress before final exams. (Q16 選項)"
+  },
+  {
+    id: "x_1220_23",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 寫作 U1 核心字",
+    word: "tendency",
+    syllable: "ten · den · cy [ˈtɛndənsɪ]",
+    shortAns: "n. [C] 傾向",
+    meaning: "n. [C] 傾向；趨勢（have a tendency to V）",
+    hack: "✅ <b>12/20 Q32 答對寫作必背！</b>動詞 tend 衍生。黃金搭配：<b>have a tendency to + V</b>（有做某事的傾向／容易…）。",
+    example: "That tank top has a tendency to absorb colors, which means it is easy to dye. (Q32)"
+  },
+  {
+    id: "x_1220_24",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 寫作 U1 核心字",
+    word: "justify",
+    syllable: "jus · ti · fy [ˈdʒʌstəˌfaɪ]",
+    shortAns: "vt. 證明…正當／有理",
+    meaning: "vt. 證明…正當／有理；替…辯護",
+    hack: "✅ <b>12/20 Q33 答對核心字！</b>字根 <b>just-(正義) + -ify</b> ➔ 提出正當理由（find a good reason to justify...）。形容詞 justified。",
+    example: "The government cannot find a good reason to justify its high expenses on weapons. (Q33)"
+  },
+  {
+    id: "x_1220_25",
+    pack: "lichi_1220x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 閱讀高階字彙",
+    word: "inanimate",
+    syllable: "in · an · i · mate [ɪnˈænəmɪt]",
+    shortAns: "adj. 無生命的",
+    meaning: "adj. 無生命的；非生物的",
+    hack: "📖 <b>12/20 Part III-II 機器娃娃閱讀生字！</b><b>in-(無) + anim(生命／靈魂，如 animal)</b> ➔ 無生命的物體（an inanimate object）。",
+    example: "The toy company spent a decade trying to breathe human nature into an inanimate object. (Part III-II)"
+  },
+  {
+    id: "x_1220_26",
+    pack: "lichi_1220x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🏆 L7 滿分鞏固",
+    word: "be carried away",
+    syllable: "be car · ried a · way",
+    shortAns: "phr. 陶醉",
+    meaning: "phr. 陶醉；失去自制力；忘乎所以",
+    hack: "🏆 <b>12/20 Q53 龍騰 L7 滿分鞏固！</b>被音樂美景「把魂都帶走了」＝「<b>深深著迷／陶醉（be carried away by...）</b>」，這次答對超棒，保留複習永不忘！",
+    example: "Audience members around the world were carried away by the beauty of their voices. (Q53)"
+  },
+  // END lichi_1220x
   // ==========================================================================
   // 🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (共 36 張)
   // ==========================================================================
@@ -13622,7 +13966,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1218p";
+    let currentPack = "lichi_1220x";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
