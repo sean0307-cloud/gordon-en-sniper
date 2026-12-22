@@ -605,7 +605,7 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="lichi_1220x" id="opt-lichi_1220x" selected>🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張) (0/26 已封印)</option>
+          <option value="lichi_1220x" id="opt-lichi_1220x">🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張) (0/26 已封印)</option>
           <option value="lichi_1218p" id="opt-lichi_1218p">🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
           <option value="lichi_1213x" id="opt-lichi_1213x">🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
           <option value="midterm2_examx" id="opt-midterm2_examx">🏫 台中一中二段考後｜錯題與不會單字片語 (42張) (0/42 已封印)</option>
@@ -616,6 +616,8 @@
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
         </optgroup>
         <optgroup label="🔥 下週考試進度預習">
+          <option value="textbook_l8" id="opt-textbook_l8" selected>🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張) (0/30 已封印)</option>
+          <option value="lichi_1221" id="opt-lichi_1221">🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張) (0/39 已封印)</option>
           <option value="lichi_1215" id="opt-lichi_1215">🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張) (0/68 已封印)</option>
           <option value="lichi_1213" id="opt-lichi_1213">🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (0/56 已封印)</option>
         </optgroup>
@@ -634,7 +636,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1014 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1083 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -718,6 +720,8 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  textbook_l8:       { name: "🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張)", shortName: "龍騰 B1 L8" },
+  lichi_1221:        { name: "🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張)", shortName: "12/21 9000單C" },
   lichi_1220x:       { name: "🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張)", shortName: "12/20 考後" },
   lichi_1218p:       { name: "🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張)", shortName: "12/18 片語L11" },
   lichi_1215:        { name: "🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張)", shortName: "12/15 單字" },
@@ -742,6 +746,911 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🏫 textbook_l8｜龍騰課本 B1 L8 生字小視窗 (共 30 張)
+  // ==========================================================================
+  {
+    id: "l8_01",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 名詞",
+    word: "urge",
+    syllable: "urge [ɝdʒ]",
+    shortAns: "n. [C] 衝動",
+    meaning: "n. [C] 衝動（亦可當 vt. 敦促、力勸）",
+    hack: "🔥 <b>詞性雙棲字！</b>L8 當名詞表「購物衝動」<code>feel an urge to buy</code>；當動詞表「力勸某人做…」<code>urge sb. to V</code>！",
+    example: "Supermarkets use clever tricks to trigger customers' urge to buy extra items. (龍騰 L8)"
+  },
+  {
+    id: "l8_02",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "strategy",
+    syllable: "strat · e · gy [ˈstrætədʒɪ]",
+    shortAns: "n. [C] 策略",
+    meaning: "n. [C] 策略；戰略",
+    hack: "詞族串聯：名詞 <b>strategy</b>（策略）➔ 形容詞 <b>strategic</b>（策略性的）。搭配：<b>marketing strategy</b>（行銷策略）。",
+    example: "Placing essentials at the back of the store is a common marketing strategy. (龍騰 L8)"
+  },
+  {
+    id: "l8_03",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "impulse",
+    syllable: "im · pulse [ˈɪmpʌls]",
+    shortAns: "n. [C, U] 衝動",
+    meaning: "n. [C, U] 衝動",
+    hack: "L8 課文核心概念：<b>impulse buying</b>（衝動性購物）、<b>buy sth. on impulse</b>（一時衝動買下…）。",
+    example: "Small snacks near the checkout counter are designed to encourage impulse buying. (龍騰 L8)"
+  },
+  {
+    id: "l8_04",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 名詞",
+    word: "offer",
+    syllable: "of · fer [ˈɔfɚ]",
+    shortAns: "n. [C] 特價",
+    meaning: "n. [C] 特價；提議（亦可當 vt. 提供）",
+    hack: "⚠️ <b>熟詞生義！</b>平常背動詞「提供」，在賣場廣告中 <b>special offer</b> 指「<b>特價優惠</b>」！",
+    example: "Many shoppers cannot resist a special offer like 'buy one, get one free.' (龍騰 L8)"
+  },
+  {
+    id: "l8_05",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "customer",
+    syllable: "cus · tom · er [ˈkʌstəmɚ]",
+    shortAns: "n. [C] 顧客",
+    meaning: "n. [C] 顧客；客戶",
+    hack: "語意區分：商店買東西的「顧客」叫 <b>customer</b>；律師／顧問服務的「委託人」常叫 <code>client</code>。",
+    example: "The store redesigned its aisles to make customers walk past more products. (龍騰 L8)"
+  },
+  {
+    id: "l8_06",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "advantage",
+    syllable: "ad · van · tage [ədˈvæntɪdʒ]",
+    shortAns: "n. [C, U] 優勢",
+    meaning: "n. [C, U] 優勢；有利條件",
+    hack: "搭配：<b>have an advantage over...</b>（比…佔優勢）；本課必考片語 <b>take advantage of</b>（利用）。",
+    example: "Big supermarkets have a huge advantage over small shops because of their low prices. (龍騰 L8)"
+  },
+  {
+    id: "l8_07",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "trap",
+    syllable: "trap [træp]",
+    shortAns: "n. [C] 圈套",
+    meaning: "n. [C] 圈套；陷阱（亦可當 vt. 使受困）",
+    hack: "課文比喻：超市精心設計的動線就像「消費圈套」<code>a shopping trap</code>；動詞被動 <b>be trapped in</b>（受困於…）。",
+    example: "If you shop without a list, you can easily fall into the store's spending trap. (龍騰 L8)"
+  },
+  {
+    id: "l8_08",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "goody",
+    syllable: "good · y [ˈgʊdɪ]",
+    shortAns: "n. [C] 糖果",
+    meaning: "n. [C] 糖果；好吃的東西（常用複數 goodies）",
+    hack: "✏️ <b>複數拼字提醒！</b>子音 + y 結尾 ➔ 去 y 加 -ies 變 <b>goodies</b>（收銀台旁的糖果零嘴）。",
+    example: "Colorful goodies are placed near the checkout to tempt kids while parents wait. (龍騰 L8)"
+  },
+  {
+    id: "l8_09",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "chunks",
+    catName: "🏫 龍騰L8 名詞",
+    word: "eye level",
+    syllable: "eye lev · el [aɪ ˈlɛvḷ]",
+    shortAns: "n. [U] 視線高度",
+    meaning: "n. [U] 視線高度",
+    hack: "高頻介系詞搭配：<b>at eye level</b>（擺在與眼睛齊平的高度）➔ 最貴、利潤最高的商品都擺在這裡！",
+    example: "Profitable brands are usually placed at eye level on supermarket shelves. (龍騰 L8)"
+  },
+  {
+    id: "l8_10",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "cash register",
+    syllable: "cash reg · is · ter [ˈkæʃ ˌrɛdʒɪstɚ]",
+    shortAns: "n. [C] 收銀機",
+    meaning: "n. [C] 收銀機",
+    hack: "🔗 <b>同步串聯 9000單 p.60 <code>cash</code>！</b>登記（register）現金（cash）的機器＝「<b>收銀機</b>」！",
+    example: "Customers waiting at the cash register often grab a pack of gum or a magazine. (龍騰 L8)"
+  },
+  {
+    id: "l8_11",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L8 名詞",
+    word: "seating",
+    syllable: "seat · ing [ˈsitɪŋ]",
+    shortAns: "n. [U] 座位",
+    meaning: "n. [U] 座位（總稱，不可數名詞！）",
+    hack: "⚠️ <b>文法單複數陷阱！</b><code>seat</code> 是可數名詞，但 <b>seating</b> 是「<b>[U] 不可數集合名詞</b>」（如 <code>limited seating</code>），絕對不加 s！",
+    example: "The cozy bakery provides comfortable seating so guests can relax with a drink. (龍騰 L8)"
+  },
+  {
+    id: "l8_12",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 名詞",
+    word: "beverage",
+    syllable: "bev · er · age [ˈbɛvərɪdʒ]",
+    shortAns: "n. [C] 飲料",
+    meaning: "n. [C] 飲料（比 drink 正式）",
+    hack: "生活與閱讀高頻字：餐廳菜單與商場常見 <b>food and beverages</b>（餐飲）。",
+    example: "The convenience store offers a wide variety of cold beverages in the summer. (龍騰 L8)"
+  },
+  {
+    id: "l8_13",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 動詞",
+    word: "purchase",
+    syllable: "pur · chase [ˈpɝtʃəs]",
+    shortAns: "vt. 購買",
+    meaning: "vt. 購買（亦作 n. 購買物）",
+    hack: "<code>buy</code> 的高級正式替換字！寫作＆閱讀高頻搭配：<b>make a purchase</b>（進行購買）。",
+    example: "Most shoppers end up purchasing far more items than they originally planned. (龍騰 L8)"
+  },
+  {
+    id: "l8_14",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L8 動詞",
+    word: "aim",
+    syllable: "aim [em]",
+    shortAns: "vt. 針對",
+    meaning: "vt. 針對；對象是（vi. 瞄準；n. 目標）",
+    hack: "⚡ <b>必考介系詞句型！</b><b>be aimed at + N. / V-ing</b>（以…為目標對象），例如針對兒童的行銷廣告！",
+    example: "These brightly packaged snacks are clearly aimed at young children. (龍騰 L8)"
+  },
+  {
+    id: "l8_15",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 動詞",
+    word: "display",
+    syllable: "dis · play [dɪˈsple]",
+    shortAns: "vt. 展示",
+    meaning: "vt. 展示；陳列（n. 展覽、陳列）",
+    hack: "字首 <code>dis-(展開) + play(摺疊)</code> ➔ 把東西攤開來給人看＝「<b>展示、陳列</b>」。名詞片語：<b>on display</b>（陳列中）。",
+    example: "Freshly baked bread is displayed near the entrance to attract passersby with its smell. (龍騰 L8)"
+  },
+  {
+    id: "l8_16",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🚨 L8+12/20複習",
+    word: "familiar",
+    syllable: "fa · mil · iar [fəˈmɪljɚ]",
+    shortAns: "adj. 熟悉的",
+    meaning: "adj. 熟悉的",
+    hack: "🚨 <b>12/20 小考 Q41 剛錯這題！</b>必背結構：<b>人 be familiar with 事物</b>（對…熟悉）vs. <b>事物 be familiar to 人</b>（為某人所熟知）！",
+    example: "Shoppers feel relaxed when they hear familiar music playing in the background. (龍騰 L8)"
+  },
+  {
+    id: "l8_17",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 形副",
+    word: "visible",
+    syllable: "vis · i · ble [ˈvɪzəbḷ]",
+    shortAns: "adj. 看得見的",
+    meaning: "adj. 看得見的；明顯的",
+    hack: "字根 <code>vis-(看) + -ible(可…的)</code> ➔ 看得見的！反義加字首 <code>in-</code> ➔ <b>invisible</b>（看不見的）。",
+    example: "Price tags should be clearly visible so customers can compare products easily. (龍騰 L8)"
+  },
+  {
+    id: "l8_18",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 形副",
+    word: "profitable",
+    syllable: "prof · it · a · ble [ˈprɑfɪtəbḷ]",
+    shortAns: "adj. 有利潤的",
+    meaning: "adj. 有利潤的；有益的",
+    hack: "拆字：<b>profit(利潤) + -able(能…的)</b> ➔ 能賺錢的＝「<b>有利潤的</b>」。",
+    example: "Stores place the most profitable items right at the center of the shelf. (龍騰 L8)"
+  },
+  {
+    id: "l8_19",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 形副",
+    word: "similarly",
+    syllable: "sim · i · lar · ly [ˈsɪməlɚlɪ]",
+    shortAns: "adv. 同樣地",
+    meaning: "adv. 同樣地；類似地",
+    hack: "篇章轉折副詞（克漏字最愛！）：<b>similar(相似的) + -ly</b>，用來引出類比例子；搭配 <code>be similar to</code>。",
+    example: "Similarly, background music can slow down shoppers' pace and increase sales. (龍騰 L8)"
+  },
+  {
+    id: "l8_20",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 形副",
+    word: "eventually",
+    syllable: "e · ven · tu · al · ly [ɪˈvɛntʃʊəlɪ]",
+    shortAns: "adv. 最後",
+    meaning: "adv. 最後；終於",
+    hack: "🔥 <b>串聯 12/20 Q20 錯題字！</b>同義字三兄弟：<b>eventually ＝ ultimately ＝ finally</b>（經歷過程後「終於／最後」）！",
+    example: "Although she only planned to buy milk, she eventually left with a full cart. (龍騰 L8)"
+  },
+  {
+    id: "l8_21",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L8 形副",
+    word: "aware",
+    syllable: "a · ware [əˈwɛr]",
+    shortAns: "adj. 知道",
+    meaning: "adj. 知道；意識到",
+    hack: "⚡ <b>必考搭配公式！</b><b>be aware of + N.</b> 或 <b>be aware that + 子句</b>（意識到…）；名詞 <b>awareness</b>（意識）。",
+    example: "Most consumers are not even aware of how store layouts influence their choices. (龍騰 L8)"
+  },
+  {
+    id: "l8_22",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L8 形副",
+    word: "clever",
+    syllable: "clev · er [ˈklɛvɚ]",
+    shortAns: "adj. 聰明的",
+    meaning: "adj. 聰明的；巧妙的",
+    hack: "形容想法或設計「聰明巧妙」：<b>a clever marketing trick</b>（巧妙的行銷手法）。",
+    example: "Supermarket designers use clever lighting to make fruits and vegetables look fresher. (龍騰 L8)"
+  },
+  {
+    id: "l8_23",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 形副",
+    word: "invitingly",
+    syllable: "in · vit · ing · ly [ɪnˈvaɪtɪŋlɪ]",
+    shortAns: "adv. 誘人地",
+    meaning: "adv. 誘人地；吸引人地",
+    hack: "字族串聯：<code>invite</code>（邀請）➔ <code>inviting</code>（誘人的）➔ <b>invitingly</b>（誘人地擺放／散發香氣）。",
+    example: "Fresh pastries are arranged invitingly in the glass case near the door. (龍騰 L8)"
+  },
+  {
+    id: "l8_24",
+    pack: "textbook_l8",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L8 形副",
+    word: "eye-catching",
+    syllable: "eye-catch · ing [ˈaɪˌkætʃɪŋ]",
+    shortAns: "adj. 引人注目的",
+    meaning: "adj. 引人注目的；搶眼的",
+    hack: "複合形容詞拆解：<b>eye(眼睛) + catching(抓住)</b> ➔ 一眼就抓住你的目光＝「<b>引人注目的</b>」！",
+    example: "The bright red sale sign was so eye-catching that everyone stopped to look. (龍騰 L8)"
+  },
+  {
+    id: "l8_25",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 龍騰L8 必考片語",
+    word: "be likely to",
+    syllable: "be like · ly to + V",
+    shortAns: "phr. 有可能會…",
+    meaning: "phr. 有可能會…",
+    hack: "⚡ <b>高中月考＋學測三大文法地雷！</b>主詞可為人或物：<b>S + be likely to + V</b> 或 <b>It is likely that...</b>（絕不可用 possible 代替 person 的主詞！）。",
+    example: "Hungry shoppers are much more likely to buy unnecessary snacks. (龍騰 L8 片語)"
+  },
+  {
+    id: "l8_26",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L8 片語",
+    word: "within reach",
+    syllable: "with · in (...) reach",
+    shortAns: "phr. 在",
+    meaning: "phr. 在（…）伸手可及的範圍內",
+    hack: "空間與抽象通用！<b>within one's reach</b>（伸手可及）；反義為 <b>out of reach</b> / <b>beyond reach</b>（觸不可及）。",
+    example: "Stores put kid-friendly snacks within reach on the lower shelves. (龍騰 L8 片語)"
+  },
+  {
+    id: "l8_27",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L8 片語",
+    word: "line up",
+    syllable: "line up",
+    shortAns: "phr. 排隊",
+    meaning: "phr. 排隊；排成一列",
+    hack: "生活高頻片語：<b>line up at the cash register</b>（在收銀台排隊結帳）＝ <code>wait in line</code>。",
+    example: "Shoppers had to line up for twenty minutes during the weekend sale. (龍騰 L8 片語)"
+  },
+  {
+    id: "l8_28",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L8 片語",
+    word: "take advantage of",
+    syllable: "take ad · van · tage of",
+    shortAns: "phr. 利用",
+    meaning: "phr. 利用；善用（有時指占某人便宜）",
+    hack: "🔥 <b>作文萬用高分片語！</b>「充分利用」可用 <b>take full advantage of</b>（＝ <code>make full use of</code>）。",
+    example: "Smart marketers take advantage of human psychology to boost sales. (龍騰 L8 片語)"
+  },
+  {
+    id: "l8_29",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L8 片語",
+    word: "set up",
+    syllable: "set up",
+    shortAns: "phr. 設立",
+    meaning: "phr. 設立；設置；架設",
+    hack: "⚠️ <b>三態同形：set - set - set！</b>可指「設立攤位／公司」，也可指「設置展示架」<code>set up a display</code>。",
+    example: "The store set up a tasting booth near the entrance to promote the new coffee. (龍騰 L8 片語)"
+  },
+  {
+    id: "l8_30",
+    pack: "textbook_l8",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L8 片語",
+    word: "start off",
+    syllable: "start off",
+    shortAns: "phr. 開始",
+    meaning: "phr. 開始（常接 with + N. 或 by + V-ing）",
+    hack: "寫作開頭＆敘事常用：<b>start off with...</b>（以…開始）。",
+    example: "You can start off your shopping trip by making a clear grocery list. (龍騰 L8 片語)"
+  },
+  // END textbook_l8
+  // ==========================================================================
+  // 🔥 lichi_1221｜12/21 單字進度 9000單C篇 p.56-60 (共 39 張)
+  // ==========================================================================
+  {
+    id: "v1221_01",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "cabbage",
+    syllable: "cab · bage [ˈkæbɪdʒ]",
+    shortAns: "n. 高麗菜",
+    meaning: "n. 高麗菜；包心菜",
+    hack: "生活高頻食物字：<b>cabbage soup recipe</b>（高麗菜湯食譜）；注意字尾 <code>-age</code> 念輕音 <code>[ɪdʒ]</code>。",
+    example: "Much to his delight, one of those newsletters featured the cabbage soup recipe. (p.56)"
+  },
+  {
+    id: "v1221_02",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "cabin",
+    syllable: "cab · in [ˈkæbɪn]",
+    shortAns: "n. 船艙",
+    meaning: "n. 船艙；（木造）小屋；機艙",
+    hack: "雙義記法：木屋／船艙／飛機座艙都是「<b>狹小隔間</b>」！搭配：<b>a simple log cabin</b>（簡陋木屋）、<b>cabin crew</b>（空服員）。",
+    example: "It is said that Lincoln was born in a simple log cabin in the American wilderness. (p.56)"
+  },
+  {
+    id: "v1221_03",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.56",
+    word: "cable",
+    syllable: "ca · ble [ˈkebḷ]",
+    shortAns: "n. 電線",
+    meaning: "n. 電線；電纜；v. 發越洋電報",
+    hack: "🔥 <b>12/20 Q6 剛考過！</b>108 學測考 <b>cables under the sea</b>（海底電纜）；作動詞表「用電報傳送（報告）」：<b>cable a report</b>。",
+    example: "When we stream the latest TV series, the data behind them is speeding around the world in cables under the sea. (108 學測, p.56)"
+  },
+  {
+    id: "v1221_04",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "cafe",
+    syllable: "ca · fé [kəˈfe]",
+    shortAns: "n. 咖啡館",
+    meaning: "n. 咖啡館；小餐館（亦拼作 café）",
+    hack: "來自法文外來語，字尾 e 念長音 <b>[e]</b>，別跟 coffee（咖啡飲料）搞混！",
+    example: "There's a little cafe down the road where you can enjoy good food and scenery! (p.56)"
+  },
+  {
+    id: "v1221_05",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "cafeteria",
+    syllable: "caf · e · te · ri · a [ˌkæfəˈtɪrɪə]",
+    shortAns: "n.",
+    meaning: "n. （工廠、學校或辦公大樓內的）自助餐廳；自助食堂",
+    hack: "字源拆解：<code>cafe-</code>（咖啡／餐飲）+ <code>-teria</code>（場所）➔ <b>公司或學校員工自助餐廳</b>（常跟 affordable meals 一起考）。",
+    example: "In case you don't know, the company cafeteria serves healthy meals at affordable prices. (p.56)"
+  },
+  {
+    id: "v1221_06",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "cage",
+    syllable: "cage [kedʒ]",
+    shortAns: "n. 籠子",
+    meaning: "n. 籠子；v. 把…關進籠子",
+    hack: "詞性活用：不只作名詞（apes in their cages），也可當動詞「關進籠中」：<b>cage the injured bird temporarily</b>。",
+    example: "They had to cage the injured bird temporarily until it was strong enough to be released. (p.56)"
+  },
+  {
+    id: "v1221_07",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.56",
+    word: "calculate",
+    syllable: "cal · cu · late [ˈkælkjəˌlet]",
+    shortAns: "v. 計算",
+    meaning: "v. 計算；預料（測）",
+    hack: "搭配：<b>calculate the cost</b>（計算費用）；衍生名詞 <b>calculation</b>（計算／算計）、形容詞 <b>calculating</b>（工於心計的）。",
+    example: "We must calculate the cost of construction before building a house. (p.56)"
+  },
+  {
+    id: "v1221_08",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.57",
+    word: "calculation",
+    syllable: "cal · cu · la · tion [ˌkælkjəˈleʃən]",
+    shortAns: "n. 算、計算",
+    meaning: "n. 算、計算；算計",
+    hack: "⚠️ <b>熟詞生義！</b>正面指「仔細計算」<code>careful calculation</code>；負面指人際上的「<b>冷酷算計</b>」<code>cold calculation</code>！",
+    example: "Behind his friendly smile was a layer of cold calculation that made people uneasy. (p.57)"
+  },
+  {
+    id: "v1221_09",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "calendar",
+    syllable: "cal · en · dar [ˈkælɪndɚ]",
+    shortAns: "n. 日曆",
+    meaning: "n. 日曆；行事曆",
+    hack: "✏️ <b>拼字防呆！</b>字尾是 <b>-ar</b>（<code>calen-dar</code>），千萬別寫成 -er！103 學測考 <b>look at the calendar to pick a lucky day</b>。",
+    example: "However, even these people may look at the calendar to pick a lucky day when they make their choice. (103 學測, p.57)"
+  },
+  {
+    id: "v1221_10",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.57",
+    word: "calm",
+    syllable: "calm [kɑm]",
+    shortAns: "v. 使鎮定、使平靜",
+    meaning: "v. 使鎮定、使平靜；adj. 鎮靜的、沉著的；n. 安靜、鎮定",
+    hack: "🔥 <b>103 學測三詞性必考（字母 l 靜音）！</b>動詞：<b>calm oneself down</b>（冷靜下來）；形容詞：<b>keep a calm expression</b>；名詞：<b>peace and calm</b>。",
+    example: "Before John got on the stage to give the speech, he took a deep breath to calm himself down. (103 學測, p.57)"
+  },
+  {
+    id: "v1221_11",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "camel",
+    syllable: "cam · el [ˈkæmḷ]",
+    shortAns: "n. 駱駝",
+    meaning: "n. 駱駝",
+    hack: "注意單數拼字只有一個 <b>m</b>（desert + camel），別跟 caramel（焦糖）或 camera（相機）混淆。",
+    example: "During our trip to the desert, we rode a camel to explore the sandy landscape together. (p.57)"
+  },
+  {
+    id: "v1221_12",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "campus",
+    syllable: "cam · pus [ˈkæmpəs]",
+    shortAns: "n. 校園",
+    meaning: "n. 校園",
+    hack: "常見閱讀搭配：<b>campus bullying</b>（校園霸凌）、<b>on campus</b>（在校園內）。",
+    example: "Campus bullying is becoming a serious problem in some high schools in big cities. (p.57)"
+  },
+  {
+    id: "v1221_13",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "cancel",
+    syllable: "can · cel [ˈkænsḷ]",
+    shortAns: "v. 取消",
+    meaning: "v. 取消；終止；撤銷",
+    hack: "同義片語對照（片語 L11）：<b>cancel ＝ call off</b>！過去分詞美式 <code>canceled</code>／英式 <code>cancelled</code> 皆正確。",
+    example: "All flights have been canceled because of bad weather. (p.57)"
+  },
+  {
+    id: "v1221_14",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "cancer",
+    syllable: "can · cer [ˈkænsɚ]",
+    shortAns: "n. 癌症",
+    meaning: "n. 癌症",
+    hack: "107 學測醫療健康題高頻字：<b>the link between a high-fat diet and cancer</b>（高脂飲食與癌症的關聯）。",
+    example: "Various studies have been conducted in this hospital to explore the link between a high-fat diet and cancer. (107 學測, p.57)"
+  },
+  {
+    id: "v1221_15",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.57",
+    word: "candle",
+    syllable: "can · dle [ˈkændḷ]",
+    shortAns: "n. 蠟燭",
+    meaning: "n. 蠟燭",
+    hack: "102 指考出現於冰屋旅館情境：<code>candles on the bedside tables</code>（床頭櫃上的蠟燭）。",
+    example: "The only warm things at the ice hotel are the candles on the bedside tables. (102 指考, p.57)"
+  },
+  {
+    id: "v1221_16",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.58",
+    word: "cane",
+    syllable: "cane [ken]",
+    shortAns: "n. [U] 莖、藤條、竹竿",
+    meaning: "n. [U] 莖、藤條、竹竿；拐杖；v. 用藤條打、鞭笞",
+    hack: "⚠️ <b>熟詞生義！</b>植物莖幹 <b>sugar cane</b>（甘蔗）、節慶 <b>candy cane</b>（拐杖糖）；作動詞竟指「<b>用藤條鞭笞懲罰</b>」！",
+    example: "Sugar cane is widely grown in tropical countries for producing sugar. (p.58)"
+  },
+  {
+    id: "v1221_17",
+    pack: "lichi_1221",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 9000單詞塊 p.58",
+    word: "candy cane",
+    syllable: "can · dy cane",
+    shortAns: "n. 拐杖糖",
+    meaning: "n. 拐杖糖（聖誕紅白條紋手杖造型糖果）",
+    hack: "生活常見名詞語塊：手杖（cane）形狀的糖果（candy）＝ <b>拐杖糖</b>。",
+    example: "In the past, students were often caned for minor mistakes, while today canes remind kids of sweet candy canes. (p.58 延伸)"
+  },
+  {
+    id: "v1221_18",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.58",
+    word: "canyon",
+    syllable: "can · yon [ˈkænjən]",
+    shortAns: "n. 峽谷",
+    meaning: "n. 峽谷",
+    hack: "自然地景字：常與 <b>towering cliffs</b>（高聳懸崖）、<b>breathtaking natural beauty</b> 搭配（如 Grand Canyon 大峽谷）。",
+    example: "We hiked through the vast canyon, amazed by its towering cliffs and breathtaking natural beauty. (p.58)"
+  },
+  {
+    id: "v1221_19",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "⚡ 9000單文法 p.58",
+    word: "capable",
+    syllable: "ca · pa · ble [ˈkepəbḷ]",
+    shortAns: "adj. 有能力的",
+    meaning: "adj. 有能力的；熟練的；能幹的",
+    hack: "⚡ <b>介系詞必殺公式！</b><b>be capable of + V-ing / N.</b>（有能力做…）＝ <code>be able to + V</code>！絕對不可寫 capable to！",
+    example: "Sunny was, without question, the most capable technician on the team. (p.58)"
+  },
+  {
+    id: "v1221_20",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.58",
+    word: "capital",
+    syllable: "cap · i · tal [ˈkæpətḷ]",
+    shortAns: "n. 首都",
+    meaning: "n. 首都；資本；大寫字母；adj. 大寫的；首要的；死刑的",
+    hack: "🔥 <b>一字多義大魔王！</b>① 首都 ② 資金 (`invest capital`) ③ 大寫 (`capital letters`) ④ <b>死刑的</b> (`a capital offense` 要判死刑的罪)！",
+    example: "In some countries, importing drugs is a capital offense. (p.58)"
+  },
+  {
+    id: "v1221_21",
+    pack: "lichi_1221",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 9000單片語 p.58",
+    word: "short of capital",
+    syllable: "short of cap · i · tal",
+    shortAns: "phr. 缺錢",
+    meaning: "phr. 缺錢；缺乏資金",
+    hack: "🔗 搭配記憶：<b>be short of + N.</b>（缺乏某物）＋ <b>capital</b>（資本／資金）＝ <b>缺錢、資金不足</b>！",
+    example: "Many small businesses fail not because of bad ideas, but because they are short of capital. (p.58 片語)"
+  },
+  {
+    id: "v1221_22",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.58",
+    word: "capitalism",
+    syllable: "cap · i · tal · ism [ˈkæpətḷˌɪzəm]",
+    shortAns: "n. 資本主義",
+    meaning: "n. 資本主義",
+    hack: "字根拆解：<b>capital(資本) + -ism(主義)</b> ➔ 鼓勵私有財產（private ownership）與自由市場（free markets）的「<b>資本主義</b>」。",
+    example: "Capitalism encourages private ownership and free markets. (p.58)"
+  },
+  {
+    id: "v1221_23",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.58",
+    word: "capitalist",
+    syllable: "cap · i · tal · ist [ˈkæpətḷɪst]",
+    shortAns: "n. 資本主義者",
+    meaning: "n. 資本主義者；資本家",
+    hack: "字根拆解：<b>capital(資本) + -ist(…者/家)</b> ➔ 擁有資本並投資新創公司的人＝「<b>資本家</b>」。",
+    example: "The wealthy capitalist invested millions in the tech startup. (p.58)"
+  },
+  {
+    id: "v1221_24",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.58",
+    word: "captain",
+    syllable: "cap · tain [ˈkæptɪn]",
+    shortAns: "n. 船長",
+    meaning: "n. 船長；機長；隊長",
+    hack: "字根 <code>cap-</code>（頭）➔ 領頭的人＝船長／機長／球隊隊長（<b>team captain</b>）。",
+    example: "The team captain was forced to withdraw from the match due to injury. (p.58)"
+  },
+  {
+    id: "v1221_25",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.58",
+    word: "capture",
+    syllable: "cap · ture [ˈkæptʃɚ]",
+    shortAns: "v. 擄獲",
+    meaning: "v. 擄獲；捕捉；n. 捕獲；捕獲物",
+    hack: "字根 <code>cap-(抓) + -ture</code> ➔ 抓住逃犯／捕獲（亦常考 <b>capture one's attention</b> 吸引目光）。",
+    example: "He was captured while trying to escape from the country. (p.58)"
+  },
+  {
+    id: "v1221_26",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.59",
+    word: "career",
+    syllable: "ca · reer [kəˈrɪr]",
+    shortAns: "n. 事業",
+    meaning: "n. 事業；職業；生涯",
+    hack: "🔥 <b>串聯龍騰 L7 必背動詞！</b>搭配寫作黃金句型：<b>pursue a career in + 領域</b>（投身／追求…事業）！",
+    example: "Michael has decided to pursue a career in physics and has set his mind on becoming a professor. (p.59)"
+  },
+  {
+    id: "v1221_27",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.59",
+    word: "carpenter",
+    syllable: "car · pen · ter [ˈkɑrpəntɚ]",
+    shortAns: "n. 木工",
+    meaning: "n. 木工；木匠",
+    hack: "職業字彙：打造木製書架（wooden bookcase）的工匠＝<b>carpenter</b>。",
+    example: "The carpenter built a beautiful wooden bookcase for the library. (p.59)"
+  },
+  {
+    id: "v1221_28",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.59",
+    word: "carpet",
+    syllable: "car · pet [ˈkɑrpɪt]",
+    shortAns: "n. 地毯",
+    meaning: "n. 地毯；v. 在…上鋪地毯",
+    hack: "動詞活用：<code>carpet the entire office floor</code>（在整個辦公室地板鋪上地毯）。",
+    example: "She spilled coffee on the living room carpet and quickly grabbed a towel to clean it. (p.59)"
+  },
+  {
+    id: "v1221_29",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.59",
+    word: "carriage",
+    syllable: "car · riage [ˈkærɪdʒ]",
+    shortAns: "n. 馬車",
+    meaning: "n. 馬車；（火車）車廂 [英]；嬰兒車 [美]",
+    hack: "一字三譯注意英美差異：古時候「四輪馬車」、英國火車「車廂」、美國指推寶寶出門的「嬰兒車」！",
+    example: "Automobiles took the place of carriages a long time ago. (p.59)"
+  },
+  {
+    id: "v1221_30",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.59",
+    word: "carrier",
+    syllable: "car · ri · er [ˈkærɪə]",
+    shortAns: "n. 帶原者",
+    meaning: "n. 帶原者；運送者；航空公司／電信商",
+    hack: "醫學閱讀必考字：<b>carry(攜帶) + -er</b> ➔ 病毒或疾病的「<b>帶原者</b>」（<code>carriers of malaria / HIV carriers</code>）。",
+    example: "Mosquitoes pose a threat to public health because they are carriers of malaria. (p.59)"
+  },
+  {
+    id: "v1221_31",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.59",
+    word: "cart",
+    syllable: "cart [kɑrt]",
+    shortAns: "n. 手推車",
+    meaning: "n. 手推車；馬車；v. 用車運送",
+    hack: "日常搭配：<b>shopping cart</b>（超市手推車）；作動詞表「用貨車／手推車運載」(`carted his potatoes`)。",
+    example: "He chose some vegetables and put them in the shopping cart. (p.59)"
+  },
+  {
+    id: "v1221_32",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.59-60",
+    word: "cartoon",
+    syllable: "car · toon [kɑrˈtun]",
+    shortAns: "n. 卡通",
+    meaning: "n. 卡通；v. 畫漫畫；畫草圖（將…卡通化）",
+    hack: "⚠️ <b>跨 p.59–60 熟詞生義！</b>不只當名詞卡通，也可當及物動詞：<b>cartoon the illustrations</b>（將插圖畫成卡通風格）！",
+    example: "The artist decided to cartoon the children's book illustrations to make them more colorful and fun. (p.60)"
+  },
+  {
+    id: "v1221_33",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.60",
+    word: "carve",
+    syllable: "carve [kɑrv]",
+    shortAns: "v.",
+    meaning: "v. （石頭或木頭）雕刻；把（熟肉）切成小片",
+    hack: "雙情境記法：① 寺廟石牆「<b>雕刻</b>符號」<code>carved into the stone walls</code> ② 餐桌上熟練地「<b>片切烤牛肉</b>」！",
+    example: "Ancient symbols were carved into the stone walls of the temple. (p.60)"
+  },
+  {
+    id: "v1221_34",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "📘 9000單 p.60",
+    word: "cash",
+    syllable: "cash [kæʃ]",
+    shortAns: "n. 現金",
+    meaning: "n. 現金；v. 兌換（現款）",
+    hack: "⚡ <b>介系詞＋熟詞生義！</b>付現金固定用 <b>pay in cash</b>（絕不用 by cash，對比 <code>by credit card</code>）；動詞 <b>cash a check</b>＝兌現支票！",
+    example: "We will give you a 10% discount if you pay in cash. (p.60)"
+  },
+  {
+    id: "v1221_35",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📘 9000單 p.60",
+    word: "cast",
+    syllable: "cast [kæst]",
+    shortAns: "n. 全體演員",
+    meaning: "n. 全體演員；石膏；鑄造品；v. 投、擲；施魔法；投票；回想",
+    hack: "🔥 <b>三態同形 cast-cast-cast＋超級多義字！</b>① 電影「<b>全體演員</b>」② <b>投出</b>石頭／一瞥 ③ 對人「<b>施魔法</b>」<code>cast a spell</code> ④ 秘密「<b>投票</b>」<code>cast a vote</code>！",
+    example: "To ensure fairness, all citizens were instructed to cast their vote in secret. (p.60)"
+  },
+  {
+    id: "v1221_36",
+    pack: "lichi_1221",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 9000單片語 p.60",
+    word: "be in a cast",
+    syllable: "be in a cast",
+    shortAns: "phr. 打石膏",
+    meaning: "phr. 打石膏",
+    hack: "醫療情境詞塊：骨折時腿被包在石膏模型裡 ➔ <b>My leg was in a cast for six weeks.</b>",
+    example: "My leg was in a cast for about six weeks. (p.60)"
+  },
+  {
+    id: "v1221_37",
+    pack: "lichi_1221",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 9000單慣用語 p.60",
+    word: "cast pearls before swine",
+    syllable: "cast pearls be · fore swine",
+    shortAns: "phr. 對牛彈琴",
+    meaning: "phr. 對牛彈琴（字面：把珍珠丟在豬面前）",
+    hack: "🌟 <b>學測／作文必學經典諺語！</b><code>swine</code>（豬，單複數同形）不懂珍珠的價值 ➔ 跟外行人講深奧的事＝「<b>對牛彈琴</b>」！",
+    example: "Speaking French to him is like casting pearls before swine because he hasn't learned the language. (p.60)"
+  },
+  {
+    id: "v1221_38",
+    pack: "lichi_1221",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 9000單片語 p.60",
+    word: "cast aside",
+    syllable: "cast a · side",
+    shortAns: "phr. 拋棄",
+    meaning: "phr. 拋棄；丟棄（亦作 cast away / off）",
+    hack: "將不穿的新衣服丟到一旁（aside）＝「<b>拋棄、棄置</b>」。",
+    example: "It is wasteful that you cast aside the new clothes you never wear. (p.60)"
+  },
+  {
+    id: "v1221_39",
+    pack: "lichi_1221",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "📘 9000單 p.60",
+    word: "castle",
+    syllable: "cas · tle [ˈkæsḷ]",
+    shortAns: "n. 城堡",
+    meaning: "n. 城堡",
+    hack: "⚠️ <b>發音防呆：字母 <code>t</code> 靜音不發音！</b>念 [ˈkæsḷ]（與 <code>whistle</code>、<code>listen</code> 同規則）。94 學測考 <code>an ancient castle</code>。",
+    example: "Bam was a city of mud-brick houses, old monuments, and an ancient castle. (94 學測, p.60)"
+  },
+  // END lichi_1221
   // ==========================================================================
   // 🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (共 26 張)
   // ==========================================================================
@@ -13966,7 +14875,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1220x";
+    let currentPack = "textbook_l8";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
