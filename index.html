@@ -605,6 +605,7 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
+          <option value="lichi_1227x" id="opt-lichi_1227x" selected>🎯 李奇 12/27 考後｜錯題單字與假設語氣 (26張) (0/26 已封印)</option>
           <option value="lichi_1220x" id="opt-lichi_1220x">🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張) (0/26 已封印)</option>
           <option value="lichi_1218p" id="opt-lichi_1218p">🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
           <option value="lichi_1213x" id="opt-lichi_1213x">🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
@@ -616,7 +617,7 @@
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
         </optgroup>
         <optgroup label="🔥 下週考試進度預習">
-          <option value="textbook_l8" id="opt-textbook_l8" selected>🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張) (0/30 已封印)</option>
+          <option value="textbook_l8" id="opt-textbook_l8">🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張) (0/30 已封印)</option>
           <option value="lichi_1221" id="opt-lichi_1221">🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張) (0/39 已封印)</option>
           <option value="lichi_1215" id="opt-lichi_1215">🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張) (0/68 已封印)</option>
           <option value="lichi_1213" id="opt-lichi_1213">🔥 李奇 12/13 小考｜9000單B+片語L10+文法 (0/56 已封印)</option>
@@ -636,7 +637,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1083 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1109 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -720,6 +721,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  lichi_1227x:       { name: "🎯 李奇 12/27 考後｜錯題單字與假設語氣 (26張)", shortName: "12/27 考後" },
   textbook_l8:       { name: "🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張)", shortName: "龍騰 B1 L8" },
   lichi_1221:        { name: "🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張)", shortName: "12/21 9000單C" },
   lichi_1220x:       { name: "🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張)", shortName: "12/20 考後" },
@@ -746,6 +748,348 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🎯 李奇 12/27 考後｜錯題單字與假設語氣 (共 26 張)
+  // ==========================================================================
+  {
+    id: "lichi_1227x_01",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 9000單錯題",
+    word: "calculation",
+    syllable: "cal · cu · la · tion [ˌkælkjəˈleʃən]",
+    shortAns: "計算",
+    meaning: "n. 計算；估算；深思熟慮",
+    hack: "🚨 <b>12/27 Q6 錯選 carriage！</b>工程師確保橋樑安全穩固，重複檢查的是「<b>結構計算 calculation</b>」（<code>calculate</code> v. 計算）。",
+    example: "The engineer double-checked the calculation to ensure the bridge would be safe and stable. (Q6)"
+  },
+  {
+    id: "lichi_1227x_02",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 混淆字辨析",
+    word: "carriage",
+    syllable: "car · riage [ˈkærɪdʒ]",
+    shortAns: "馬車",
+    meaning: "n. 馬車；火車車廂",
+    hack: "🚨 <b>12/27 Q6 誤選干擾字！</b>從 <code>carry</code>（載運）變來的名詞，表示「馬車／車廂」，不是計算喔！",
+    example: "In the old days, wealthy families traveled across the city in a horse-drawn carriage. (Q6 辨析)"
+  },
+  {
+    id: "lichi_1227x_03",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 9000單錯題",
+    word: "category",
+    syllable: "cat · e · go · ry [ˈkætəˌgɔrɪ]",
+    shortAns: "類別",
+    meaning: "n. 類別；種類",
+    hack: "🚨 <b>12/27 Q9 錯選 ceiling！</b>圖書館書籍依「<b>類別</b>」排列 ➔ <b>organized by category</b>（動詞 <code>categorize</code> 分類）。",
+    example: "Books in this library are organized by category to help readers find books easily. (Q9)"
+  },
+  {
+    id: "lichi_1227x_04",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "chunks",
+    catName: "🎯 搭配詞辨析",
+    word: "ceiling",
+    syllable: "ceil · ing [ˈsilɪŋ]",
+    shortAns: "天花板",
+    meaning: "n. 天花板；（玻璃天花板）無形升遷障礙",
+    hack: "🎯 <b>12/27 Q4 答對鞏固 × Q9 辨析！</b><b>glass ceiling</b> ＝ 職場玻璃天花板（升遷上限）；注意拼寫 <code>e-i</code>！",
+    example: "Many talented women struggle to break the glass ceiling and advance to leadership positions. (Q4)"
+  },
+  {
+    id: "lichi_1227x_05",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 新聞錯題片語",
+    word: "break out",
+    syllable: "break out (broke out)",
+    shortAns: "",
+    meaning: "phr. （醜聞、戰爭、火災、疫情）爆發",
+    hack: "🚨 <b>12/27 Q13 錯選 turned out！</b>負面事件突然「<b>爆發</b>」固定用 <b>break out</b>（無被動語態！）。",
+    example: "Ever since the scandal broke out last month, the mayor has denied lying about his past. (Q13)"
+  },
+  {
+    id: "lichi_1227x_06",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 混淆片語辨析",
+    word: "turn out",
+    syllable: "turn out (to be / that)",
+    shortAns: "結果證明是…",
+    meaning: "phr. 結果證明是…；原來是…",
+    hack: "🚨 <b>12/27 Q13 誤選干擾片語！</b>後面常接 <code>to be + adj/n</code> 或 <code>that + 子句</code>，表示「結果出乎意料地變成…」。",
+    example: "The movie turned out to be much better than we had expected. (Q13 辨析)"
+  },
+  {
+    id: "lichi_1227x_07",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 新聞錯題片語",
+    word: "out of reach",
+    syllable: "out of reach",
+    shortAns: "遙不可及",
+    meaning: "phr. 遙不可及；無法取得；搆不到",
+    hack: "🚨 <b>12/27 Q15 錯選 out of balance！</b>偏鄉孩童無法取得優質學習資源 ➔ <b>remain out of reach</b>（反義：<code>within reach</code> 觸手可及）。",
+    example: "Quality learning resources remain out of reach for many children living in remote areas. (Q15)"
+  },
+  {
+    id: "lichi_1227x_08",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🚨 混淆片語辨析",
+    word: "out of balance",
+    syllable: "out of balance",
+    shortAns: "失去平衡",
+    meaning: "phr. 失去平衡；失調",
+    hack: "🚨 <b>12/27 Q15 誤選干擾片語！</b>常用於工作與生活、飲食或生態「失去平衡」，不是資源難以取得。",
+    example: "His work-life schedule has been completely out of balance this semester. (Q15 辨析)"
+  },
+  {
+    id: "lichi_1227x_09",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 寫作U1錯題",
+    word: "amateur",
+    syllable: "am · a · teur [ˈæməˌtʃʊr]",
+    shortAns: "業餘的",
+    meaning: "adj. 業餘的；非專業的 n. 業餘愛好者",
+    hack: "🚨 <b>12/27 Q26 錯選 brisk！</b>看到 <b>but now she has a professional studio</b> 強對比 ➔ 起初是「<b>業餘 amateur</b>」設計師！",
+    example: "Jane started as an amateur art designer, but now she has a professional studio of her own. (Q26)"
+  },
+  {
+    id: "lichi_1227x_10",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 混淆字辨析",
+    word: "brisk",
+    syllable: "brisk [brɪsk]",
+    shortAns: "輕快的",
+    meaning: "adj. 輕快的；（生意／貿易）興隆活絡的",
+    hack: "🚨 <b>12/27 Q26 誤選干擾字！</b>常見搭配 <b>a brisk walk</b>（快走）、<b>brisk business</b>（生意興隆）。",
+    example: "We went for a brisk walk in the park before dinner. (Q26 辨析)"
+  },
+  {
+    id: "lichi_1227x_11",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🚨 Live雜誌錯題",
+    word: "mechanic",
+    syllable: "me · chan · ic [məˈkænɪk]",
+    shortAns: "機械師",
+    meaning: "n. 機械師；技師；修理工",
+    hack: "🚨 <b>12/27 Q38 錯選 decoration！</b>使役動詞 <code>had a(n) _____ build a lightweight engine</code> ➔ 請「<b>機械技師</b>」打造引擎！",
+    example: "In addition, the Wright brothers had a mechanic build a lightweight engine for their plane. (Q38)"
+  },
+  {
+    id: "lichi_1227x_12",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🚨 L8拼字急救",
+    word: "similarities",
+    syllable: "sim · i · lar · i · ties",
+    shortAns: "相似點",
+    meaning: "n. 相似點；類似處（複數）",
+    hack: "🚨 <b>12/27 Q46 拼錯為 similiarities（多一個 i）！</b>記住字根 <code>simil-</code> 直接接 <code>-ar</code>，<b>絕不是 -iar</b>！",
+    example: "Teachers call attention to similarities and differences between historical and modern issues. (Q46)"
+  },
+  {
+    id: "lichi_1227x_13",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🚨 假設語氣重災",
+    word: "I wish + S + V-ed / were",
+    syllable: "wish (與現在事實相反)",
+    shortAns: "但願…",
+    meaning: "句型：但願…（現在沒發生的遺憾）",
+    hack: "🚨 <b>12/27 Q31 錯選 had had！</b>「現在沒有足夠的錢」用<b>過去式 had</b>；只有「<b>對過去的後悔</b>」才用 <code>had + p.p.</code>！",
+    example: "How I wish I had enough money to buy one right now. (Q31)"
+  },
+  {
+    id: "lichi_1227x_14",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🚨 假設語氣重災",
+    word: "It is high time that + S + V-ed",
+    syllable: "It is (high / about) time",
+    shortAns: "早就該…的時候了",
+    meaning: "句型：早就該…的時候了",
+    hack: "🚨 <b>12/27 Q32 錯選原形 find！</b>黃金鐵律：<b>It is high time that 後面動詞必須用過去式 (V-ed) 或 should + V</b>！",
+    example: "It is high time that I found a part-time job. (Q32)"
+  },
+  {
+    id: "lichi_1227x_15",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🚨 假設語氣重災",
+    word: "demand that + S + (should) + V",
+    syllable: "要求／建議／命令動詞 + that",
+    shortAns: "堅持／要求某人必須做某事",
+    meaning: "句型：堅持／要求某人必須做某事（原形動詞）",
+    hack: "🚨 <b>12/27 Q33 錯選 sent！</b>看到 <b>demand / require / suggest / insist</b> + <code>that</code> ➔ 動詞一律打回<b>原形 (should) V</b>！",
+    example: "The poster demanded that Tim send him his bankbook and ATM card. (Q33)"
+  },
+  {
+    id: "lichi_1227x_16",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🚨 假設語氣重災",
+    word: "lest + S + (should) + V",
+    syllable: "lest [lɛst] 連接詞",
+    shortAns: "以免",
+    meaning: "conj. 以免；唯恐（= for fear that）",
+    hack: "🚨 <b>12/27 Q34 錯選 as if！</b>破題鐵證：後面寫 <code>he <b>miss</b></code>（三單沒加 s！）➔ 省略了 <code>should</code>，100% 鎖定 <b>lest</b>！",
+    example: "Tim sent them to Jack lest he miss the chance. (Q34)"
+  },
+  {
+    id: "lichi_1227x_17",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🎯 文法王牌鞏固",
+    word: "If S had p.p., S would V (now)",
+    syllable: "混合假設語氣",
+    shortAns: "若當初…，現在就",
+    meaning: "句型：若當初…，現在就（不會）…",
+    hack: "🎯 <b>12/27 Q35 答對鞏固！</b>前句「過去沒三思 <code>had thought</code>」，後句看到時間指標 <b>now</b> ➔ <code>would not be</code>！",
+    example: "If he had thought twice, he would not be in court with his parents now. (Q35)"
+  },
+  {
+    id: "lichi_1227x_18",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🚨 關代關副錯題",
+    word: "environments where + 完整子句",
+    syllable: "關係副詞 where (= in which)",
+    shortAns: "讓…能…的環境",
+    meaning: "句型：讓…能…的環境（抽象空間）",
+    hack: "🚨 <b>12/27 Q20 錯選 which！</b>先查後面 <i>women can feel included</i>：主詞、動詞、補語皆齊全 ➔ 缺副詞，必選 <b>where</b>（或 <code>in which</code>）！",
+    example: "The survey concludes by calling for environments where women can feel included. (Q20)"
+  },
+  {
+    id: "lichi_1227x_19",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🎯 文法鞏固",
+    word: "that S + be treated equally",
+    syllable: "require + that + 被動原形",
+    shortAns: "要求",
+    meaning: "句型：要求（女性）被平等對待",
+    hack: "🎯 <b>12/27 Q17 答對鞏固！</b><code>require</code> 後接 <code>that</code> 子句，被動式省略 <code>should</code> 變成 <b>be + p.p.</b>！",
+    example: "Many governments passed laws and required that women be treated equally. (Q17)"
+  },
+  {
+    id: "lichi_1227x_20",
+    pack: "lichi_1227x",
+    subPack: "grammar",
+    cat: "grammar",
+    catName: "🎯 轉折詞鞏固",
+    word: "while（對比連接詞）",
+    syllable: "while [hwaɪl]",
+    shortAns: "而",
+    meaning: "conj. 而；然而（前後兩者強對比）",
+    hack: "🎯 <b>12/27 Q19 答對鞏固！</b>前半句「女性負擔家務」，後半句「丈夫專注事業」➔ 兩者並列對比用 <b>while</b>！",
+    example: "Women help care for the elderly, while their husbands focus on their careers. (Q19)"
+  },
+  {
+    id: "lichi_1227x_21",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 L8詞性必考",
+    word: "impulse vs. impulsive",
+    syllable: "im · pulse / im · pul · sive",
+    shortAns: "衝動",
+    meaning: "n. 衝動（impulse buying）｜adj. 衝動的（impulsive decision）",
+    hack: "💡 <b>12/27 Q43 × Q50 詞性雙胞胎！</b>名詞修飾名詞叫 <b>impulse buying</b>（衝動購物）；修飾決定要用形容詞 <b>impulsive decision</b>！",
+    example: "She made an impulsive decision to buy the dress without thinking about her budget. (Q50)"
+  },
+  {
+    id: "lichi_1227x_22",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 L8高頻字彙",
+    word: "eventual",
+    syllable: "e · ven · tu · al [ɪˈvɛntʃʊəl]",
+    shortAns: "最終的",
+    meaning: "adj. 最終的；最後發生的（adv. eventually）",
+    hack: "📖 <b>12/27 Q49 龍騰 L8 鞏固！</b>常見搭配 <b>eventual failure / success</b>（最終的失敗／成功）。",
+    example: "Ted's pride led to his eventual failure as a manager. (Q49)"
+  },
+  {
+    id: "lichi_1227x_23",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "📖 L8高頻字彙",
+    word: "strategic",
+    syllable: "stra · te · gic [strəˈtidʒɪk]",
+    shortAns: "策略性的",
+    meaning: "adj. 策略性的；戰略的（n. strategy）",
+    hack: "📖 <b>12/27 Q51 龍騰 L8 鞏固！</b>名詞 <b>strategy</b>（策略）→ 形容詞 <b>strategic plan</b>（策略性計畫）。",
+    example: "The company developed a strategic plan focused on long-term growth. (Q51)"
+  },
+  {
+    id: "lichi_1227x_24",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🎯 新聞高頻片語",
+    word: "gain significant ground",
+    syllable: "gain sig · nif · i · cant ground",
+    shortAns: "獲得重大進展",
+    meaning: "phr. 獲得重大進展；取得顯著優勢",
+    hack: "🎯 <b>12/27 Q16 答對鞏固！</b>新聞與閱讀高頻成語：<code>ground</code> 在此指「陣地／進展」，指議題或平權取得大突破。",
+    example: "Just as people think feminism has been gaining significant ground, a new study proves otherwise. (Q16)"
+  },
+  {
+    id: "lichi_1227x_25",
+    pack: "lichi_1227x",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🎯 新聞高頻搭配",
+    word: "domestic chores",
+    syllable: "do · mes · tic chores",
+    shortAns: "家務",
+    meaning: "phr. 家務；家事（= household work）",
+    hack: "🎯 <b>12/27 Q18 答對鞏固！</b><code>domestic</code> 有「家庭的／國內的」雙義；搭配 <code>chores</code> ＝ 日常家務。",
+    example: "Women usually take on most of the domestic chores in the family. (Q18)"
+  },
+  {
+    id: "lichi_1227x_26",
+    pack: "lichi_1227x",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🎯 寫作三胞胎",
+    word: "adapt smoothly to",
+    syllable: "a · dapt smooth · ly to",
+    shortAns: "順利適應",
+    meaning: "phr. 順利適應（新環境）",
+    hack: "🎯 <b>12/27 Q28 答對鞏固！</b>區分三胞胎：<b>adapt</b>（適應／改編）、<b>adopt</b>（領養／採用）、<b>adept</b>（熟練的）！",
+    example: "Extensive training helps new employees adapt smoothly to the work environment. (Q28)"
+  },
+  // END lichi_1227x
   // ==========================================================================
   // 🏫 textbook_l8｜龍騰課本 B1 L8 生字小視窗 (共 30 張)
   // ==========================================================================
@@ -14875,7 +15219,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "textbook_l8";
+    let currentPack = "lichi_1227x";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
