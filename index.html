@@ -605,7 +605,7 @@
     <div class="select-wrapper">
       <select id="pack-select" class="pack-select" onchange="onPackSelectChange(this.value)">
         <optgroup label="🎯 最新考後錯題攻堅（優先清零）">
-          <option value="lichi_1227x" id="opt-lichi_1227x" selected>🎯 李奇 12/27 考後｜錯題單字與假設語氣 (26張) (0/26 已封印)</option>
+          <option value="lichi_1227x" id="opt-lichi_1227x">🎯 李奇 12/27 考後｜錯題單字與假設語氣 (26張) (0/26 已封印)</option>
           <option value="lichi_1220x" id="opt-lichi_1220x">🎯 李奇 12/20 考後｜錯題單字片語與假設語氣 (26張) (0/26 已封印)</option>
           <option value="lichi_1218p" id="opt-lichi_1218p">🎯 李奇 12/18 片語L11｜錯題正式同義字與片語攻堅 (36張) (0/36 已封印)</option>
           <option value="lichi_1213x" id="opt-lichi_1213x">🎯 李奇 12/13 考後｜錯題＋L7單字片語 (32張) (0/32 已封印)</option>
@@ -617,6 +617,7 @@
           <option value="lichi_1101x" id="opt-lichi_1101x">🎯 李奇 11/01 考後｜錯題＋圈字 (0/23 已封印)</option>
         </optgroup>
         <optgroup label="🔥 下週考試進度預習">
+          <option value="textbook_l9" id="opt-textbook_l9" selected>🏫 龍騰課本 B1 L9｜生字小視窗單字片語 (30張) (0/30 已封印)</option>
           <option value="textbook_l8" id="opt-textbook_l8">🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張) (0/30 已封印)</option>
           <option value="lichi_1221" id="opt-lichi_1221">🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張) (0/39 已封印)</option>
           <option value="lichi_1215" id="opt-lichi_1215">🔥 12/15 單字進度｜9000單A(p.51-55)＋龍騰L7 (68張) (0/68 已封印)</option>
@@ -637,7 +638,7 @@
           <option value="lichi_1018" id="opt-lichi_1018">📅 李奇 10/18 小考｜無被動與片語搭配 (0/12 已封印)</option>
         </optgroup>
         <optgroup label="📚 考前跨週大複習">
-          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1109 已封印)</option>
+          <option value="all" id="opt-all">📚 跨週全部進度總複習 (0/1139 已封印)</option>
         </optgroup>
       </select>
       <span class="select-arrow">▾</span>
@@ -721,6 +722,7 @@
     // 1. FLASHCARD DATABASE (Separated cleanly by Weekly Exam Pack)
     // ============================================================================
     const PACK_META = {
+  textbook_l9:       { name: "🏫 龍騰課本 B1 L9｜生字小視窗單字片語 (30張)", shortName: "龍騰 B1 L9" },
   lichi_1227x:       { name: "🎯 李奇 12/27 考後｜錯題單字與假設語氣 (26張)", shortName: "12/27 考後" },
   textbook_l8:       { name: "🏫 龍騰課本 B1 L8｜生字小視窗單字片語 (30張)", shortName: "龍騰 B1 L8" },
   lichi_1221:        { name: "🔥 12/21 單字進度｜9000單C篇(p.56-60) (39張)", shortName: "12/21 9000單C" },
@@ -748,6 +750,400 @@
 };
 
     const CARDS_DB = [
+  // ==========================================================================
+  // 🏫 textbook_l9｜龍騰課本 B1 L9 生字小視窗 (共 30 張)
+  // ==========================================================================
+  {
+    id: "l9_01",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "chunks",
+    catName: "🏫 龍騰L9 名詞",
+    word: "mess",
+    syllable: "mess [mɛs]",
+    shortAns: "n. sing. 凌亂",
+    meaning: "n. sing. 凌亂；髒亂（v. 弄亂 mess up）",
+    hack: "⚡ <b>單數名詞標記 n. sing.！</b>必背搭配：<b>make a mess</b>（弄得一團亂）、<b>in a mess</b>（亂七八糟）。動詞片語 <b>mess up</b>（把…搞砸）。",
+    example: "After the kids painted posters all afternoon, the living room was in a total mess. (龍騰 L9)"
+  },
+  {
+    id: "l9_02",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 名詞",
+    word: "opinion",
+    syllable: "o · pin · ion [əˈpɪnjən]",
+    shortAns: "n. [C] 想法",
+    meaning: "n. [C] 想法；意見",
+    hack: "🔥 <b>寫作＆閱測萬用搭配！</b><b>in my opinion</b>（依我看來）、<b>express one's opinion</b>（表達意見）、<b>public opinion</b>（輿論）。注意發音重音在第二音節！",
+    example: "In my opinion, street art makes old neighborhood walls look more vibrant and welcoming. (龍騰 L9)"
+  },
+  {
+    id: "l9_03",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 名詞",
+    word: "horror",
+    syllable: "hor · ror [ˈhɔrə]",
+    shortAns: "n. [U] 可怕",
+    meaning: "n. [U] 可怕；恐怖；恐懼",
+    hack: "字族串聯：名詞 <b>horror</b>（恐懼；<b>horror movie</b> 恐怖片）➔ 形容詞 <b>horrible</b>（可怕的，12/13 Q36 考過！）。片語：<b>to one's horror</b>（令某人大驚失色的是）。",
+    example: "To the residents' horror, vandals broke the windows and left offensive words on the wall. (龍騰 L9)"
+  },
+  {
+    id: "l9_04",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 名詞",
+    word: "innocence",
+    syllable: "in · no · cence [ˈɪnəsəns]",
+    shortAns: "n. [U] 無辜",
+    meaning: "n. [U] 無辜；純真；清白",
+    hack: "字根拆解：<b>in-(不) + noc-(傷害) + -ence(名詞)</b> ➔ 不會害人＝<b>純真、無辜</b>！形容詞 <b>innocent</b>（無辜的；天真無邪的）。",
+    example: "Banksy's stencil of a little girl reaching for a red balloon symbolizes lost innocence. (龍騰 L9)"
+  },
+  {
+    id: "l9_05",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 名詞",
+    word: "violence",
+    syllable: "vi · o · lence [ˈvaɪələns]",
+    shortAns: "n. [U] 暴力",
+    meaning: "n. [U] 暴力；暴行",
+    hack: "⚠️ <b>不可數名詞 [U]！</b>絕不加 s！形容詞 <b>violent</b>（暴力的）。常用搭配：<b>resort to violence</b>（訴諸暴力）、<b>anti-violence</b>（反暴力）。",
+    example: "Many mural artists use powerful images to protest against war and violence. (龍騰 L9)"
+  },
+  {
+    id: "l9_06",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 名詞",
+    word: "pollution",
+    syllable: "pol · lu · tion [pəˈluʃən]",
+    shortAns: "n. [U] 汙染",
+    meaning: "n. [U] 汙染",
+    hack: "⚠️ <b>不可數名詞 [U]！</b>動詞 <b>pollute</b>（汙染），注意<b>雙 l</b>！常見搭配：<b>air / water / visual pollution</b>（空氣／水／視覺汙染）。",
+    example: "Some critics complain that illegal graffiti on public buildings is a form of visual pollution. (龍騰 L9)"
+  },
+  {
+    id: "l9_07",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 名詞",
+    word: "permission",
+    syllable: "per · mis · sion [pəˈmɪʃən]",
+    shortAns: "n. [U] 許可",
+    meaning: "n. [U] 許可；准許",
+    hack: "🚨 <b>不可數名詞＆名詞結尾必考！</b>動詞 <b>permit</b>（允許）➔ 名詞把 t 變 <b>-ssion</b>！固定搭配：<b>ask for permission</b>（請求許可）、<b>without permission</b>（未經許可）。",
+    example: "Painting on private property without the owner's permission is against the law. (龍騰 L9)"
+  },
+  {
+    id: "l9_08",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "chunks",
+    catName: "🏫 龍騰L9 名詞",
+    word: "effort",
+    syllable: "ef · fort [ˈɛfɚt]",
+    shortAns: "n. [U, C] 努力",
+    meaning: "n. [U, C] 努力；嘗試",
+    hack: "🔥 <b>克漏字必考動詞搭配！</b>「努力做某事」固定用 <b>make an effort to V</b>（或 <b>spare no effort to V</b> 不遺餘力）；注意前面動詞是 <b>make</b> 不是 do！",
+    example: "The city made a great effort to turn blank concrete walls into legal community art spaces. (龍騰 L9)"
+  },
+  {
+    id: "l9_09",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 名詞",
+    word: "community",
+    syllable: "com · mu · ni · ty [kəˈmjunətɪ]",
+    shortAns: "n. [C] 社區",
+    meaning: "n. [C] 社區；社群；團體",
+    hack: "字根拆解：<b>com-(共同) + mun-(服務/分享) + -ity(名詞)</b> ➔ 共同生活分享的群體＝<b>社區／社群</b>。搭配：<b>local community</b>（當地社區）。",
+    example: "After the mural was finished, the whole community felt proud of their colorful street. (龍騰 L9)"
+  },
+  {
+    id: "l9_10",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L9 名詞",
+    word: "graffiti",
+    syllable: "graf · fi · ti [græˈfitɪ]",
+    shortAns: "n. [U] 塗鴉",
+    meaning: "n. [U] 塗鴉（為集合名詞，亦可為複數名詞）",
+    hack: "⚡ <b>單複數與拼寫地雷！</b>來自義大利文（雙 f 單 t：<code>g-r-a-f-f-i-t-i</code>），作不可數集合名詞時配<b>單數動詞</b>（<code>Graffiti is...</code>），絕對不加 s！",
+    example: "In many cities, graffiti is debated as either vibrant street art or destructive crime. (龍騰 L9)"
+  },
+  {
+    id: "l9_11",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 名詞",
+    word: "sketch",
+    syllable: "sketch [skɛtʃ]",
+    shortAns: "n. [C] 素描",
+    meaning: "n. [C] 素描；速寫；草圖（v. 素描、簡述）",
+    hack: "複數加 <b>-es</b>（<code>sketches</code>）。常搭配：<b>draw a quick sketch</b>（畫一張草圖）、<b>sketch out an idea</b>（勾勒構想）。",
+    example: "Before spraying paint on the wall, the artist drew a detailed sketch in her notebook. (龍騰 L9)"
+  },
+  {
+    id: "l9_12",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 名詞",
+    word: "outline",
+    syllable: "out · line [ˈaʊtˌlaɪn]",
+    shortAns: "n. [C] 輪廓",
+    meaning: "n. [C] 輪廓；大綱（vt. 描繪輪廓；概述）",
+    hack: "複合字超好記：<b>out(外部) + line(線條)</b> ➔ 物體最外圈的線＝<b>輪廓</b>；文章結構最外框＝<b>大綱</b>！",
+    example: "He drew the black outline of the figure first and filled in the bright colors later. (龍騰 L9)"
+  },
+  {
+    id: "l9_13",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 專名",
+    word: "Banksy",
+    syllable: "Bank · sy [ˈbæŋksɪ]",
+    shortAns: "n. 班克斯",
+    meaning: "n. 班克斯（英國神秘塗鴉藝術家）",
+    hack: "L9 課文關鍵專名！全球最知名匿名英國街頭塗鴉藝術家，擅長用模板噴漆（stencil）諷刺戰爭、暴力與消費主義。",
+    example: "Banksy is famous worldwide for hiding his true identity while creating thought-provoking murals. (龍騰 L9)"
+  },
+  {
+    id: "l9_14",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 名詞",
+    word: "tagging",
+    syllable: "tag · ging [ˈtægɪŋ]",
+    shortAns: "n. [U] 用塗鴉留下名字或某個表明身分的圖形",
+    meaning: "n. [U] 用塗鴉留下名字或某個表明身分的圖形",
+    hack: "動詞 <b>tag</b>（貼標籤／塗鴉簽名）雙寫 g 加 -ing ➔ <b>tagging</b>！塗鴉客在牆上快速噴上個人代號簽名。",
+    example: "Unlike artistic murals, simple tagging on shop shutters is often seen as annoying vandalism. (龍騰 L9)"
+  },
+  {
+    id: "l9_15",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 專名",
+    word: "Los Angeles",
+    syllable: "Los An · ge · les [lɔs ˈændʒələs]",
+    shortAns: "n. 洛杉磯",
+    meaning: "n. 洛杉磯（位於美國加利福尼亞州，為美國第二大都市）",
+    hack: "L9 課文關鍵專名！縮寫常為 <b>L.A.</b>，發音注意 g 念 [dʒ]（Angel 天使之城），最後 s 發 [s] 音。",
+    example: "In Los Angeles, massive murals celebrate diverse cultures across neighborhoods. (龍騰 L9)"
+  },
+  {
+    id: "l9_16",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 動詞",
+    word: "express",
+    syllable: "ex · press [ɪkˈsprɛs]",
+    shortAns: "vt. 表達",
+    meaning: "vt. 表達；流露（n. 快車；adj. 快速的）",
+    hack: "🔥 <b>名詞拼字＆熟詞生義！</b>動詞搭配：<b>express oneself</b>（表達自我）、<b>express feelings/opinions</b>；名詞 <b>expression</b>（表達／表情）。作形容詞表「特快的」（express train）。",
+    example: "Street artists often express their opinions on social issues through bold wall paintings. (龍騰 L9)"
+  },
+  {
+    id: "l9_17",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L9 動詞",
+    word: "contrast",
+    syllable: "con · trast [ˌkɑnˈtræst]",
+    shortAns: "vt. 對比",
+    meaning: "vt. 對比；對照（n. [C, U] 對比 [ˈkɑntræst]）",
+    hack: "⚡ <b>重音移位＆介系詞考點！</b>動詞重音在後 [ˌkɑnˈtræst]，搭配 <b>contrast A with B</b>；名詞重音在前 [ˈkɑntræst]，搭配 <b>in contrast to / with</b>（與…形成對比）！",
+    example: "The artist contrasted bright flowers with dark gray walls to highlight hope in the city. (龍騰 L9)"
+  },
+  {
+    id: "l9_18",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "grammar",
+    catName: "🏫 龍騰L9 動詞",
+    word: "associate",
+    syllable: "as · so · ci · ate [əˈsoʃɪˌet]",
+    shortAns: "vt. 聯想",
+    meaning: "vt. 聯想；將…聯繫起來（n. 夥伴 [əˈsoʃɪɪt]）",
+    hack: "⚡ <b>介系詞鎖死 with！</b>必考句型：<b>associate A with B</b>（將 A 與 B 聯想在一起），被動 <b>be associated with</b>（與…有關）。名詞 association（協會／聯想）。",
+    example: "People often associate graffiti with street crime, though much of it is creative art. (龍騰 L9)"
+  },
+  {
+    id: "l9_19",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 動詞",
+    word: "spray-paint",
+    syllable: "spray-paint [spre pent]",
+    shortAns: "vt. 用噴漆噴塗",
+    meaning: "vt. 用噴漆噴塗（過去式 spray-painted）",
+    hack: "複合動詞中間有<b>連字號 -</b>！spray（噴灑）+ paint（油漆）➔ 用噴漆罐在牆上作畫。",
+    example: "Several teenagers were caught trying to spray-paint slogans on the subway train. (龍騰 L9)"
+  },
+  {
+    id: "l9_20",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 動詞",
+    word: "scribble",
+    syllable: "scrib · ble [ˈskrɪbḷ]",
+    shortAns: "vt. vi. 亂畫",
+    meaning: "vt. vi. 亂畫；潦草地寫（n. 塗鴉、潦草字跡）",
+    hack: "字根拆解：<b>scrib-(寫)</b> ➔ 像小孩拿筆亂畫＝<b>亂塗亂寫</b>（同字根：describe 描述、prescribe 開處方）。",
+    example: "I only had time to scribble down his phone number on the corner of a receipt. (龍騰 L9)"
+  },
+  {
+    id: "l9_21",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 形容詞",
+    word: "detailed",
+    syllable: "de · tailed [ˈditeld]",
+    shortAns: "adj. 詳細的",
+    meaning: "adj. 詳細的；細緻的",
+    hack: "名詞 <b>detail</b>（細節，<b>in detail</b> 詳細地）＋ -ed ➔ <b>a detailed description / plan</b>（詳盡的描述／計畫）。",
+    example: "The art museum offers a detailed explanation of how street art evolved over the decades. (龍騰 L9)"
+  },
+  {
+    id: "l9_22",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 形容詞",
+    word: "visual",
+    syllable: "vis · u · al [ˈvɪʒuəl]",
+    shortAns: "adj. 視覺的",
+    meaning: "adj. 視覺的；視力的",
+    hack: "字根 <b>vis-(看)</b> ➔ 眼睛看得到的＝<b>視覺的</b>（搭配：<b>visual arts</b> 視覺藝術、<b>visual effects</b> 視覺特效）。別跟 virtual（虛擬的）搞混！",
+    example: "Graphic novels combine gripping stories with strong visual elements to attract readers. (龍騰 L9)"
+  },
+  {
+    id: "l9_23",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 形容詞",
+    word: "criminal",
+    syllable: "crim · i · nal [ˈkrɪmənḷ]",
+    shortAns: "adj. 犯罪的",
+    meaning: "adj. 犯罪的；刑事的（n. [C] 罪犯）",
+    hack: "🔥 <b>雙詞性必考！</b>名詞 <b>crime</b>（罪行）➔ 形容詞／名詞 <b>criminal</b>！搭配：<b>criminal record</b>（前科）、<b>commit a crime</b>（犯罪）。",
+    example: "Destroying public property without permission is considered a criminal offense. (龍騰 L9)"
+  },
+  {
+    id: "l9_24",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "roots",
+    catName: "🏫 龍騰L9 形容詞",
+    word: "destructive",
+    syllable: "de · struc · tive [dɪˈstrʌktɪv]",
+    shortAns: "adj. 破壞性的",
+    meaning: "adj. 破壞性的；毀滅性的",
+    hack: "字根拆解：<b>de-(向下) + struct-(建造) + -ive(形容詞)</b> ➔ 把建築拆毀＝<b>破壞性的</b>（反義：<b>constructive</b> 建設性的；動詞 destroy ➔ 名詞 destruction）。",
+    example: "Experts warn that uncontrolled tagging can have a destructive effect on historic buildings. (龍騰 L9)"
+  },
+  {
+    id: "l9_25",
+    pack: "textbook_l9",
+    subPack: "vocab",
+    cat: "phonics",
+    catName: "🏫 龍騰L9 形容詞",
+    word: "square",
+    syllable: "square [skwɛr]",
+    shortAns: "adj.",
+    meaning: "adj. （表示面積單位）平方的；正方形的（n. 正方形；廣場）",
+    hack: "注意單位寫法：<b>100 square meters</b>（100 平方公尺），<b>square</b> 放數字後、單位前不加 s！作名詞也指「城市廣場」（Times Square 時代廣場）。",
+    example: "The community mural covers an area of over two hundred square meters on the wall. (龍騰 L9)"
+  },
+  {
+    id: "l9_26",
+    pack: "textbook_l9",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L9 片語",
+    word: "come in",
+    syllable: "come in",
+    shortAns: "phr. 具有",
+    meaning: "phr. 具有（形狀、尺寸、顏色等）；進來",
+    hack: "🔥 <b>課文熟詞生義必考！</b>商品或作品「有各種尺寸／顏色／形狀」固定用 <b>come in all shapes and sizes / different colors</b>（主動語態，不用被動！）。",
+    example: "Street artworks come in various sizes, from tiny stencils on curbs to huge murals on skyscrapers. (龍騰 L9 片語)"
+  },
+  {
+    id: "l9_27",
+    pack: "textbook_l9",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L9 片語",
+    word: "stand for",
+    syllable: "stand for",
+    shortAns: "phr. 代表",
+    meaning: "phr. 代表；象徵（= represent）；容忍（常用否定）",
+    hack: "區分雙義：① 縮寫或符號「<b>代表</b>」某意義（<code>WHO stands for...</code>，不用進行式！）；② 否定句 <b>can't stand for</b>＝不能容忍。",
+    example: "In that mural, the white dove clearly stands for peace and hope for the future. (龍騰 L9 片語)"
+  },
+  {
+    id: "l9_28",
+    pack: "textbook_l9",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 龍騰L9 必考片語",
+    word: "nothing but",
+    syllable: "noth · ing but",
+    shortAns: "phr. 只不過是",
+    meaning: "phr. 只不過是；僅僅（= only）",
+    hack: "⚡ <b>寫作＆翻譯高頻公式！</b><code>but</code> 在此當介系詞「除了」，「除了…之外什麼都沒有」＝<b>只不過是、僅僅</b>！對比：<code>anything but</code>（絕非、一點也不）。",
+    example: "Some critics argue that random tagging on walls is nothing but an eyesore. (龍騰 L9 片語)"
+  },
+  {
+    id: "l9_29",
+    pack: "textbook_l9",
+    subPack: "phrase",
+    cat: "chunks",
+    catName: "🔗 龍騰L9 片語",
+    word: "get rid of",
+    syllable: "get rid of",
+    shortAns: "phr. 去除",
+    meaning: "phr. 去除；擺脫；丟掉（= remove / eliminate）",
+    hack: "🔥 <b>超級萬用片語！</b>形容「清除塗鴉、改掉壞習慣、消除壓力」都用它：<b>get rid of unwanted graffiti / bad habits</b>！",
+    example: "City workers spent hours trying to get rid of the spray-painted mess on the bridge. (龍騰 L9 片語)"
+  },
+  {
+    id: "l9_30",
+    pack: "textbook_l9",
+    subPack: "phrase",
+    cat: "grammar",
+    catName: "⚡ 龍騰L9 必考片語",
+    word: "when it comes to...",
+    syllable: "when it comes to...",
+    shortAns: "phr. 當談到…時",
+    meaning: "phr. 當談到…時（⚠️ to 是介系詞，後必接 N. / V-ing！）",
+    hack: "🚨 <b>段考＋學測萬年必考大魔王！</b>與 L7 <code>look forward to + V-ing</code> 同級必殺題！看到 <code>when it comes to</code>，後面的 <b>to</b> 是介系詞，動詞一定要變 <b>V-ing</b>！",
+    example: "When it comes to judging graffiti, people hold completely different opinions. (龍騰 L9 片語)"
+  },
+  // END textbook_l9
   // ==========================================================================
   // 🎯 李奇 12/27 考後｜錯題單字與假設語氣 (共 26 張)
   // ==========================================================================
@@ -15219,7 +15615,7 @@
     };
 
     // DEFAULT TO THIS WEEK'S PACK ('lichi_1101')
-    let currentPack = "lichi_1227x";
+    let currentPack = "textbook_l9";
     let currentCat = "all";
     let currentMode = "todo"; // 'todo' | 'sos' | 'mastered' | 'report'
     let filteredDeck = [];
